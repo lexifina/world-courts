@@ -1,35 +1,80 @@
 {
- "rows": 86279,
- "sitting": 82629,
+ "rows": 114462,
+ "rows_sitting": 110660,
+ "courts_sitting": 148840,
  "tiers": {
-  "highest": 769,
-  "appeal": 2607,
-  "trial": 79253
+  "highest": 890,
+  "appeal": 3781,
+  "trial": 144169
  },
  "continents": {
-  "Asia": 19295,
-  "Europe": 19397,
-  "Africa": 6873,
-  "North America": 25961,
-  "South America": 10702,
-  "Oceania": 368,
-  "International": 33
+  "North America": 29932,
+  "Asia": 31361,
+  "Oceania": 2167,
+  "Africa": 20355,
+  "South America": 37258,
+  "International": 33,
+  "Europe": 27734
+ },
+ "judges": {
+  "professional": 114197,
+  "lay or community": 31807,
+  "": 2836
+ },
+ "row_types": {
+  "court": 95522,
+  "courts": 7033,
+  "courthouse": 233,
+  "seat": 2670,
+  "numbered": 9004
  },
  "sources": {
-  "list compiled from Wikidata and court-system sources": 21050,
-  "search of official pages: courts named (round 4)": 1472,
-  "court sweep: compiled list without a source page, confirmed twice or by local checks": 47618,
+  "list compiled from Wikidata and court-system sources": 20661,
+  "search of official pages: courts named": 1425,
+  "court sweep: compiled list without a source page, confirmed twice or by local checks": 45065,
+  "seat table without a source page, checked against the official count": 22211,
+  "official count, one court per county, district, state or province (GeoNames seats)": 636,
   "official or reference list": 15281,
   "OpenStreetMap courthouse": 16,
-  "case-law collection (decisions on record)": 842
+  "search of official pages: named list checked against the official count": 761,
+  "case-law collection (decisions on record)": 716,
+  "statute: one court per municipality (GeoNames municipalities)": 7690
  },
  "countries": 216,
- "coverage": 89.0,
- "est_total": 78107,
+ "removed": 3115,
+ "professional": {
+  "official": 103734,
+  "listed": 103050
+ },
+ "community": {
+  "official": 119838,
+  "listed": 32246,
+  "official_without_UG": 36756,
+  "listed_without_UG": 32164
+ },
  "bins": {
-  "50-80 %": 25,
-  "95 % or more": 150,
-  "80-95 %": 28,
-  "below 50 %": 19
+  "99.5 % or more": 160,
+  "below 50 %": 1,
+  "50-90 %": 24,
+  "90-99.5 %": 30
+ },
+ "check": {
+  "checked": 1000,
+  "yes": 342,
+  "no": 11,
+  "unsure": 647,
+  "yes_of_judged": 96.9,
+  "count_agrees_or_within_1": 91.5
+ },
+ "recheck": {
+  "recheck": {
+   "yes": 116,
+   "no": 22,
+   "unsure": 62
+  },
+  "counts": {
+   "differs": 24,
+   "close": 76
+  }
  }
 }

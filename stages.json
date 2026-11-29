@@ -20,8 +20,8 @@
   "text": "Country by country: the official number of each kind of court, from the judiciary's own pages and the laws that set the courts, then the courts still missing named from those pages: 1,472 more courts. Samples of 20 rows per country checked against the web: 23 % of 9,574 checked rows failed, mostly over what a row is (a seat of one court, a court that has closed, a numbered placeholder, a grouping of case law); Stage 5 corrects them."
  },
  {
-  "title": "Next: every country against its official count",
-  "date": "planned",
-  "text": "Each country's list held kind by kind against the official counts: rows corrected, copies removed, missing seats added."
+  "title": "Every country against its official count",
+  "date": "29 Nov 2026",
+  "text": "Each country's courts held kind by kind against the official counts (3,155 kinds of court, among them each US, Argentine, Australian, Canadian and Nigerian state's or province's own), counted as its law counts them. Corrected: 1,873 plural names made singular, 1,221 seats taken from the court's name, 154 courts ended by reforms, and every row given a `row_type` (9,004 numbered, 2,670 seats of a court, 233 courthouses). Removed ([`data/removed.csv`](data/removed.csv)): 2,966 copies of a court already listed at its town, 79 groupings of case law, 70 rows no kind of court fits. Added: 31,298 rows standing for 71,477 courts: each kind's missing seats from seat tables (62,304 courts), named lists found on official pages (847, mostly Tanzania's primary courts), one court per county or province where the count says so (636), and Spain's 7,690 justices of the peace from the statute. Listed now: 99.3 % of the 103,734 courts with professional judges; the added seats are about 89 % right by a web check of 1,000."
  }
 ]
