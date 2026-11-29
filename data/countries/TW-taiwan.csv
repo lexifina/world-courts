@@ -1,5 +1,6 @@
 id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
 court/tw/Q11074249,TW,Taiwan,Asia,Constitutional Court of the Republic of China,憲法法庭,highest,constitutional,Taipei,,25.038,121.562,1947,,yes,list compiled from Wikidata and court-system sources,https://cons.judicial.gov.tw/,Q11074249,
+court/tw/sweep-disciplinarycourt,TW,Taiwan,Asia,Disciplinary Court,懲戒法院,highest,Disciplinary Court,Taipei,Taipei City,25.0531,121.5264,2020,,yes,search of official pages: courts named (round 4),https://tpp.judicial.gov.tw/,,
 court/tw/highcourtofthetaiwangovernmentgeneral-25f88,TW,Taiwan,Asia,High Court of the Taiwan Government-General,臺灣總督府高等法院,highest,colonial,Taipei,,25.038,121.562,1896,1945,no,list compiled from Wikidata and court-system sources,,,
 court/tw/Q11091801,TW,Taiwan,Asia,Supreme Administrative Court of the Republic of China,最高行政法院,highest,administrative,Taipei,,25.037,121.512,1933,,yes,list compiled from Wikidata and court-system sources,http://tpa.judicial.gov.tw/,Q11091801,
 court/tw/Q722785,TW,Taiwan,Asia,Supreme Court of the Republic of China,最高法院,highest,civil and criminal,Taipei,,25.04,121.51,1927,,yes,list compiled from Wikidata and court-system sources,http://tps.judicial.gov.tw/english/,Q722785,

@@ -1,4 +1,5 @@
 id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
+court/no/sweep-courtofimpeachment,NO,Norway,Europe,Court of Impeachment,Riksretten,highest,Court of Impeachment,Oslo,Oslo,59.9127,10.7461,1814,,yes,search of official pages: courts named (round 4),https://www.stortinget.no/no/Stortinget-og-demokratiet/Arbeidet/Riksrett/,,
 court/no/Q1574420,NO,Norway,Europe,Supreme Court of Norway,Høyesterett,highest,civil and criminal,Oslo,,59.914,10.745,1815,,yes,list compiled from Wikidata and court-system sources,https://www.domstol.no/hoyesterett/,Q1574420,
 court/no/Q4249358,NO,Norway,Europe,Agder Court of Appeal,Agder lagmannsrett,appeal,civil and criminal,Skien,,59.208,9.553,1936,,yes,list compiled from Wikidata and court-system sources,http://www.domstol.no/agder,Q4249358,
 court/no/Q4249375,NO,Norway,Europe,Borgarting Court of Appeal,Borgarting lagmannsrett,appeal,civil and criminal,Oslo,,59.917,10.742,1890,,yes,list compiled from Wikidata and court-system sources,http://www.domstol.no/borgarting,Q4249375,

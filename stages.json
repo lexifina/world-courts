@@ -15,8 +15,13 @@
   "text": "Each kind of first-instance court checked against every district, county and municipality (GeoNames districts where a country has 50 or more, else towns of 5,000 or more: 51,379 units in 162 countries): 20,437 more courts (court sweep). Ids made unique: 39 ids had been shared by 163 rows; a shared id now ends in a short hash, and every other id is unchanged."
  },
  {
-  "title": "Next: official counts",
+  "title": "Official counts",
+  "date": "29 Nov 2026",
+  "text": "Country by country: the official number of each kind of court, from the judiciary's own pages and the laws that set the courts, then the courts still missing named from those pages: 1,472 more courts. Samples of 20 rows per country checked against the web: 23 % of 9,574 checked rows failed, mostly over what a row is (a seat of one court, a court that has closed, a numbered placeholder, a grouping of case law); Stage 5 corrects them."
+ },
+ {
+  "title": "Next: every country against its official count",
   "date": "planned",
-  "text": "Each country's official number of each kind of court, from its judiciary's own pages and the laws that set the courts (a search of official pages), and the list checked against it."
+  "text": "Each country's list held kind by kind against the official counts: rows corrected, copies removed, missing seats added."
  }
 ]

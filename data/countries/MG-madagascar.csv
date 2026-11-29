@@ -1,4 +1,5 @@
 id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
+court/mg/sweep-councilofstate,MG,Madagascar,Africa,Council of State,Conseil d'État,highest,Council of State,Antananarivo,Antananarivo,-18.9137,47.5361,2004,,yes,search of official pages: courts named (round 4),https://www.justice.mg/,,
 court/mg/Q136648316,MG,Madagascar,Africa,High Constitutional Court of Madagascar,Haute Cour constitutionnelle,highest,constitutional,Antananarivo,,-18.91,47.525,1975,,yes,list compiled from Wikidata and court-system sources,http://www.hcc.gov.mg/,Q136648316,
 court/mg/supremecourtofmadagascar-e27b9,MG,Madagascar,Africa,Supreme Court of Madagascar,Cour suprême,highest,civil and criminal,Antananarivo,,-18.91,47.525,1960,,yes,list compiled from Wikidata and court-system sources,,,
 court/mg/courtofappealofantananarivo-4ad28,MG,Madagascar,Africa,Court of Appeal of Antananarivo,Cour d'appel de Antananarivo,appeal,civil and criminal,Antananarivo,,-18.914,47.536,1960,,yes,list compiled from Wikidata and court-system sources,,,

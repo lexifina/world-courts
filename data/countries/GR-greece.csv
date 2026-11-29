@@ -1,6 +1,7 @@
 id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
 court/gr/councilofstateofgreece-4b374,GR,Greece,Europe,Council of State of Greece,Symvoulio tis Epikrateias,highest,administrative,Athens,,37.984,23.728,1929,,yes,list compiled from Wikidata and court-system sources,,,
 court/gr/Q174932,GR,Greece,Europe,Court of Cassation of Greece,Areios Pagos,highest,civil and criminal,Athens,,37.978,23.735,1834,,yes,list compiled from Wikidata and court-system sources,http://www.areiospagos.gr/,Q174932,
+court/gr/sweep-helleniccourtofaudit,GR,Greece,Europe,Hellenic Court of Audit,Ελεγκτικό Συνέδριο,highest,Hellenic Court of Audit,Athens,Attica,37.9838,23.7278,1833,,yes,search of official pages: courts named (round 4),https://www.elsyn.gr/,,
 court/gr/specialhighestcourt-ed92c,GR,Greece,Europe,Special Highest Court,Anotato Eidiko Dikastirio,highest,constitutional,Athens,,37.984,23.728,1975,,yes,list compiled from Wikidata and court-system sources,,,
 court/gr/administrativecourtofappealofathens-e804f,GR,Greece,Europe,Administrative Court of Appeal of Athens,Διοικητικό Εφετείο Athens,appeal,administrative,Athens,,37.984,23.728,1983,,yes,list compiled from Wikidata and court-system sources,,,
 court/gr/administrativecourtofappealofchania-e8a34,GR,Greece,Europe,Administrative Court of Appeal of Chania,Διοικητικό Εφετείο Chania,appeal,administrative,Chania,,35.511,24.029,1983,,yes,list compiled from Wikidata and court-system sources,,,
