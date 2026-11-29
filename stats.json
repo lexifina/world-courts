@@ -1,34 +1,34 @@
 {
- "rows": 49582,
- "sitting": 46584,
+ "rows": 64370,
+ "sitting": 60720,
  "tiers": {
-  "highest": 738,
-  "appeal": 2513,
-  "trial": 43333
+  "highest": 739,
+  "appeal": 2555,
+  "trial": 57426
  },
  "continents": {
-  "Asia": 13293,
-  "Europe": 9995,
-  "Africa": 4879,
-  "North America": 10588,
-  "South America": 7541,
-  "Oceania": 255,
+  "Asia": 17463,
+  "Europe": 13840,
+  "Africa": 5404,
+  "North America": 15235,
+  "South America": 8459,
+  "Oceania": 286,
   "International": 33
  },
  "sources": {
   "list compiled from Wikidata and court-system sources": 21050,
-  "court sweep: compiled list without a source page, confirmed twice or by local checks": 12393,
+  "court sweep: compiled list without a source page, confirmed twice or by local checks": 27181,
   "official or reference list": 15281,
   "OpenStreetMap courthouse": 16,
   "case-law collection (decisions on record)": 842
  },
  "countries": 216,
- "coverage": 55.9,
+ "coverage": 73.0,
  "est_total": 78107,
  "bins": {
-  "below 50 %": 41,
-  "50-80 %": 39,
-  "80-95 %": 46,
-  "95 % or more": 96
+  "50-80 %": 43,
+  "80-95 %": 52,
+  "95 % or more": 102,
+  "below 50 %": 25
  }
 }

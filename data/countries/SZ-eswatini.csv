@@ -1,5 +1,6 @@
 id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
 court/sz/Q135960328,SZ,Eswatini,Africa,Supreme Court of Eswatini,,highest,civil and criminal,Mbabane,,-26.317,31.133,1968,,yes,list compiled from Wikidata and court-system sources,https://www.wikidata.org/wiki/Q135960328,Q135960328,
+court/sz/sweep-bigbendmagistratescourt,SZ,Eswatini,Africa,Big Bend Magistrates' Court,Big Bend Magistrates' Court,trial,Magistrates' Court,Big Bend,Lubombo,-26.7905,31.9374,1968,,yes,"court sweep: compiled list without a source page, confirmed twice or by local checks",,,
 court/sz/Q135960237,SZ,Eswatini,Africa,High Court of Eswatini,,trial,civil and criminal,Mbabane,,-26.317,31.133,1968,,yes,list compiled from Wikidata and court-system sources,https://www.wikidata.org/wiki/Q135960237,Q135960237,
 court/sz/industrialcourtofeswatini-97bd4,SZ,Eswatini,Africa,Industrial Court of Eswatini,,trial,Industrial Court,Mbabane,Hhohho,-26.317,31.133,1980,,yes,"court sweep: compiled list without a source page, confirmed twice or by local checks",,,
 court/sz/manzinimagistratescourt-60d9e,SZ,Eswatini,Africa,Manzini Magistrates' Court,,trial,Magistrates' Court,Manzini,Manzini,-26.499,31.38,1968,,yes,"court sweep: compiled list without a source page, confirmed twice or by local checks",,,

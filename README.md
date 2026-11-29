@@ -1,23 +1,23 @@
 # World courts
 
-The world's courts, each at its seat, by tier and the years it sat (1867-2026): **49,582 courts in 216 countries and territories**, 46,584 of them sitting in 2026.
+The world's courts, each at its seat, by tier and the years it sat (1867-2026): **64,370 courts in 216 countries and territories**, 60,720 of them sitting in 2026.
 
 The list behind the [world law map](https://lexifina.com/watch/global-law/timeline). It is not finished: see [Coverage](#coverage).
 
 | Sitting in 2026 | Courts |
 |---|---|
-| Highest courts (supreme, constitutional, cassation; the top court of each state or province; international) | 738 |
-| Appeal courts | 2,513 |
-| Trial and specialised courts (first instance) | 43,333 |
+| Highest courts (supreme, constitutional, cassation; the top court of each state or province; international) | 739 |
+| Appeal courts | 2,555 |
+| Trial and specialised courts (first instance) | 57,426 |
 
 | Continent | Courts sitting in 2026 |
 |---|---|
-| Africa | 4,879 |
-| Asia | 13,293 |
-| Europe | 9,995 |
-| North America | 10,588 |
-| South America | 7,541 |
-| Oceania | 255 |
+| Africa | 5,404 |
+| Asia | 17,463 |
+| Europe | 13,840 |
+| North America | 15,235 |
+| South America | 8,459 |
+| Oceania | 286 |
 | International | 33 |
 
 ## Files
@@ -44,9 +44,9 @@ The list behind the [world law map](https://lexifina.com/watch/global-law/timeli
 
 | Source type | Courts |
 |---|---|
+| court sweep: compiled list without a source page, confirmed twice or by local checks | 27,181 |
 | list compiled from Wikidata and court-system sources | 21,050 |
 | official or reference list | 15,281 |
-| court sweep: compiled list without a source page, confirmed twice or by local checks | 12,393 |
 | case-law collection (decisions on record) | 842 |
 | OpenStreetMap courthouse | 16 |
 
@@ -60,39 +60,39 @@ Years: where a court's own founding year is unknown, `from` is the year its kind
 
 ## Coverage
 
-55.9 % of the world's courts sitting in 2026, against an estimated 78,107. The estimate is each country's court system as its official numbers count it (official numbers of each kind of court; mostly "medium" confidence), so it is a guide, not a census.
+73.0 % of the world's courts sitting in 2026, against an estimated 78,107. The estimate is each country's court system as its official numbers count it (official numbers of each kind of court; mostly "medium" confidence), so it is a guide, not a census.
 
 | Countries | |
 |---|---|
-| 95 % or more of their estimated total | 96 |
-| 80-95 % of their estimated total | 46 |
-| 50-80 % of their estimated total | 39 |
-| below 50 % of their estimated total | 41 |
+| 95 % or more of their estimated total | 102 |
+| 80-95 % of their estimated total | 52 |
+| 50-80 % of their estimated total | 43 |
+| below 50 % of their estimated total | 25 |
 
 Largest gaps:
 
 | Country | Listed | Estimated | Covered |
 |---|---|---|---|
-| United States | 7,219 | 15,389 | 47 % |
-| Russia | 2,287 | 10,156 | 23 % |
-| Brazil | 3,399 | 7,295 | 47 % |
-| Mexico | 1,152 | 4,541 | 25 % |
-| Turkey | 759 | 2,632 | 29 % |
-| India | 1,443 | 2,539 | 57 % |
-| Tanzania | 152 | 1,202 | 13 % |
-| Iran | 106 | 1,041 | 10 % |
-| Pakistan | 524 | 976 | 54 % |
-| Chile | 430 | 838 | 51 % |
-| Zambia | 142 | 543 | 26 % |
+| United States | 10,550 | 15,389 | 69 % |
+| Russia | 5,925 | 10,156 | 58 % |
+| Brazil | 3,719 | 7,295 | 51 % |
+| Mexico | 2,143 | 4,541 | 47 % |
+| Tanzania | 284 | 1,202 | 24 % |
+| India | 1,812 | 2,539 | 71 % |
+| Zambia | 171 | 543 | 31 % |
 | China | 3,318 | 3,650 | 91 % |
-| Sierra Leone | 22 | 312 | 7 % |
-| Uzbekistan | 121 | 410 | 30 % |
-| Venezuela | 324 | 577 | 56 % |
+| Pakistan | 677 | 976 | 69 % |
+| Sierra Leone | 24 | 312 | 8 % |
+| Iran | 806 | 1,041 | 77 % |
+| Afghanistan | 219 | 433 | 51 % |
+| Yemen | 143 | 309 | 46 % |
+| Maldives | 42 | 194 | 22 % |
+| Myanmar | 326 | 478 | 68 % |
 
 ## Stages
 
 1. **First list** (29 Nov 2026). The courts of the world law map: highest and appeal courts of every country, first-instance courts from national court lists, Wikidata and court-system sources, international courts, and a first court sweep (12,393 courts).
-2. **Next: second sweep** (planned). The gaps left after the first sweep, region by region (about 7,000 more courts, among them US county and municipal courts, Mexico's and Brazil's first-instance courts, Russia's justices of the peace).
+2. **Second sweep** (29 Nov 2026). The gaps left after the first sweep, region by region and kind by kind: 14,788 more courts (court sweep, local checks), among them US county and municipal courts, Russia's city district courts, garrison military courts and justices of the peace (one entry per town), Turkey's and Iran's first-instance courts, and Mexico's state courts.
 3. **Next: every district on Earth** (planned). Each kind of court checked against every district, county and municipality (GeoNames' 47,752 units), so that no court depends on being remembered; each country then gets a coverage status: complete, partial or unknown.
 
 ## Licence
