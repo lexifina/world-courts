@@ -10,8 +10,13 @@
   "text": "The gaps left after the first sweep, region by region and kind by kind: 14,788 more courts (court sweep, local checks), among them US county and municipal courts, Russia's city district courts, garrison military courts and justices of the peace (one entry per town), Turkey's and Iran's first-instance courts, and Mexico's state courts."
  },
  {
-  "title": "Next: every district on Earth",
+  "title": "Every district checked",
+  "date": "29 Nov 2026",
+  "text": "Each kind of first-instance court checked against every district, county and municipality (GeoNames districts where a country has 50 or more, else towns of 5,000 or more: 51,379 units in 162 countries): 20,437 more courts (court sweep). Ids made unique: 39 ids had been shared by 163 rows; a shared id now ends in a short hash, and every other id is unchanged."
+ },
+ {
+  "title": "Next: official counts",
   "date": "planned",
-  "text": "Each kind of court checked against every district, county and municipality (GeoNames' 47,752 units), so that no court depends on being remembered; each country then gets a coverage status: complete, partial or unknown."
+  "text": "Each country's official number of each kind of court, from its judiciary's own pages and the laws that set the courts (a search of official pages), and the list checked against it."
  }
 ]
