@@ -1,0 +1,5 @@
+id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
+court/im/highcourtofjusticeoftheisleofmanstaffofg-cb00d,IM,Isle of Man,Europe,High Court of Justice of the Isle of Man (Staff of Government Division),,highest,civil and criminal,Douglas,,54.15,-4.478,1883,,yes,list compiled from Wikidata and court-system sources,,,
+court/im/courtofgeneralgaoldelivery-6b479,IM,Isle of Man,Europe,Court of General Gaol Delivery,,trial,Court of General Gaol Delivery,Douglas,,54.15,-4.483,1883,,yes,"court sweep: compiled list without a source page, confirmed twice or by local checks",,,
+court/im/courtsofsummaryjurisdiction-1f054,IM,Isle of Man,Europe,Courts of Summary Jurisdiction,,trial,Courts of Summary Jurisdiction,Douglas,,54.15,-4.483,1883,,yes,"court sweep: compiled list without a source page, confirmed twice or by local checks",,,
+court/im/highcourtofjusticeoftheisleofman-a4a77,IM,Isle of Man,Europe,High Court of Justice of the Isle of Man,,trial,civil and criminal,Douglas,,54.15,-4.478,1883,,yes,list compiled from Wikidata and court-system sources,https://www.courts.im/,,

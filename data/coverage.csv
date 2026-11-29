@@ -1,0 +1,224 @@
+country_code,country,courts_listed_sitting_2026,estimated_total_2026,coverage_percent,estimate_confidence
+AF,Afghanistan,188,433,43,medium
+AX,Aland Islands,1,2,50,high
+AL,Albania,19,21,90,high
+DZ,Algeria,294,343,86,medium
+AD,Andorra,4,4,100,high
+AO,Angola,68,72,94,medium
+AI,Anguilla,1,4,25,high
+AG,Antigua and Barbuda,4,7,57,medium
+AR,Argentina,1036,919,100,medium
+AM,Armenia,18,20,90,high
+AW,Aruba,0,3,0,high
+AU,Australia,49,57,86,high
+AT,Austria,141,153,92,high
+AZ,Azerbaijan,106,117,91,high
+BS,Bahamas,3,20,15,medium
+BH,Bahrain,11,11,100,high
+BD,Bangladesh,159,181,88,medium
+BB,Barbados,3,9,33,high
+BY,Belarus,50,159,31,medium
+BE,Belgium,236,233,100,high
+BZ,Belize,10,14,71,medium
+BJ,Benin,37,39,95,medium
+BM,Bermuda,2,4,50,high
+BT,Bhutan,26,37,70,high
+BO,Bolivia,20,12,100,medium
+BA,Bosnia and Herzegovina,82,82,100,high
+BW,Botswana,31,33,94,medium
+BR,Brazil,3399,7295,47,medium
+VG,British Virgin Islands,1,4,25,high
+BN,Brunei,12,13,92,high
+BG,Bulgaria,178,181,98,high
+BF,Burkina Faso,45,46,98,medium
+BI,Burundi,56,150,37,medium
+CV,Cabo Verde,18,19,95,high
+KH,Cambodia,31,32,97,high
+CM,Cameroon,125,179,70,medium
+CA,Canada,479,43,100,high
+KY,Cayman Islands,2,3,67,high
+CF,Central African Republic,30,35,86,medium
+TD,Chad,31,31,100,medium
+CL,Chile,430,838,51,medium
+CN,China,3318,3650,91,medium
+CO,Colombia,1358,1444,94,medium
+KM,Comoros,13,13,100,medium
+CK,Cook Islands,2,3,67,high
+CR,Costa Rica,297,300,99,medium
+HR,Croatia,68,68,100,high
+CU,Cuba,161,184,88,high
+CW,Curaçao,0,3,0,high
+CY,Cyprus,23,22,100,high
+CZ,Czechia,101,99,100,high
+CI,Côte d’Ivoire,45,47,96,medium
+CD,DR Congo,169,342,49,medium
+DK,Denmark,31,32,97,high
+DJ,Djibouti,4,6,67,medium
+DM,Dominica,4,6,67,medium
+DO,Dominican Republic,206,235,88,medium
+EC,Ecuador,50,27,100,medium
+EG,Egypt,209,291,72,medium
+SV,El Salvador,76,1,100,medium
+GQ,Equatorial Guinea,27,33,82,low
+ER,Eritrea,8,9,89,medium
+EE,Estonia,9,9,100,high
+SZ,Eswatini,10,15,67,medium
+ET,Ethiopia,20,22,91,medium
+FK,Falkland Islands,0,4,0,high
+FO,Faroe Islands,1,3,33,high
+FJ,Fiji,15,22,68,medium
+FI,Finland,43,37,100,high
+FR,France,754,748,100,high
+GA,Gabon,32,33,97,medium
+GM,Gambia,22,61,36,medium
+GE,Georgia,35,28,100,medium
+DE,Germany,1411,1095,100,high
+GH,Ghana,270,246,100,medium
+GI,Gibraltar,2,4,50,high
+GR,Greece,129,129,100,medium
+GL,Greenland,6,6,100,high
+GD,Grenada,7,8,88,medium
+GU,Guam,1,3,33,high
+GT,Guatemala,172,414,42,medium
+GG,Guernsey,4,5,80,high
+GN,Guinea,41,46,89,medium
+GW,Guinea-Bissau,43,49,88,medium
+GY,Guyana,12,10,100,medium
+HT,Haiti,114,212,54,medium
+HN,Honduras,302,441,68,medium
+HK,Hong Kong,16,17,94,high
+HU,Hungary,140,,,
+IS,Iceland,10,12,83,high
+IN,India,1443,2539,57,medium
+ID,Indonesia,913,926,99,high
+IR,Iran,106,1041,10,medium
+IQ,Iraq,41,24,100,medium
+IE,Ireland,55,37,100,high
+IM,Isle of Man,4,4,100,high
+IL,Israel,70,73,96,medium
+IT,Italy,897,878,100,high
+JM,Jamaica,37,19,100,high
+JP,Japan,960,548,100,high
+JE,Jersey,5,6,83,high
+JO,Jordan,92,164,56,medium
+KZ,Kazakhstan,359,372,97,medium
+KE,Kenya,279,334,84,medium
+KI,Kiribati,5,26,19,medium
+XK,Kosovo,12,11,100,high
+KW,Kuwait,17,17,100,medium
+KG,Kyrgyzstan,59,74,80,medium
+LA,Laos,22,22,100,medium
+LV,Latvia,16,16,100,high
+LB,Lebanon,27,28,96,medium
+LS,Lesotho,13,14,93,medium
+LR,Liberia,41,169,24,medium
+LY,Libya,34,32,100,medium
+LI,Liechtenstein,5,5,100,high
+LT,Lithuania,24,22,100,high
+LU,Luxembourg,13,15,87,high
+MO,Macau,4,4,100,high
+MG,Madagascar,62,64,97,medium
+MW,Malawi,37,41,90,medium
+MY,Malaysia,403,406,99,medium
+MV,Maldives,27,194,14,medium
+ML,Mali,96,86,100,medium
+MT,Malta,9,9,100,high
+MH,Marshall Islands,4,28,14,medium
+MR,Mauritania,74,92,80,medium
+MU,Mauritius,15,16,94,medium
+MX,Mexico,1152,4541,25,medium
+FM,Micronesia,8,6,100,medium
+MD,Moldova,23,20,100,medium
+MC,Monaco,5,7,71,high
+MN,Mongolia,123,114,100,medium
+ME,Montenegro,26,26,100,high
+MS,Montserrat,1,4,25,high
+MA,Morocco,136,141,96,high
+MZ,Mozambique,111,192,58,medium
+MM,Myanmar,324,478,68,medium
+NA,Namibia,38,38,100,high
+NR,Nauru,3,4,75,high
+NP,Nepal,85,88,97,high
+NL,Netherlands,23,21,100,high
+NZ,New Zealand,81,85,95,high
+NI,Nicaragua,167,199,84,medium
+NE,Niger,56,57,98,medium
+NG,Nigeria,262,64,100,medium
+NU,Niue,0,3,0,high
+KP,North Korea,15,14,100,low
+MK,North Macedonia,35,35,100,high
+NO,Norway,55,55,100,high
+OM,Oman,39,59,66,medium
+PK,Pakistan,524,976,54,medium
+PW,Palau,5,4,100,high
+PS,Palestine,24,36,67,low
+PA,Panama,115,150,77,medium
+PG,Papua New Guinea,40,62,65,medium
+PY,Paraguay,145,374,39,medium
+PE,Peru,654,43,100,medium
+PH,Philippines,1336,1348,99,medium
+PN,Pitcairn Islands,3,4,75,medium
+PL,Poland,368,405,91,high
+PT,Portugal,57,59,97,high
+PR,Puerto Rico,14,17,82,high
+QA,Qatar,5,6,83,high
+CG,Republic of Congo,20,21,95,medium
+RO,Romania,241,244,99,high
+RU,Russia,2287,10156,23,medium
+RW,Rwanda,62,62,100,high
+KN,Saint Kitts and Nevis,5,7,71,high
+LC,Saint Lucia,6,6,100,high
+PM,Saint Pierre and Miquelon,0,3,0,high
+VC,Saint Vincent and the Grenadines,5,7,71,medium
+WS,Samoa,4,8,50,medium
+SM,San Marino,2,2,100,high
+SA,Saudi Arabia,102,237,43,medium
+SN,Senegal,78,87,90,medium
+RS,Serbia,161,160,100,high
+SC,Seychelles,4,5,80,high
+SL,Sierra Leone,22,312,7,medium
+SG,Singapore,6,7,86,high
+SK,Slovakia,51,51,100,high
+SI,Slovenia,65,67,97,high
+SB,Solomon Islands,7,7,100,medium
+SO,Somalia,61,129,47,low
+ZA,South Africa,1006,954,100,medium
+KR,South Korea,209,187,100,high
+SS,South Sudan,30,94,32,medium
+ES,Spain,537,526,100,high
+LK,Sri Lanka,252,243,100,medium
+SD,Sudan,37,20,100,medium
+SR,Suriname,5,6,83,high
+SE,Sweden,149,74,100,high
+CH,Switzerland,186,179,100,medium
+SY,Syria,29,30,97,low
+ST,São Tomé and Príncipe,3,5,60,high
+TW,Taiwan,37,37,100,high
+TJ,Tajikistan,74,83,89,high
+TZ,Tanzania,152,1202,13,medium
+TH,Thailand,272,292,93,high
+TL,Timor-Leste,5,5,100,high
+TG,Togo,27,28,96,medium
+TO,Tonga,7,9,78,medium
+TT,Trinidad and Tobago,16,19,84,high
+TN,Tunisia,118,132,89,high
+TR,Turkey,759,2632,29,medium
+TM,Turkmenistan,12,9,100,medium
+TC,Turks and Caicos Islands,0,3,0,high
+TV,Tuvalu,4,20,20,medium
+UG,Uganda,167,330,51,medium
+UA,Ukraine,758,758,100,high
+AE,United Arab Emirates,25,33,76,medium
+GB,United Kingdom,485,278,100,high
+US,United States,7219,15389,47,medium
+VI,United States Virgin Islands,1,3,33,high
+UY,Uruguay,108,162,67,medium
+UZ,Uzbekistan,121,410,30,medium
+VU,Vanuatu,12,14,86,medium
+VA,Vatican City,4,3,100,high
+VE,Venezuela,324,577,56,medium
+VN,Vietnam,376,417,90,medium
+WF,Wallis and Futuna,0,3,0,high
+YE,Yemen,81,309,26,low
+ZM,Zambia,142,543,26,medium
+ZW,Zimbabwe,48,68,71,medium

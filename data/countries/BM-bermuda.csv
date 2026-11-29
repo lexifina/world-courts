@@ -1,0 +1,3 @@
+id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
+court/bm/courtofappealforbermuda-e7e6c,BM,Bermuda,North America,Court of Appeal for Bermuda,,highest,civil and criminal,Hamilton,,32.295,-64.783,1964,,yes,list compiled from Wikidata and court-system sources,,,
+court/bm/Q113006163,BM,Bermuda,North America,Supreme Court of Bermuda,,highest,civil and criminal,Hamilton,,32.295,-64.783,1905,,yes,list compiled from Wikidata and court-system sources,https://www.gov.bm/supreme-court,Q113006163,

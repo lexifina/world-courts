@@ -1,0 +1,5 @@
+id,country_code,country,continent,name,native_name,tier,type,seat,region,latitude,longitude,from,to,sitting_2026,source_type,source_url,wikidata,website
+court/ad/Q20106643,AD,Andorra,Europe,Constitutional Court of Andorra,Tribunal Constitucional,highest,constitutional,Andorra la Vella,,42.507,1.521,1993,,yes,list compiled from Wikidata and court-system sources,https://www.tribunalconstitucional.ad/,Q20106643,
+court/ad/highcourtofjusticeofandorra-fff30,AD,Andorra,Europe,High Court of Justice of Andorra,Tribunal Superior de Justícia,highest,civil and criminal,Andorra la Vella,,42.507,1.522,1993,,yes,list compiled from Wikidata and court-system sources,,,
+court/ad/Q8240127,AD,Andorra,Europe,Batllia of Andorra (Court of First Instance),Batllia d'Andorra,trial,civil and criminal,Andorra la Vella,,42.505,1.525,1993,,yes,list compiled from Wikidata and court-system sources,https://www.wikidata.org/wiki/Q8240127,Q8240127,
+court/ad/Q112657320,AD,Andorra,Europe,Tribunal de Corts,Tribunal de Corts,trial,criminal,Andorra la Vella,,42.504,1.519,1993,,yes,list compiled from Wikidata and court-system sources,https://en.wikipedia.org/wiki/Tribunal_de_Corts,Q112657320,
