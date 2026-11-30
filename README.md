@@ -59,16 +59,16 @@ Each kind of court is held against its official count, from the judiciary's page
 | Courts with professional judges (lawyers) | 103,476 | 102,358 | 98.9 % |
 | Courts with judges who are not lawyers | 36,756 | 32,156 | 87.5 % |
 
-Courts with judges who are not lawyers are set up by law like any other: justices of the peace, village and customary courts. Uganda's some 83,000 local council courts are left out: no list names them. The largest:
+Courts with judges who are not lawyers are **official courts**: each is part of its country's court system, created by statute and given its powers by the legislature, like any other court. Most are justices of the peace and village or customary courts, whose judges are lay members of the community. Uganda's some 83,000 local council courts (Local Council Courts Act 2006) are left out of the count: no list names them. The largest:
 
-| Country | Court | Official count | Listed |
-|---|---|---|---|
-| Spain | justices of the peace | 7,700 | 7,700 |
-| Peru | lay peace courts | 5,973 | 5,973 |
-| Venezuela | communal peace courts | 4,862 | 4,858 |
-| Bangladesh | village court | 4,578 | 11 |
-| Papua New Guinea | village court | 1,680 | 1,680 |
-| South Africa | traditional courts | 1,500 | 1,500 |
+| Country | Court | Set up by | Official count | Listed |
+|---|---|---|---|---|
+| Spain | justices of the peace | Ley Orgánica del Poder Judicial, art. 99 | 7,700 | 7,700 |
+| Peru | lay peace courts | Ley de Justicia de Paz (Ley 29824) | 5,973 | 5,973 |
+| Venezuela | communal peace courts | Ley Orgánica de la Jurisdicción Especial de la Justicia de Paz Comunal | 4,862 | 4,858 |
+| Bangladesh | village court | Village Courts Act 2006 | 4,578 | 11 |
+| Papua New Guinea | village court | Village Courts Act 1989 | 1,680 | 1,680 |
+| South Africa | traditional courts | Traditional Courts Act 2022; Black Administration Act 1927 | 1,500 | 1,500 |
 
 
 Largest gaps: Mexico (3,975 of 4,234), Russia (10,082 of 10,265), Uganda (405 of 505), South Africa (751 of 836), Turkey (10,552 of 10,630).
