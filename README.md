@@ -61,9 +61,22 @@ Each kind of court is held against its official count, from the judiciary's page
 
 Largest gaps: Mexico (3,975 of 4,234), Russia (10,082 of 10,265), Uganda (405 of 505), South Africa (751 of 836), Turkey (10,552 of 10,630).
 
-## Seats
+## Courts and places
 
-A court is counted once, however many towns it sits in: England and Wales's County Court is one court with some 140 hearing centres. Its other towns are `seat` rows with its `id` in `court_id`, so maps show every place while counts stay by court. 17,615 of the 22,654 other places in the official lists are listed (77.8 %). Largest gaps: United States (1,694 of 3,164), South Africa (16 of 765), Canada (541 of 1,224), Australia (655 of 1,045), Nigeria (79 of 415).
+A **court** is one court in law. A **place** is a town or building where a court sits. The two are counted apart:
+
+- One court can sit in many places. England and Wales's County Court is **one court** with some **140 places** (hearing centres). Its main place is the `seat` of its row; each other place is a row of its own with `row_type` `seat`, counts 0 courts, and names its court in `court_id`.
+- Many courts can share one place. A courthouse with a district court and a family court holds **two courts**, each with its own row.
+- A row can stand for several courts. Where only the number of courts of one kind in a town is known, one row (`row_type` `courts`) counts them all in `courts_here`.
+
+| | |
+|---|---|
+| Courts sitting in 2026 (the sum of `courts_here`) | 145,683 |
+| Rows for courts | 105,965, of which 7,017 stand for 46,728 courts |
+| Other places where courts sit (`seat` rows) | 19,750 |
+| Other places the official lists give | 22,654, of which 77.8 % are listed |
+
+Largest gaps in other places: United States (1,694 of 3,164), South Africa (16 of 765), Canada (541 of 1,224), Australia (655 of 1,045), Nigeria (79 of 415).
 
 ## Taxonomy
 
