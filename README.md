@@ -1,21 +1,21 @@
 # World courts
 
-The world's courts and the towns they sit in, by level, subject and the years each sat (1867-2026): **119,140 rows in 237 countries and territories**: 145,684 courts sitting in 2026, each counted once as its country's law counts it, and 8,137 other places where they sit, each linked to its court.
+The world's courts and the towns they sit in, by level, subject and the years each sat (1867-2026): **130,752 rows in 237 countries and territories**: 145,683 courts sitting in 2026, each counted once as its country's law counts it, and 19,750 other places where they sit, each linked to its court.
 
 The list behind the [world law map](https://lexifina.com/watch/global-law/timeline), held against each country's official count of each kind of court: **98.9 % of the 103,476 courts with professional judges are listed** (in 149 countries, 99.5 % or more), and 87.5 % of the 36,756 lay and community courts (justices of the peace, village, customary and other local courts; Uganda's 83,082 village council courts, which no list names, left out). About 89 % of the seats added from the seat tables checked out: see [Accuracy](#accuracy).
 
-Where courts sit: of the 22,654 other places the official lists give for courts with professional judges that sit in more than one town, 6,873 (30.3 %) are listed: see [Seats](#seats).
+Where courts sit: of the 22,654 other places the official lists give for courts with professional judges that sit in more than one town, 17,615 (77.8 %) are listed: see [Seats](#seats).
 
 | Sitting in 2026, by level | Courts | of them with lay or community judges |
 |---|---|---|
 | Highest courts of a country | 519 | 0 |
 | Highest courts of a state or province | 329 | 0 |
 | Appeal courts | 3,727 | 1 |
-| First-instance courts | 67,248 | 161 |
+| First-instance courts | 67,247 | 161 |
 | Lower courts (justices of the peace, magistrates', municipal, police, village and customary courts) | 73,815 | 31,635 |
 | International courts | 46 | 0 |
 
-Judges: 110,519 courts have professional judges, 31,797 lay or community judges; 3,368 are not matched to a kind of court. Definitions: [Taxonomy](#taxonomy).
+Judges: 110,518 courts have professional judges, 31,797 lay or community judges; 3,368 are not matched to a kind of court. Definitions: [Taxonomy](#taxonomy).
 
 | By subject (`jurisdiction`) | Courts | |
 |---|---|---|
@@ -23,7 +23,7 @@ Judges: 110,519 courts have professional judges, 31,797 lay or community judges;
 | criminal | 11,505 | 7.9 % |
 | customary and community | 11,364 | 7.8 % |
 | civil | 7,419 | 5.1 % |
-| family and juvenile | 5,211 | 3.6 % |
+| family and juvenile | 5,210 | 3.6 % |
 | several specialised | 3,996 | 2.7 % |
 | labour and social | 3,832 | 2.6 % |
 | administrative | 2,057 | 1.4 % |
@@ -41,7 +41,7 @@ Judges: 110,519 courts have professional judges, 31,797 lay or community judges;
 | Africa | 19,637 |
 | Asia | 31,274 |
 | Europe | 26,101 |
-| North America | 29,499 |
+| North America | 29,498 |
 | South America | 37,010 |
 | Oceania | 2,117 |
 | International | 46 |
@@ -80,18 +80,20 @@ Judges: 110,519 courts have professional judges, 31,797 lay or community judges;
 
 | Source type | Rows |
 |---|---|
-| court sweep: compiled list without a source page, confirmed twice or by local checks | 43,021 |
+| court sweep: compiled list without a source page, confirmed twice or by local checks | 43,019 |
 | seat table without a source page, checked against the official count | 21,898 |
-| list compiled from Wikidata and court-system sources | 20,648 |
+| list compiled from Wikidata and court-system sources | 20,649 |
 | official or reference list | 15,213 |
+| official list: Supreme People's Court, National People's Tribunal Information Network (rmft.court.gov.cn) | 10,580 |
 | statute: one court per municipality (GeoNames municipalities) | 7,690 |
-| search of official pages: places of sitting | 3,782 |
+| search of official pages: places of sitting | 3,781 |
 | search of official pages: courts named | 1,409 |
-| reference list: Free Law Project courts-db (BSD-2-Clause) | 791 |
+| reference list: Free Law Project courts-db (BSD-2-Clause) | 790 |
 | search of official pages: named list checked against the official count | 759 |
 | case-law collection (decisions on record) | 708 |
 | official count, one court per county, district, state or province (GeoNames seats) | 624 |
 | official directory (CC-BY-4.0), via justicedao ipfs_world_courts | 503 |
+| official pages found by search (61 sites; the page is in each row) | 494 |
 | statute: 28 U.S.C. chapter 5, places of holding court | 356 |
 | reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org) | 323 |
 | the seat of a court whose other towns are listed (no source page) | 208 |
@@ -99,12 +101,19 @@ Judges: 110,519 courts have professional judges, 31,797 lay or community judges;
 | official directory: EU e-Justice European Court Database | 198 |
 | official directory: NSW Local Court court locations, Department of Communities and Justice (CC BY 4.0) | 163 |
 | official directory: GOV.UK Find a Court or Tribunal (HMCTS) | 153 |
+| official dataset: Department of Planning, Monitoring and Evaluation GIS, courts (DoJ 2021) | 119 |
 | official directory: Courts Service of Ireland, Active Courthouses open data (CC BY 4.0) | 111 |
+| statutory instrument: Uganda Magisterial Areas Instrument 2017 | 110 |
+| official directory: Judiciary of Tanzania, court map (JMAP) | 107 |
+| official dataset: HIFLD / USGS Courthouses (US government work, public domain) | 74 |
 | official directory: Queensland Government courthouse and QGAP locations (CC BY 4.0) | 68 |
 | official directory: Annuaire de l'administration, Service-Public.gouv.fr / DILA (Licence Ouverte 2.0) | 56 |
 | official dataset: Court Locations (Victoria), DataVic (CC BY) | 52 |
+| official list: United States Tax Court places of trial (US government work) | 43 |
+| official notice: Namibia Government Gazette, Government Notice 22 of 1994 (places of magistrates' courts), as amended 1999 | 31 |
 | official dataset: Geoscience Australia Judicial Courts (CC BY 4.0) | 28 |
 | official directory (see source terms), via justicedao ipfs_world_courts | 25 |
+| official directory: Saskatchewan Law Courts, Provincial Court locations and sitting times | 23 |
 | BIA Courts of Indian Offenses list; reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org) | 17 |
 | OpenStreetMap courthouse | 16 |
 | official directory: DataBC Court Locations (Open Government Licence - British Columbia) | 16 |
@@ -112,25 +121,34 @@ Judges: 110,519 courts have professional judges, 31,797 lay or community judges;
 | official directory (etalab-2.0 (Licence Ouverte 2.0 / Open Licence 2.0)), via justicedao ipfs_world_courts | 14 |
 | official (Council of Europe, list of participating administrative tribunals) | 11 |
 | official directory (ES-datos.gob.es-reutilizacion (condiciones generales; attribution required)), via justicedao ipfs_world_courts | 11 |
+| official directory: Manitoba Courts, Provincial Court locations | 8 |
+| official dataset: Ministère de la Justice, données géocodées des structures de la justice, data.gouv.fr (Licence Ouverte 2.0) | 7 |
+| official dataset: Ministério da Justiça, Justiça no mapa, dados.gov.pt (CC BY 4.0) | 7 |
 | official dataset: NSW Spatial Services Justice Facilities, court houses (Creative Commons) | 4 |
 | the court its seats belong to (seat from its name, GeoNames) | 4 |
+| official report: Judiciary of Kenya, State of the Judiciary and Administration of Justice Report 2024/25 | 4 |
 | official (CNMI Judiciary) | 4 |
 | official (Washington Courts, tribal court directory) | 4 |
+| official list: National Industrial Court of Nigeria, divisions and registries | 3 |
 | official (American Samoa Code Title 3, via PacLII) | 2 |
 | official (BIOT Administration, Courts Ordinance 1983) | 2 |
 | official (Staatsblad 2010, 335) | 2 |
 | official directory (Art. 4 Polish Copyright Act (official material)), via justicedao ipfs_world_courts | 2 |
+| official dataset: Western Cape Government GIS, national facilities: courts | 2 |
 | official (UK legislation: Turks and Caicos Islands Constitution Order 2006, Part VI; Attorney General's Chambers speeches) | 2 |
 | official tourism site of the territory (government-run); structure confirmed by the AG's Chambers pages | 2 |
 | official (US Department of Justice country page; American Samoa Code Title 3) | 1 |
 | official (Staatsblad 2010, 335: Rijkswet Gemeenschappelijk Hof van Justitie) | 1 |
 | official (BIOT Administration, Courts Ordinance 1983); BAILII judgments headed London | 1 |
 | official (BIOT Administration, Courts Ordinance 1983 and rules) | 1 |
+| official directory: Courts of Nova Scotia, locations | 1 |
 | official directory (facts-only (court name and postal address) from the official Justizportal des Bundes und der Länder court directory, archived copy), via justicedao ipfs_world_courts | 1 |
+| official dataset: Bayerisches Staatsministerium der Justiz, Verwaltungsatlas WFS (CC BY 4.0) | 1 |
 | official (Court of Justice of the EU) | 1 |
 | official (Niue Government Gazette 04/2026; Niue Act 1966 on PacLII) | 1 |
 | PacLII (Pacific legal information institute) court page | 1 |
 | official (US District Court for the NMI) | 1 |
+| official dataset: Ministerstwo Sprawiedliwości, lista sądów powszechnych, dane.gov.pl (CC0) | 1 |
 | official (St Helena Government, Courts (Appeals and Rules) Ordinance) | 1 |
 | official (St Helena Government ordinances; one of four courts of the territory) | 1 |
 | official (St Helena Government, Magistrates' Court (Ascension) Ordinance) | 1 |
@@ -164,7 +182,7 @@ Each country's official number of each kind of court in 2026 ([`data/kinds.csv`]
 | Courts with professional judges | 103,476 | 102,358 | 98.9 % |
 | Lay and community courts (without Uganda's village council courts) | 36,756 | 32,156 | 87.5 % |
 
-Listed is capped at each kind's count. The rows themselves count 8,297 more courts with professional judges than the official totals (4,571 in the United States, 857 in Brazil): a row beyond its kind's count stays unless it is shown to be a copy, and India's and Pakistan's subordinate courts, counted by judge post, are outside the totals.
+Listed is capped at each kind's count. The rows themselves count 8,296 more courts with professional judges than the official totals (4,570 in the United States, 857 in Brazil): a row beyond its kind's count stays unless it is shown to be a copy, and India's and Pakistan's subordinate courts, counted by judge post, are outside the totals.
 
 | Countries, by courts with professional judges listed | |
 |---|---|
@@ -195,28 +213,28 @@ Largest gaps (courts with professional judges):
 
 ## Seats
 
-A court is counted once, however many towns it sits in. England and Wales's County Court is one court that sits in some 140 hearing centres, and Ireland's District Court is one court with nearly 100 venues. A court's other towns are `seat` rows (8,137, for 2,570 courts), each with its court's `id` in `court_id`. A map can show every place courts sit while the counts stay by court.
+A court is counted once, however many towns it sits in. England and Wales's County Court is one court that sits in some 140 hearing centres, and Ireland's District Court is one court with nearly 100 venues. A court's other towns are `seat` rows (19,750, for 5,337 courts), each with its court's `id` in `court_id`. A map can show every place courts sit while the counts stay by court.
 
 Each kind of court was classified, from the judiciary's pages and the laws that set the courts, as sitting in one place or in several, with the number of places its official list gives ([`data/kinds.csv`](data/kinds.csv): `sits_in`, `other_places_official`, `other_places_listed`, `places_source`). 578 kinds sit in several places.
 
 | Courts with professional judges | Official lists | Listed | |
 |---|---|---|---|
-| Other places they sit in | 22,654 | 6,873 | 30.3 % |
+| Other places they sit in | 22,654 | 17,615 | 77.8 % |
 
 Largest gaps:
 
 | Country | Other places listed | In the official lists | |
 |---|---|---|---|
-| China | 410 | 11,088 | 3.7 % |
-| United States | 1,677 | 3,164 | 53.0 % |
+| United States | 1,694 | 3,164 | 53.5 % |
 | South Africa | 16 | 765 | 2.1 % |
-| Canada | 525 | 1,224 | 42.9 % |
-| Australia | 628 | 1,045 | 60.1 % |
+| Canada | 541 | 1,224 | 44.2 % |
+| Australia | 655 | 1,045 | 62.7 % |
 | Nigeria | 79 | 415 | 19.0 % |
 | Russia | 136 | 421 | 32.3 % |
-| Pakistan | 134 | 344 | 39.0 % |
-| United Kingdom | 439 | 580 | 75.7 % |
+| Pakistan | 144 | 344 | 41.9 % |
+| United Kingdom | 458 | 580 | 79.0 % |
 | Algeria | 1 | 115 | 0.9 % |
+| China | 10,975 | 11,088 | 99.0 % |
 | Namibia | 1 | 47 | 2.1 % |
 | Zimbabwe | 9 | 55 | 16.4 % |
 
@@ -225,6 +243,13 @@ How the seats were found (Stage 8):
 - **Every row reviewed with its kind** (against official pages, one kind of court at a time): a row is a court of the kind, a seat of another row's court, a copy, a court of another kind, closed, or made up. Rows that counted one court once per town became seats of that court, which now has a single row under its own name at its main seat. Made-up rows were removed, and courts that no longer sit got their last year.
 - **The other towns of each court** of a kind still short of its official places, from official pages (a few courts at a time).
 - **Courthouses on public maps**: the courthouse locations of endomorphosis/world_courts (ODbL) with no court of ours within 5 km were checked one by one against official pages. They were used only to choose where to look; nothing of theirs is copied. Positions are from GeoNames.
+
+How the places were found (Stage 9):
+- **China's people's tribunals**: the Supreme People's Court's National People's Tribunal Information Network (rmft.court.gov.cn) lists every people's court and its tribunals. 10,593 tribunals are seats of their basic people's court, placed with GeoNames' Chinese place names.
+- **Official lists, read whole**: courthouse buildings of HIFLD/USGS (US government work), France's ministry of justice (Licence Ouverte), Portugal's Justiça no mapa (CC BY 4.0), Poland's list of courts (CC0), Germany's Amtsgerichte with their branches (dl-de/zero), Bavaria and Schleswig-Holstein, Ontario (OGL-Ontario), Scotland (OGL), the US Tax Court's places of trial, Brazil's map of comarcas (Harvard Dataverse, CC BY 4.0), and the official lists of South Africa (DPME and Western Cape GIS: branch, detached and periodical courts), Tanzania (the judiciary's court map), Uganda (Magisterial Areas Instrument 2017), Ghana, Kenya, Namibia, Nigeria, Rwanda, Malawi, Botswana, Manitoba, Saskatchewan, Nova Scotia and Guyana, credited in `source_type`: 719 seats.
+- **Official pages found by search**: for each kind of court still short of its official places, a search found the official page that lists them, which was then read whole: 494 seats.
+- **Buildings**: 5,499 courts and seats now have the position of their building and 4,318 more an address, from the same lists. Lists whose terms forbid reuse (the EU court database for 12 states, several Australian court sites) were used only to choose where to look.
+
 
 ## Taxonomy
 
@@ -269,7 +294,7 @@ Each court has a `level` (where it sits in its court system) and a `jurisdiction
 
 The effective number is 1 / (sum of the categories' squared shares): the number of equal categories that would spread the courts as evenly.
 
-What the 141,063 courts of the old `trial` tier are:
+What the 141,062 courts of the old `trial` tier are:
 
 | `level` | `jurisdiction` | Courts | Share |
 |---|---|---|---|
@@ -277,7 +302,7 @@ What the 141,063 courts of the old `trial` tier are:
 | first instance | general | 35,650 | 25.3 % |
 | lower | customary and community | 11,312 | 8.0 % |
 | first instance | criminal | 8,719 | 6.2 % |
-| first instance | family and juvenile | 4,956 | 3.5 % |
+| first instance | family and juvenile | 4,955 | 3.5 % |
 | first instance | civil | 4,383 | 3.1 % |
 | first instance | several specialised | 3,983 | 2.8 % |
 | first instance | labour and social | 3,682 | 2.6 % |
@@ -294,7 +319,7 @@ By continent the old tier is 95.9-97.5 % `trial` everywhere; the new axes differ
 | Africa | 19,637 | 96.8 % | 70.8 % | 17.0 % | 0.6 % | 8.5 % | 41.2 % | 38.5 % |
 | Asia | 31,274 | 97.3 % | 20.0 % | 33.8 % | 25.0 % | 18.4 % | 3.5 % | 3.7 % |
 | Europe | 26,101 | 96.6 % | 59.8 % | 28.7 % | 0.8 % | 7.3 % | 0.0 % | 30.1 % |
-| North America | 29,499 | 95.9 % | 59.1 % | 28.1 % | 2.4 % | 6.3 % | 1.5 % | 4.9 % |
+| North America | 29,498 | 95.9 % | 59.1 % | 28.1 % | 2.4 % | 6.3 % | 1.5 % | 4.9 % |
 | South America | 37,010 | 97.5 % | 50.6 % | 15.9 % | 11.5 % | 19.5 % | 0.0 % | 32.7 % |
 | Oceania | 2,117 | 96.8 % | 88.2 % | 5.2 % | 0.1 % | 3.3 % | 82.5 % | 80.6 % |
 
@@ -302,7 +327,7 @@ The 12 countries with the most courts are 82.4-99.6 % `trial`; their share of lo
 
 | Country | Courts | Trial (old) | Lower | First instance: general | civil or criminal only | specialised |
 |---|---|---|---|---|---|---|
-| United States | 20,671 | 98.9 % | 65.7 % | 26.0 % | 1.2 % | 6.0 % |
+| United States | 20,670 | 98.9 % | 65.7 % | 26.0 % | 1.2 % | 6.0 % |
 | Turkey | 10,551 | 99.6 % | 19.2 % | 0.0 % | 58.7 % | 21.7 % |
 | Russia | 9,641 | 98.5 % | 70.2 % | 26.3 % | 0.0 % | 2.1 % |
 | Peru | 9,179 | 99.5 % | 73.4 % | 1.0 % | 1.1 % | 24.0 % |
@@ -334,7 +359,7 @@ By jurisdiction, coverage runs from 70.5 % (`customary and community`) to 99.9 %
 | kind | 112,718 | 77.4 % |
 | kind, set by hand | 5,483 | 3.8 % |
 | kind, by the row's name | 8,678 | 6.0 % |
-| type and name | 18,805 | 12.9 % |
+| type and name | 18,804 | 12.9 % |
 | unclassified | 0 | 0.0 % |
 
 **Spot check.** 100 kinds drawn at random (seed 1130), each read against the country's court system before any rule was changed for them: 90 had both level and jurisdiction right (99 the level, 90 the jurisdiction), 98.3 % of their 10,126 courts. An earlier sample of 120 kinds (seed 20261129), used to correct the rules, had 104 right. 25 of the 26 errors found are corrected in this build.
@@ -359,6 +384,7 @@ Stage 8 was checked the same way: 230 of the changes drawn at random (seed 8) an
 6. **No copies, every court at its place** (30 Nov 2026). A matcher compares every pair of rows at one place across about 15 languages (Cyrillic and Greek transliterated) and removes 1,584 copies; a hand check found 95 % or more of each rule's pairs to be copies, and every row added since is checked against the list first. It also brought back 77 real courts Stage 5 had taken for copies (58 US federal district courts, 15 French tribunaux judiciaires). Australia, Canada and Nigeria lose 23 nationwide kinds that counted their state courts a second time, and foreign courts (the Privy Council, the Caribbean Court of Justice, Danish courts) leave the counts of the countries that appeal to them. Added: 385 courts no list had (344 US tribal courts; Turks and Caicos, Saint Helena, Niue, the British Indian Ocean Territory, American Samoa and the Northern Mariana Islands; the courts of first instance of Aruba, Curaçao and Sint Maarten; the EU General Court and 11 international administrative tribunals), and from official directories 1,283 places where a court also sits, 24 missing courts and 4,296 addresses. 33 courts merged by reforms are now seats of the court that absorbed them (Greece 2024, Belgium 2014), and 55 old courts get their end year. Each court sits under the ISO 3166 code of its territory (Crimea and the occupied parts of Ukraine under UA). New columns: level and jurisdiction (see Taxonomy), address and postcode.
 7. **Three more lists checked** (30 Nov 2026). The Free Law Project's courts-db, the Ministry of Justice's court locations and justicedao's ipfs_world_courts held against the list: machines matched 876 courts by name, the other 3,995 were judged one by one against our rows, and every addition passed the duplicate checks. Added: 969 courts sitting in 2026 (503 Argentine federal and national courts, 409 US courts, among them tribal appellate courts and town and village justice courts, and courts in the UK, France, Spain, Poland and Ireland) and 378 US courts that have closed, each with its years; 296 generic rows gave way to the named courts, and 457 courts of group rows are now named rows. 470 US courts get their own founding year and 32 courts their end year from courts-db; 136 get an official address.
 8. **Every place each court sits** (30 Nov 2026). A court is now counted once, however many towns it sits in; every other town is a `seat` row linked to its court (`court_id`). Every row of the 193 kinds of court that counted more courts than their official count or had seats without a court was reviewed against official pages: 1,372 rows that were a court counted once per town, or a branch, became seats (the County Court of England and Wales is one row with 139 hearing centres, Ireland's District Court one with 96 venues), 124 made-up rows were removed and 545 courts that no longer sit got their last year. Each kind of court was classified as sitting in one place or several, with the number of places its official list gives. Seats came from official lists (GOV.UK Find a Court or Tribunal, Ireland's Courts Service), from a search of each court's other towns, and from courthouses on public maps (endomorphosis/world_courts, used only to choose where to look). Every seat, removal and closing was checked a second time against official pages, and only those confirmed went in. 8,137 seat rows for 2,570 courts; 6,873 of the 22,654 other places in the official lists (30.3 %).
+9. **Every physical place a court sits** (30 Nov 2026). Every physical place a court sits, from the official lists themselves. China's people's tribunals come from the Supreme People's Court's National People's Tribunal Information Network, which lists every court and tribunal: 10,593 tribunals, each a seat of its basic people's court. Official location lists of courts in some 40 countries (government datasets, judiciaries' directories, gazette notices and statutory instruments) were read whole and matched to our courts: 719 more seats. For each kind of court still short of the places its official list gives, a search found that list, which was then read: 494 more. 5,499 courts and seats now have the position of their building, and 4,318 more an address. 19,750 seat rows (from 8,137) for 5,337 courts; 17,615 of the 22,654 other places in the official lists (77.8 %).
 
 ## Licence
 

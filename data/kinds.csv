@@ -421,7 +421,7 @@ AU,Australia,New South Wales,Dust Diseases Tribunal of New South Wales,trial,fir
 AU,Australia,New South Wales,Drug Court of New South Wales,trial,first instance,criminal,professional,courts,1,1,https://courts.nsw.gov.au/courts-and-tribunals.html,several places,3,0,https://drugcourt.nsw.gov.au/contact-us.html
 AU,Australia,New South Wales,Local Court of New South Wales,trial,first instance,general,professional,courts,1,1,https://courts.nsw.gov.au/courts-and-tribunals.html,several places,139,144,https://localcourt.nsw.gov.au/court-locations--sitting-and-listing-arrangements.html
 AU,Australia,New South Wales,Children's Court of New South Wales,trial,first instance,family and juvenile,professional,courts,1,1,https://courts.nsw.gov.au/courts-and-tribunals.html,several places,6,6,https://childrenscourt.nsw.gov.au/contact-us/court-locations.html
-AU,Australia,New South Wales,Coroners Court of New South Wales,trial,first instance,other,professional,courts,1,1,https://courts.nsw.gov.au/courts-and-tribunals.html,several places,139,2,https://coroners.nsw.gov.au/contact-us.html
+AU,Australia,New South Wales,Coroners Court of New South Wales,trial,first instance,other,professional,courts,1,1,https://courts.nsw.gov.au/courts-and-tribunals.html,several places,139,3,https://coroners.nsw.gov.au/contact-us.html
 AU,Australia,New South Wales,Chief Industrial Magistrate's Court,trial,lower,labour and social,lay or community,courts,1,1,https://courts.nsw.gov.au/forms-and-fees/forms.html,one place,0,0,
 AU,Australia,Northern,Court of Appeal of the Northern Territory,highest,"highest, state or province",general,professional,courts,1,1,https://supremecourt.nt.gov.au/about/jurisdiction-and-appeals,one place,0,0,
 AU,Australia,Northern,Court of Criminal Appeal of the Northern Territory,highest,"highest, state or province",criminal,professional,courts,1,1,https://supremecourt.nt.gov.au/about/jurisdiction-and-appeals,one place,0,0,
@@ -432,7 +432,7 @@ AU,Australia,Northern,Work Health Court,trial,first instance,other,professional,
 AU,Australia,Northern,Coroners Court of the Northern Territory,trial,first instance,other,professional,courts,1,1,https://nt.gov.au/law/courts-and-tribunals/coroner-and-inquests,several places,1,0,https://nt.gov.au/law/courts-and-tribunals/coroners-court
 AU,Australia,Queensland,Court of Appeal,highest,"highest, state or province",general,professional,courts,1,1,https://www.courts.qld.gov.au/courts/court-of-appeal,one place,0,0,
 AU,Australia,Queensland,Supreme Court of Queensland,trial,first instance,general,professional,courts,1,1,https://www.courts.qld.gov.au/courts/supreme-court,several places,15,10,https://www.courts.qld.gov.au/contacts/courthouses
-AU,Australia,Queensland,District Court of Queensland,trial,first instance,general,professional,courts,1,1,https://www.courts.qld.gov.au/courts/district-court,several places,31,21,https://www.courts.qld.gov.au/contacts/courthouses
+AU,Australia,Queensland,District Court of Queensland,trial,first instance,general,professional,courts,1,1,https://www.courts.qld.gov.au/courts/district-court,several places,31,31,https://www.courts.qld.gov.au/contacts/courthouses
 AU,Australia,Queensland,Magistrates Court of Queensland,trial,lower,general,professional,courts,1,1,https://www.courts.qld.gov.au/courts/magistrates-court,several places,111,111,https://www.courts.qld.gov.au/contacts/courthouses
 AU,Australia,Queensland,Childrens Court of Queensland,trial,first instance,family and juvenile,professional,courts,1,1,https://www.courts.qld.gov.au/courts/childrens-court,several places,31,31,https://www.courts.qld.gov.au/contacts/courthouses
 AU,Australia,Queensland,Planning and Environment Court,trial,first instance,other,professional,courts,1,1,https://www.courts.qld.gov.au/courts/planning-and-environment-court,several places,31,4,https://www.courts.qld.gov.au/contacts/courthouses
@@ -445,7 +445,7 @@ AU,Australia,South Australia,Supreme Court of South Australia,highest,"highest, 
 AU,Australia,South Australia,District Court of South Australia,trial,first instance,general,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,several places,6,6,https://www.courts.sa.gov.au/about-the-courts/our-courts/
 AU,Australia,South Australia,"Environment, Resources and Development Court of South Australia",trial,first instance,other,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,one place,0,0,
 AU,Australia,South Australia,Youth Court of South Australia,trial,first instance,family and juvenile,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,several places,10,0,https://www.courts.sa.gov.au/going-to-court/court-locations/
-AU,Australia,South Australia,Magistrates Court of South Australia,trial,lower,general,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,several places,33,24,https://www.courts.sa.gov.au/going-to-court/court-locations/
+AU,Australia,South Australia,Magistrates Court of South Australia,trial,lower,general,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,several places,33,31,https://www.courts.sa.gov.au/going-to-court/court-locations/
 AU,Australia,South Australia,Coroners Court of South Australia,trial,first instance,other,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,one place,0,0,
 AU,Australia,South Australia,Licensing Court of South Australia,trial,first instance,general,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,one place,0,0,
 AU,Australia,South Australia,Warden's Court of South Australia,trial,first instance,general,professional,courts,1,1,https://www.lawhandbook.sa.gov.au/ch13s02s01.php,one place,0,0,
@@ -453,7 +453,7 @@ AU,Australia,South Australia,South Australian Employment Court,trial,first insta
 AU,Australia,Tasmania,Supreme Court of Tasmania,highest,"highest, state or province",general,professional,courts,1,1,https://www.supremecourt.tas.gov.au/,several places,2,2,https://www.supremecourt.tas.gov.au/the-court/locations-and-hours/
 AU,Australia,Tasmania,Court of Criminal Appeal,appeal,appeal,criminal,professional,courts,1,1,https://www.supremecourt.tas.gov.au/,one place,0,0,
 AU,Australia,Tasmania,Magistrates Court of Tasmania,trial,lower,general,professional,courts,1,1,https://www.magistratescourt.tas.gov.au/,several places,8,10,https://www.magistratescourt.tas.gov.au/for_lawyers/administrative_directions
-AU,Australia,Tasmania,Coroners Court,trial,first instance,other,professional,courts,1,1,https://www.magistratescourt.tas.gov.au/coroners_court,several places,8,0,https://www.magistratescourt.tas.gov.au/for_lawyers/administrative_directions
+AU,Australia,Tasmania,Coroners Court,trial,first instance,other,professional,courts,1,1,https://www.magistratescourt.tas.gov.au/coroners_court,several places,8,8,https://www.magistratescourt.tas.gov.au/for_lawyers/administrative_directions
 AU,Australia,Tasmania,Youth Justice Court,trial,lower,family and juvenile,professional,courts,1,1,https://www.justice.tas.gov.au/courts_and_tribunals,several places,8,0,https://www.magistratescourt.tas.gov.au/for_lawyers/administrative_directions
 AU,Australia,Victoria,Supreme Court of Victoria,highest,"highest, state or province",general,professional,courts,1,1,https://www.courts.vic.gov.au/court-system,several places,12,2,https://www.supremecourt.vic.gov.au/contact-us/court-locations
 AU,Australia,Victoria,County Court of Victoria,trial,first instance,general,professional,courts,1,1,https://www.courts.vic.gov.au/court-system,several places,11,11,https://www.countycourt.vic.gov.au/contact-us/circuit-courts
@@ -467,7 +467,7 @@ AU,Australia,Western Australia,District Court of Western Australia,trial,first i
 AU,Australia,Western Australia,Family Court of Western Australia,trial,first instance,family and juvenile,professional,courts,1,1,https://www.familycourt.wa.gov.au/,several places,5,5,https://www.familycourt.wa.gov.au/C/country_circuit_locations.aspx
 AU,Australia,Western Australia,Children's Court of Western Australia,trial,first instance,family and juvenile,professional,courts,1,1,https://www.childrenscourt.wa.gov.au/,several places,25,0,https://www.childrenscourt.wa.gov.au/
 AU,Australia,Western Australia,Magistrates Court of Western Australia,trial,lower,general,professional,courts,1,1,https://www.magistratescourt.wa.gov.au/,several places,25,25,https://www.magistratescourt.wa.gov.au/C/court_locations_and_contacts.aspx
-AU,Australia,Western Australia,Coroner's Court of Western Australia,trial,first instance,other,professional,courts,1,1,https://www.coronerscourt.wa.gov.au/,several places,12,9,https://www.coronerscourt.wa.gov.au/
+AU,Australia,Western Australia,Coroner's Court of Western Australia,trial,first instance,other,professional,courts,1,1,https://www.coronerscourt.wa.gov.au/,several places,12,10,https://www.coronerscourt.wa.gov.au/
 AU,Australia,Western Australia,Industrial Magistrates Court of Western Australia,trial,lower,labour and social,professional,courts,1,1,https://www.imc.wa.gov.au/,one place,0,0,
 AU,Australia,Western Australia,Warden's Court,trial,first instance,general,professional,courts,1,1,https://www.supremecourt.wa.gov.au/C/court_system_in_western_australia.aspx,several places,9,0,https://www.wa.gov.au/organisation/department-of-energy-mines-industry-regulation-and-safety/wardens-court
 AT,Austria,,Constitutional Court,highest,highest,constitutional and human rights,professional,courts,1,1,https://www.justiz.gv.at/recht-einfach-erklaert/wie-sieht-die-organisation-der-gerichte-aus.de.html,one place,0,0,
@@ -562,7 +562,7 @@ BE,Belgium,,Court of First Instance,trial,first instance,general,professional,co
 BE,Belgium,,District Court,trial,first instance,general,professional,courts,13,4,https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=nl&la=N&cn=1967101002&table_name=wet,one place,0,0,
 BE,Belgium,,Labour Tribunal,trial,first instance,labour and social,professional,courts,9,9,https://www.rechtbanken-tribunaux.be/nl/rechtbanken/arbeidsrechtbank,several places,25,23,https://www.rechtbanken-tribunaux.be/nl/hoven-en-rechtbanken
 BE,Belgium,,Enterprise Court,trial,first instance,general,professional,courts,9,9,https://www.rechtbanken-tribunaux.be/nl/rechtbanken/ondernemingsrechtbank,several places,19,20,https://www.rechtbanken-tribunaux.be/nl/hoven-en-rechtbanken
-BE,Belgium,,Police Court,trial,lower,criminal,professional,courts,15,15,https://www.rechtbanken-tribunaux.be/nl/rechtbanken/politierechtbank,several places,22,12,https://www.rechtbanken-tribunaux.be/nl/hoven-en-rechtbanken
+BE,Belgium,,Police Court,trial,lower,criminal,professional,courts,15,15,https://www.rechtbanken-tribunaux.be/nl/rechtbanken/politierechtbank,several places,22,15,https://www.rechtbanken-tribunaux.be/nl/hoven-en-rechtbanken
 BE,Belgium,,Justice of the Peace Court,trial,lower,general,professional,courts,162,162,https://www.rechtbanken-tribunaux.be/nl/rechtbanken/vredegerecht,one place,0,1,
 BE,Belgium,,Disciplinary Tribunal,trial,first instance,other,professional,courts,2,2,https://csj.be/,one place,0,0,
 BE,Belgium,,Council for Alien Law Litigation,trial,first instance,general,professional,courts,1,1,https://www.rvv-cce.be/,one place,0,0,
@@ -620,7 +620,7 @@ BA,Bosnia and Herzegovina,,Cantonal Courts (Federation of Bosnia and Herzegovina
 BA,Bosnia and Herzegovina,,District Courts (Republika Srpska),appeal,appeal,general,professional,courts,6,6,https://www.pravosudje.ba/,one place,0,0,
 BA,Bosnia and Herzegovina,,Higher Commercial Court (Republika Srpska),appeal,appeal,commercial,professional,courts,1,1,https://vpsud-banjaluka.pravosudje.ba/,one place,0,0,
 BA,Bosnia and Herzegovina,,District Commercial Courts (Republika Srpska),trial,first instance,commercial,professional,courts,6,6,https://www.pravosudje.ba/,one place,0,0,
-BA,Bosnia and Herzegovina,,Municipal Courts (Federation of Bosnia and Herzegovina),trial,first instance,general,professional,courts,33,33,https://www.pravosudje.ba/,several places,10,5,https://pravosudje.ba/
+BA,Bosnia and Herzegovina,,Municipal Courts (Federation of Bosnia and Herzegovina),trial,first instance,general,professional,courts,33,33,https://www.pravosudje.ba/,several places,10,7,https://pravosudje.ba/
 BA,Bosnia and Herzegovina,,Basic Courts (Republika Srpska),trial,first instance,general,professional,courts,21,21,https://www.pravosudje.ba/,several places,8,4,https://pravosudje.ba/
 BA,Bosnia and Herzegovina,,Basic Court of the Brčko District of Bosnia and Herzegovina,trial,first instance,general,professional,courts,1,1,https://ossud-brckodistriktbih.pravosudje.ba/,one place,0,0,
 BW,Botswana,,Court of Appeal,highest,highest,customary and community,professional,courts,1,1,https://www.justice.gov.bw/,one place,0,0,
@@ -732,7 +732,7 @@ CA,Canada,,Supreme Court of Canada,highest,highest,general,professional,courts,1
 CA,Canada,,Federal Court of Appeal,appeal,appeal,general,professional,courts,1,1,https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html,several places,6,6,https://www.fca-caf.ca/en/pages/hearings/proposed-sittings
 CA,Canada,,Court Martial Appeal Court of Canada,appeal,appeal,military,professional,courts,1,1,https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html,one place,0,0,
 CA,Canada,,Federal Court,trial,first instance,general,professional,courts,1,1,https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html,several places,9,13,https://www.fct-cf.ca/en/pages/court-files-and-decisions/general-sittings
-CA,Canada,,Tax Court of Canada,trial,first instance,tax,professional,courts,1,1,https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html,several places,58,39,https://www.tcc-cci.ca/en/pages/about-the-court/hearing-locations
+CA,Canada,,Tax Court of Canada,trial,first instance,tax,professional,courts,1,1,https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html,several places,58,52,https://www.tcc-cci.ca/en/pages/about-the-court/hearing-locations
 CA,Canada,,Military Courts (Courts Martial),trial,first instance,military,lay or community,courts,1,0,https://www.justice.gc.ca/eng/csj-sjc/ccs-ajc/02.html,one place,0,0,
 CA,Canada,Alberta,Court of Appeal of Alberta,highest,"highest, state or province",general,professional,courts,1,1,https://www.albertacourts.ca/ca/about/alberta-courts,several places,1,1,https://albertacourts.ca/ca/registry/locations-and-hours
 CA,Canada,Alberta,Court of King's Bench of Alberta,trial,first instance,general,professional,courts,1,1,https://www.albertacourts.ca/ca/about/alberta-courts,several places,12,12,https://albertacourts.ca/kb/contact-us/locations
@@ -757,7 +757,7 @@ CA,Canada,Northwest Territories,Territorial Court of the Northwest Territories,t
 CA,Canada,Northwest Territories,Youth Justice Court of the Northwest Territories,trial,lower,family and juvenile,professional,courts,1,1,https://www.nwtcourts.ca/,several places,19,0,https://www.nwtcourts.ca/en/schedule/scheduled-matters/
 CA,Canada,Northwest Territories,Justice of the Peace Court of the Northwest Territories,trial,lower,general,professional,courts,1,1,https://www.nwtcourts.ca/,several places,19,0,https://www.nwtcourts.ca/en/schedule/scheduled-matters/
 CA,Canada,Nova Scotia,Nova Scotia Court of Appeal,highest,"highest, state or province",general,professional,courts,1,1,https://www.courts.ns.ca,one place,0,0,
-CA,Canada,Nova Scotia,Supreme Court of Nova Scotia,trial,first instance,general,professional,courts,1,1,https://www.courts.ns.ca,several places,13,9,https://www.courts.ns.ca/locations
+CA,Canada,Nova Scotia,Supreme Court of Nova Scotia,trial,first instance,general,professional,courts,1,1,https://www.courts.ns.ca,several places,13,11,https://www.courts.ns.ca/locations
 CA,Canada,Nova Scotia,Provincial Court of Nova Scotia,trial,first instance,general,professional,courts,1,1,https://www.courts.ns.ca,several places,16,0,https://www.courts.ns.ca/locations
 CA,Canada,Nova Scotia,Youth Justice Court of Nova Scotia,trial,lower,family and juvenile,professional,courts,1,1,https://www.courts.ns.ca,several places,16,0,https://www.courts.ns.ca/locations
 CA,Canada,Nova Scotia,Probate Court of Nova Scotia,trial,first instance,family and juvenile,professional,courts,18,18,https://www.courts.ns.ca,one place,0,0,
@@ -786,7 +786,7 @@ CA,Canada,Saskatchewan,Court of Appeal for Saskatchewan,highest,"highest, state 
 CA,Canada,Saskatchewan,Court of King's Bench for Saskatchewan,trial,first instance,general,professional,courts,1,1,https://sasklawcourts.ca/resources/learn-about-the-courts/court-structure/,several places,11,11,https://sasklawcourts.ca/kings-bench/court-locations-sitting-times/
 CA,Canada,Saskatchewan,Provincial Court of Saskatchewan,trial,first instance,general,professional,courts,1,1,https://sasklawcourts.ca/resources/learn-about-the-courts/court-structure/,several places,72,0,https://sasklawcourts.ca/provincial-court/court-locations-sitting-times/
 CA,Canada,Yukon,Court of Appeal of Yukon,highest,"highest, state or province",general,professional,courts,1,1,https://www.yukoncourts.ca/en/court-appeal,one place,0,0,
-CA,Canada,Yukon,Supreme Court of Yukon,trial,first instance,general,professional,courts,1,1,https://www.yukoncourts.ca/en/supreme-court,several places,14,0,https://www.yukoncourts.ca/en/supreme-court
+CA,Canada,Yukon,Supreme Court of Yukon,trial,first instance,general,professional,courts,1,1,https://www.yukoncourts.ca/en/supreme-court,several places,14,1,https://www.yukoncourts.ca/en/supreme-court
 CA,Canada,Yukon,Territorial Court of Yukon,trial,first instance,general,professional,courts,1,1,https://www.yukoncourts.ca/en/territorial-court,several places,14,13,https://www.yukoncourts.ca/en/territorial-court
 CA,Canada,Yukon,Small Claims Court of Yukon,trial,lower,civil,professional,courts,1,1,https://www.yukoncourts.ca/en/small-claims-court,several places,14,0,https://www.yukoncourts.ca/en/territorial-court
 CA,Canada,Yukon,Youth Justice Court of Yukon,trial,lower,family and juvenile,professional,courts,1,1,https://www.yukoncourts.ca/en/territorial-court/youth-justice-court-yukon,several places,14,0,https://www.yukoncourts.ca/en/territorial-court
@@ -842,14 +842,14 @@ CL,Chile,,Regional Electoral Courts,trial,first instance,electoral,professional,
 CL,Chile,,Local Police Courts (Municipal Courts),trial,lower,criminal,professional,courts,378,377,https://www.bcn.cl/leychile/navegar?idNorma=29705,one place,0,0,
 CN,China,,Supreme People's Court,highest,highest,general,professional,courts,1,1,https://www.court.gov.cn/jigou/jianjie.html,several places,6,4,https://www.court.gov.cn/
 CN,China,,High People's Court,appeal,appeal,general,professional,courts,31,31,https://www.court.gov.cn/jigou/jianjie.html,several places,1,0,https://www.court.gov.cn/
-CN,China,,Intermediate People's Court,appeal,appeal,general,professional,courts,409,409,https://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_281548.html,one place,0,3,
-CN,China,,Primary People's Court,trial,first instance,general,professional,courts,3117,3117,https://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_281548.html,several places,11035,370,https://www.court.gov.cn/
+CN,China,,Intermediate People's Court,appeal,appeal,general,professional,courts,409,409,https://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_281548.html,one place,0,15,
+CN,China,,Primary People's Court,trial,first instance,general,professional,courts,3117,3117,https://www.npc.gov.cn/npc/c2/c30834/201905/t20190521_281548.html,several places,11035,10935,https://www.court.gov.cn/
 CN,China,,Maritime Court,appeal,appeal,commercial,professional,courts,11,11,https://www.court.gov.cn/,several places,45,35,https://www.court.gov.cn/
 CN,China,,Intellectual Property Court,appeal,appeal,commercial,professional,courts,4,4,https://www.court.gov.cn/,one place,0,0,
 CN,China,,Financial Court,appeal,appeal,commercial,professional,courts,3,3,https://www.court.gov.cn/,several places,1,1,https://www.court.gov.cn/
 CN,China,,Internet Court,trial,first instance,general,professional,courts,3,3,https://www.court.gov.cn/,one place,0,0,
 CN,China,,Intermediate Railway Transport Court,appeal,appeal,other,professional,courts,16,16,https://www.court.gov.cn/,one place,0,0,
-CN,China,,Primary Railway Transport Court,trial,first instance,other,professional,courts,56,56,https://www.court.gov.cn/,one place,0,0,
+CN,China,,Primary Railway Transport Court,trial,first instance,other,professional,courts,56,56,https://www.court.gov.cn/,one place,0,3,
 CN,China,,Military Court of the Chinese People's Liberation Army,appeal,appeal,military,professional,courts,1,1,https://www.court.gov.cn/zixun-xiangqing-144212.html,one place,0,0,
 CN,China,,Theater Command-level Military Court,appeal,appeal,military,professional,courts,7,7,http://www.mod.gov.cn/,one place,0,0,
 CN,China,,Primary Military Court,trial,first instance,military,professional,courts,26,26,http://www.mod.gov.cn/,one place,0,0,
@@ -935,7 +935,7 @@ HR,Croatia,,Municipal Misdemeanour Courts,trial,lower,criminal,professional,cour
 HR,Croatia,,Commercial Courts,trial,first instance,commercial,professional,courts,9,9,https://www.zakon.hr/z/137/Zakon-o-podrucjima-i-sjedistima-sudova,several places,3,3,https://www.sabor.hr/
 HR,Croatia,,Administrative Courts,trial,first instance,administrative,professional,courts,4,4,https://www.zakon.hr/z/137/Zakon-o-podrucjima-i-sjedistima-sudova,one place,0,0,
 CU,Cuba,,People's Supreme Court,highest,highest,general,professional,courts,1,1,https://www.tsp.gob.cu/organizacion-del-sistema-de-tribunales,one place,0,0,
-CU,Cuba,,Provincial People's Courts,appeal,appeal,general,professional,courts,15,15,https://www.tsp.gob.cu/organizacion-del-sistema-de-tribunales,several places,7,3,https://www.tsp.gob.cu/tribunales-provinciales
+CU,Cuba,,Provincial People's Courts,appeal,appeal,general,professional,courts,15,15,https://www.tsp.gob.cu/organizacion-del-sistema-de-tribunales,several places,7,4,https://www.tsp.gob.cu/tribunales-provinciales
 CU,Cuba,,Special People's Court of Isla de la Juventud,appeal,appeal,general,professional,courts,1,1,https://www.tsp.gob.cu/organizacion-del-sistema-de-tribunales,one place,0,0,
 CU,Cuba,,Territorial Military Courts,appeal,appeal,military,professional,courts,3,3,https://www.tsp.gob.cu/organizacion-del-sistema-de-tribunales,one place,0,0,
 CU,Cuba,,Municipal People's Courts,trial,lower,general,professional,courts,167,166,https://www.tsp.gob.cu/organizacion-del-sistema-de-tribunales,several places,1,3,https://www.tsp.gob.cu/tribunales-provinciales
@@ -992,7 +992,7 @@ DK,Denmark,,Special Court of Indictment and Revision,highest,highest,criminal,pr
 DK,Denmark,,Labour Court,highest,highest,labour and social,professional,courts,1,1,https://www.arbejdsretten.dk/generelt/labour-court/,one place,0,0,
 DK,Denmark,,High Court,appeal,appeal,general,professional,courts,2,2,https://www.domstol.dk/om-os/english/the-danish-judicial-system/,several places,9,9,https://domstol.dk/oestrelandsret/om-oestre-landsret/landsrettens-opgaver/
 DK,Denmark,,High Court of Greenland,appeal,appeal,general,professional,courts,1,0,https://www.gl.domstol.dk/om-domstole-i-groenland/,several places,15,0,https://www.retsinformation.dk/eli/lta/2012/1429
-DK,Denmark,,District Court,trial,first instance,general,professional,courts,24,24,https://www.domstol.dk/om-os/english/the-danish-judicial-system/,several places,10,7,https://www.retsinformation.dk/eli/lta/2006/1502
+DK,Denmark,,District Court,trial,first instance,general,professional,courts,24,24,https://www.domstol.dk/om-os/english/the-danish-judicial-system/,several places,10,10,https://www.retsinformation.dk/eli/lta/2006/1502
 DK,Denmark,,Maritime and Commercial Court,trial,first instance,commercial,professional,courts,1,1,https://www.domstol.dk/om-os/english/the-danish-judicial-system/,one place,0,0,
 DK,Denmark,,Land Registration Court,trial,first instance,civil,professional,courts,1,1,https://www.domstol.dk/om-os/english/the-danish-judicial-system/,one place,0,0,
 DK,Denmark,,Court of the Faroe Islands,trial,first instance,criminal,professional,courts,1,1,https://www.domstol.dk/alle-retsinstanser/,one place,0,0,
@@ -1003,14 +1003,14 @@ DJ,Djibouti,,Supreme Court,highest,highest,general,professional,courts,1,1,,one 
 DJ,Djibouti,,High Court of Justice,highest,highest,other,professional,courts,1,0,,one place,0,0,
 DJ,Djibouti,,Court of Accounts,highest,highest,administrative,professional,courts,1,1,,one place,0,0,
 DJ,Djibouti,,Court of Appeal,appeal,appeal,general,professional,courts,2,2,,one place,0,0,
-DJ,Djibouti,,Court of First Instance,trial,first instance,general,professional,courts,4,4,,several places,3,0,https://www.journalofficiel.dj/
-DJ,Djibouti,,Personal Status Court,trial,first instance,family and juvenile,professional,courts,4,4,,several places,3,0,https://www.journalofficiel.dj/
+DJ,Djibouti,,Court of First Instance,trial,first instance,general,professional,courts,4,4,,several places,3,3,https://www.journalofficiel.dj/
+DJ,Djibouti,,Personal Status Court,trial,first instance,family and juvenile,professional,courts,4,4,,several places,3,3,https://www.journalofficiel.dj/
 DJ,Djibouti,,Administrative Court,trial,first instance,administrative,professional,courts,1,1,,one place,0,0,
 DJ,Djibouti,,Criminal Court,trial,first instance,criminal,professional,courts,1,1,,one place,0,0,
 DM,Dominica,,Caribbean Court of Justice,highest,highest,general,professional,courts,1,0,https://www.state.gov/reports/2025-investment-climate-statements/dominica/,one place,0,0,
 DM,Dominica,,Court of Appeal of the Eastern Caribbean Supreme Court,appeal,appeal,general,professional,courts,1,0,https://www.dominica.gov.dm/laws/chapters/chap4-02.pdf,one place,0,0,
 DM,Dominica,,High Court of Justice of the Eastern Caribbean Supreme Court,trial,first instance,general,professional,courts,1,1,https://www.dominica.gov.dm/laws/chapters/chap4-02.pdf,one place,0,0,
-DM,Dominica,,Magistrate's Court,trial,lower,general,professional,courts,3,3,https://www.dominica.gov.dm/laws/chapters/chap4-20.pdf,several places,5,0,https://www.dominica.gov.dm/laws/chapters/chap4-20.pdf
+DM,Dominica,,Magistrate's Court,trial,lower,general,professional,courts,3,3,https://www.dominica.gov.dm/laws/chapters/chap4-20.pdf,several places,5,2,https://www.dominica.gov.dm/laws/chapters/chap4-20.pdf
 DM,Dominica,,Coroner's Court,trial,first instance,other,professional,courts,3,3,https://www.dominica.gov.dm/laws/chapters/chap4-30.pdf,one place,0,0,
 DO,Dominican Republic,,Constitutional Court,highest,highest,constitutional and human rights,professional,courts,1,1,https://www.tribunalconstitucional.gob.do/,one place,0,0,
 DO,Dominican Republic,,Supreme Court of Justice,highest,highest,general,professional,courts,1,1,https://poderjudicial.gob.do/sobre-nosotros/organizacion-judicial/suprema-corte-de-justicia/,one place,0,0,
@@ -1146,7 +1146,7 @@ FR,France,,Court of Appeal,appeal,appeal,general,professional,courts,36,36,https
 FR,France,,Superior Tribunal of Appeal,appeal,appeal,general,professional,courts,1,1,https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006117233/,one place,0,0,
 FR,France,,Administrative Court of Appeal,appeal,appeal,administrative,professional,courts,9,9,https://www.conseil-etat.fr/qui-sommes-nous/la-carte-des-juridictions-administratives,one place,0,0,
 FR,France,,National Court of Asylum,appeal,appeal,administrative,professional,courts,1,1,https://www.conseil-etat.fr/actualites/les-chiffres-cles-de-la-justice-administrative-pour-l-annee-2025,several places,6,6,https://www.cnda.fr/
-FR,France,,Judicial Court,trial,first instance,general,professional,courts,164,164,https://www.justice.gouv.fr/documentation/etudes-et-statistiques/les-chiffres-cles-de-la-justice,several places,125,102,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071164
+FR,France,,Judicial Court,trial,first instance,general,professional,courts,164,164,https://www.justice.gouv.fr/documentation/etudes-et-statistiques/les-chiffres-cles-de-la-justice,several places,125,109,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071164
 FR,France,,Court of First Instance,trial,first instance,general,professional,courts,4,4,https://www.justice.gouv.fr/justice-france/lorganisation-cours-tribunaux/juridictions-judiciaires-doutre-mer,several places,4,4,https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071164
 FR,France,,Assize Court,trial,first instance,criminal,professional,courts,103,103,https://www.justice.gouv.fr/documentation/etudes-et-statistiques/les-chiffres-cles-de-la-justice,one place,0,0,
 FR,France,,Labour Court,trial,first instance,labour and social,professional,courts,211,211,https://www.justice.gouv.fr/documentation/etudes-et-statistiques/les-chiffres-cles-de-la-justice,one place,0,0,
@@ -1200,7 +1200,7 @@ DE,Germany,,Higher Administrative Courts,appeal,appeal,administrative,profession
 DE,Germany,,Higher Labour Courts,appeal,appeal,labour and social,professional,courts,18,18,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,2,2,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
 DE,Germany,,Higher Social Courts,appeal,appeal,labour and social,professional,courts,14,14,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,2,2,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
 DE,Germany,,Regional Courts,trial,first instance,general,professional,courts,116,116,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,4,5,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
-DE,Germany,,Local Courts,trial,first instance,general,professional,courts,637,637,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,63,29,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
+DE,Germany,,Local Courts,trial,first instance,general,professional,courts,637,637,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,63,30,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
 DE,Germany,,Administrative Courts,trial,first instance,administrative,professional,courts,51,51,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,2,1,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
 DE,Germany,,Fiscal Courts,trial,first instance,tax,professional,courts,18,18,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,2,2,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
 DE,Germany,,Labour Courts,trial,first instance,labour and social,professional,courts,110,110,https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Gerichte_Bund_Laender.pdf?__blob=publicationFile,several places,50,57,https://www.justiz.de/onlinedienste/orts-und-gerichtsverzeichnis/index.php
@@ -1431,7 +1431,7 @@ JM,Jamaica,,Family Courts,trial,first instance,family and juvenile,professional,
 JM,Jamaica,,Traffic Court,trial,lower,criminal,professional,courts,1,1,https://jis.gov.jm/government/the-judiciary/,one place,0,0,
 JM,Jamaica,,Coroner's Courts,trial,first instance,other,professional,courts,14,14,https://supremecourt.gov.jm/content/judicial-system,one place,0,0,
 JM,Jamaica,,Special Coroner's Court,trial,first instance,other,professional,courts,1,1,https://parishcourt.gov.jm/,one place,0,0,
-JM,Jamaica,,Petty Sessions Courts,trial,lower,criminal,professional,courts,13,13,https://supremecourt.gov.jm/content/judicial-system,several places,28,23,https://cad.gov.jm/list-of-parish-courts/
+JM,Jamaica,,Petty Sessions Courts,trial,lower,criminal,professional,courts,13,13,https://supremecourt.gov.jm/content/judicial-system,several places,28,27,https://cad.gov.jm/list-of-parish-courts/
 JM,Jamaica,,Industrial Disputes Tribunal (Labour),trial,first instance,labour and social,professional,courts,1,1,https://courtofappeal.gov.jm/content/frequently-asked-questions,one place,0,0,
 JM,Jamaica,,Court Martial (Military),trial,first instance,military,professional,courts,1,1,https://courtofappeal.gov.jm/content/brief-history-court,one place,0,0,
 JP,Japan,,Supreme Court,highest,highest,general,professional,courts,1,1,https://www.courts.go.jp/english/judicial_sys/overview_of_the_judicial_system/index.html,one place,0,0,
@@ -1502,8 +1502,8 @@ KE,Kenya,,Supreme Court of Kenya,highest,highest,general,professional,courts,1,1
 KE,Kenya,,Court of Appeal,appeal,appeal,general,professional,courts,1,1,https://www.standardmedia.co.ke/,several places,12,12,https://judiciary.go.ke/courts/court-of-appeal/
 KE,Kenya,,High Court of Kenya,trial,first instance,general,professional,courts,1,1,https://www.judiciary.go.ke/,several places,44,49,https://judiciary.go.ke/courts/high-court/
 KE,Kenya,,Employment and Labour Relations Court,trial,first instance,labour and social,professional,courts,1,1,https://www.judiciary.go.ke/,several places,6,6,https://judiciary.go.ke/courts/employment-and-labour-relations-court/
-KE,Kenya,,Environment and Land Court,trial,first instance,other,professional,courts,1,1,https://www.judiciary.go.ke/,several places,36,24,https://judiciary.go.ke/courts/environment-and-land-court/
-KE,Kenya,,Magistrates' Courts,trial,lower,general,professional,courts,148,148,https://www.judiciary.go.ke/,one place,0,0,
+KE,Kenya,,Environment and Land Court,trial,first instance,other,professional,courts,1,1,https://www.judiciary.go.ke/,several places,36,25,https://judiciary.go.ke/courts/environment-and-land-court/
+KE,Kenya,,Magistrates' Courts,trial,lower,general,professional,courts,148,148,https://www.judiciary.go.ke/,one place,0,4,
 KE,Kenya,,Small Claims Courts,trial,lower,civil,professional,courts,55,55,https://www.judiciary.go.ke/,one place,0,0,
 KE,Kenya,,Kadhis' Courts,trial,first instance,religious,professional,courts,54,54,https://hapakenya.com/,one place,0,0,
 KE,Kenya,,Tribunals,trial,first instance,several specialised,professional,courts,28,28,https://truthfm.org/,one place,0,0,
@@ -1732,7 +1732,7 @@ FM,Micronesia,,Municipal and District Courts,trial,lower,general,professional,co
 MD,Moldova,,Constitutional Court,highest,highest,constitutional and human rights,professional,courts,1,1,https://www.constcourt.md/,one place,0,0,
 MD,Moldova,,Supreme Court of Justice,highest,highest,general,professional,courts,1,1,https://www.legis.md/cautare/getResults?doc_id=136773&lang=ro,one place,0,0,
 MD,Moldova,,Courts of Appeal,appeal,appeal,general,professional,courts,3,3,https://www.justice.gov.md/ro/content/capacitatile-institutionale-ale-instantelor-judecatoresti-vor-fi-consolidate-guvernul,several places,1,1,https://instante.justice.md
-MD,Moldova,,District Courts,trial,first instance,general,professional,courts,14,14,https://instante.justice.md/,several places,24,20,https://instante.justice.md
+MD,Moldova,,District Courts,trial,first instance,general,professional,courts,14,14,https://instante.justice.md/,several places,24,21,https://instante.justice.md
 MC,Monaco,,Supreme Court,highest,highest,general,professional,courts,1,1,https://www.justice.mc,one place,0,0,
 MC,Monaco,,Court of Revision,highest,highest,general,professional,courts,1,1,https://www.justice.mc/juridictions/cour-de-revision,one place,0,0,
 MC,Monaco,,Superior Court of Arbitration,highest,highest,general,professional,courts,1,1,https://www.justice.mc,one place,0,0,
@@ -1832,7 +1832,7 @@ NL,Netherlands,,Central Appeals Tribunal,highest,highest,labour and social,profe
 NL,Netherlands,,Trade and Industry Appeals Tribunal,highest,highest,administrative,professional,courts,1,1,https://www.rechtspraak.nl/organisatie-en-contact/organisatie,one place,0,0,
 NL,Netherlands,,Courts of Appeal,appeal,appeal,general,professional,courts,4,4,https://www.rechtspraak.nl/organisatie-en-contact/organisatie,several places,16,20,https://zoek.officielebekendmakingen.nl/stb-2012-601.html
 NL,Netherlands,,"Joint Court of Justice of Aruba, Curaçao, Sint Maarten and of Bonaire, Sint Eustatius and Saba",appeal,appeal,general,professional,courts,1,1,https://organisaties.overheid.nl/Rechtspraak/,several places,5,5,https://www.ghvj.org/
-NL,Netherlands,,District Courts,trial,first instance,general,professional,courts,11,11,https://www.rechtspraak.nl/organisatie-en-contact/organisatie,several places,22,19,https://zoek.officielebekendmakingen.nl/stb-2012-601.html
+NL,Netherlands,,District Courts,trial,first instance,general,professional,courts,11,11,https://www.rechtspraak.nl/organisatie-en-contact/organisatie,several places,22,21,https://zoek.officielebekendmakingen.nl/stb-2012-601.html
 NL,Netherlands,,"Court of First Instance of Bonaire, Sint Eustatius and Saba",trial,first instance,general,professional,courts,1,1,https://organisaties.overheid.nl/Rechtspraak/,several places,2,0,https://www.ghvj.org/
 NZ,New Zealand,,Supreme Court,highest,highest,general,professional,courts,1,1,https://www.courtsofnz.govt.nz/about-the-judiciary/structure-of-the-court-system,one place,0,0,
 NZ,New Zealand,,Court of Appeal,appeal,appeal,general,professional,courts,1,1,https://www.courtsofnz.govt.nz/about-the-judiciary/structure-of-the-court-system,several places,2,3,https://www.justice.govt.nz/about/news-and-media/media-centre/media-information/media-guide/2-0-the-courts-and-tribunals/2-2-court-of-appeal/
@@ -1843,7 +1843,7 @@ NZ,New Zealand,,High Court,trial,first instance,general,professional,courts,1,1,
 NZ,New Zealand,,District Court,trial,first instance,general,professional,courts,1,1,https://www.courtsofnz.govt.nz/about-the-judiciary/structure-of-the-court-system,several places,57,59,https://www.justice.govt.nz/contact-us/find-us/district-courts/
 NZ,New Zealand,,Employment Court,trial,first instance,labour and social,professional,courts,1,1,https://www.courtsofnz.govt.nz/publications/annual-report-2024/civil-justice,several places,2,2,https://www.employmentcourt.govt.nz/contact-us/
 NZ,New Zealand,,Environment Court,trial,first instance,other,professional,courts,1,1,https://www.courtsofnz.govt.nz/publications/annual-report-2024/civil-justice,several places,2,2,https://www.environmentcourt.govt.nz/contact-us/
-NZ,New Zealand,,Māori Land Court,trial,first instance,other,professional,courts,1,1,https://www.courtsofnz.govt.nz/publications/annual-report-2024/civil-justice,several places,34,20,https://www.maorilandcourt.govt.nz/your-maori-land/court-hearings/
+NZ,New Zealand,,Māori Land Court,trial,first instance,other,professional,courts,1,1,https://www.courtsofnz.govt.nz/publications/annual-report-2024/civil-justice,several places,34,32,https://www.maorilandcourt.govt.nz/your-maori-land/court-hearings/
 NZ,New Zealand,,Coroners Court,trial,first instance,other,professional,courts,1,1,https://www.courtsofnz.govt.nz/publications/annual-report-2024/civil-justice,several places,8,8,https://coronialservices.justice.govt.nz/contact-us/
 NZ,New Zealand,,Court Martial of New Zealand,trial,first instance,military,professional,courts,1,0,https://www.courtsofnz.govt.nz/publications/annual-report-2024/appellate-courts,one place,0,0,
 NI,Nicaragua,,Supreme Court of Justice,highest,highest,general,professional,courts,1,1,https://www.pgr.gob.ni,one place,0,0,
@@ -1869,7 +1869,7 @@ NE,Niger,,Specialized Judicial Pole for Counter-Terrorism and Transnational Orga
 NG,Nigeria,,Supreme Court of Nigeria,highest,highest,general,professional,courts,1,1,https://njc.gov.ng/courts,one place,0,0,
 NG,Nigeria,,Court of Appeal,appeal,appeal,general,professional,courts,1,1,https://courtofappeal.gov.ng/,several places,19,0,https://www.courtofappeal.gov.ng/
 NG,Nigeria,,Federal High Court,trial,first instance,general,professional,courts,1,1,https://njc.gov.ng/courts,several places,36,36,https://www.fhc.gov.ng/
-NG,Nigeria,,National Industrial Court of Nigeria,trial,first instance,labour and social,professional,courts,1,1,https://njc.gov.ng/courts,several places,25,25,https://www.nicnadr.gov.ng/
+NG,Nigeria,,National Industrial Court of Nigeria,trial,first instance,labour and social,professional,courts,1,1,https://njc.gov.ng/courts,several places,25,28,https://www.nicnadr.gov.ng/
 NG,Nigeria,,Code of Conduct Tribunal,trial,first instance,other,professional,courts,1,1,https://courtofappeal.gov.ng/,one place,0,0,
 NG,Nigeria,,Tax Appeal Tribunal,trial,first instance,tax,professional,courts,1,1,https://tat.gov.ng/,several places,7,7,https://www.tat.gov.ng/
 NG,Nigeria,,Investment and Securities Tribunal,trial,first instance,commercial,professional,courts,1,1,https://ist.gov.ng/,several places,4,4,https://ist.gov.ng/
@@ -2094,7 +2094,7 @@ PK,Pakistan,,High Courts,appeal,appeal,general,professional,courts,5,5,https://w
 PK,Pakistan,,Federal Service Tribunal,appeal,appeal,general,professional,courts,1,1,https://molaw.gov.pk/,several places,4,4,https://www.fst.gov.pk/
 PK,Pakistan,,Provincial Service Tribunals,appeal,appeal,general,professional,courts,4,4,https://www.ljcp.gov.pk/,several places,9,7,https://sstsindh.gov.pk/
 PK,Pakistan,,Labour Appellate Tribunals,appeal,appeal,labour and social,professional,courts,4,4,https://www.ljcp.gov.pk/,several places,2,0,https://www.ljcp.gov.pk/
-PK,Pakistan,,Appellate Tribunal Inland Revenue,appeal,appeal,tax,professional,courts,1,1,https://molaw.gov.pk/,several places,12,5,https://www.molaw.gov.pk/
+PK,Pakistan,,Appellate Tribunal Inland Revenue,appeal,appeal,tax,professional,courts,1,1,https://molaw.gov.pk/,several places,12,12,https://www.molaw.gov.pk/
 PK,Pakistan,,Customs Appellate Tribunal,appeal,appeal,tax,professional,courts,1,1,https://molaw.gov.pk/,several places,4,4,https://www.molaw.gov.pk/
 PK,Pakistan,,Competition Appellate Tribunal,appeal,appeal,commercial,professional,courts,1,1,https://molaw.gov.pk/,one place,0,0,
 PK,Pakistan,,Anti-Dumping Appellate Tribunal,appeal,appeal,general,professional,courts,1,1,https://molaw.gov.pk/,one place,0,0,
@@ -2103,7 +2103,7 @@ PK,Pakistan,,Telecommunication Appellate Tribunal,appeal,appeal,other,profession
 PK,Pakistan,,Supreme Court of Azad Jammu and Kashmir,highest,"highest, state or province",general,professional,courts,1,1,https://ajksupremecourt.gok.pk/,several places,2,2,https://scajk.gov.pk/
 PK,Pakistan,,Supreme Appellate Court Gilgit-Baltistan,highest,"highest, state or province",general,professional,courts,1,1,https://sacgb.gov.pk/,several places,1,1,https://sacgb.gov.pk/
 PK,Pakistan,,High Court of Azad Jammu and Kashmir,appeal,appeal,general,professional,courts,1,1,https://ajkhighcourt.gok.pk/,several places,3,3,https://ajkhighcourt.gok.pk/
-PK,Pakistan,,Shariat Appellate Bench of the High Court of Azad Jammu and Kashmir,appeal,appeal,religious,professional,courts,1,1,https://ajkhighcourt.gok.pk/,several places,3,0,https://ajkhighcourt.gok.pk/
+PK,Pakistan,,Shariat Appellate Bench of the High Court of Azad Jammu and Kashmir,appeal,appeal,religious,professional,courts,1,1,https://ajkhighcourt.gok.pk/,several places,3,3,https://ajkhighcourt.gok.pk/
 PK,Pakistan,,Gilgit-Baltistan Chief Court,appeal,appeal,customary and community,professional,courts,1,1,https://gbcc.gov.pk/,several places,2,2,https://gbcc.gov.pk/
 PK,Pakistan,,Environmental Protection Tribunals,appeal,appeal,other,professional,courts,5,5,https://ljcp.gov.pk/,one place,0,0,
 PK,Pakistan,,National Electric Power Regulation Appellate Tribunal,appeal,appeal,general,professional,courts,1,1,https://ljcp.gov.pk/,one place,0,0,
@@ -2176,9 +2176,9 @@ PA,Panama,,Criminal Municipal Courts,trial,lower,criminal,professional,courts,14
 PA,Panama,,Family Municipal Courts,trial,lower,family and juvenile,professional,courts,14,14,https://www.organojudicial.gob.pa/,one place,0,0,
 PA,Panama,,Mixed Municipal Courts,trial,lower,general,professional,courts,66,66,https://www.organojudicial.gob.pa/uploads/blogs.dir/1/2026/03/287/estado-de-la-gestion-2025.pdf,one place,0,0,
 PA,Panama,,Community Peace Houses (Justices of the Peace),trial,lower,general,lay or community,courts,702,700,https://www.mingob.gob.pa/direccion-de-resolucion-alterna-de-conflictos/,one place,0,0,
-PG,Papua New Guinea,,Supreme Court of Justice,highest,highest,general,professional,courts,1,1,https://www.pngjudiciary.gov.pg/about-us/judicial-administration,several places,3,0,https://www.pngjudiciary.gov.pg/
+PG,Papua New Guinea,,Supreme Court of Justice,highest,highest,general,professional,courts,1,1,https://www.pngjudiciary.gov.pg/about-us/judicial-administration,several places,3,3,https://www.pngjudiciary.gov.pg/
 PG,Papua New Guinea,,Court of Appeal,appeal,appeal,general,professional,courts,1,0,https://www.fao.org/faolex/results/details/en/c/LEX-FAOC117552/,one place,0,0,
-PG,Papua New Guinea,,National Court of Justice,trial,first instance,general,professional,courts,1,1,https://www.pngjudiciary.gov.pg/courts/national-court,several places,24,21,https://www.pngjudiciary.gov.pg/
+PG,Papua New Guinea,,National Court of Justice,trial,first instance,general,professional,courts,1,1,https://www.pngjudiciary.gov.pg/courts/national-court,several places,24,23,https://www.pngjudiciary.gov.pg/
 PG,Papua New Guinea,,District Court,trial,first instance,general,professional,courts,64,64,https://magisterialservices.gov.pg/jurisdictions/,one place,0,0,
 PG,Papua New Guinea,,Village Court,trial,lower,customary and community,lay or community,courts,1680,1680,https://pngcje.gov.pg/strengthening-community-justice-through-collaboration/,one place,0,0,
 PY,Paraguay,,Supreme Court of Justice,highest,highest,general,professional,courts,1,1,https://www.pj.gov.py/,one place,0,0,
@@ -2223,7 +2223,7 @@ PL,Poland,,Constitutional Tribunal,highest,highest,constitutional and human righ
 PL,Poland,,Tribunal of State,highest,highest,general,professional,courts,1,1,https://www.trybunalstanu.pl/,one place,0,0,
 PL,Poland,,Court of Appeal,appeal,appeal,general,professional,courts,11,11,https://bip.ms.gov.pl/pl/rejestry-i-ewidencje/lista-sadow-powszechnych/,one place,0,0,
 PL,Poland,,Regional Court,trial,first instance,general,professional,courts,47,47,https://bip.ms.gov.pl/pl/rejestry-i-ewidencje/lista-sadow-powszechnych/,several places,1,2,"https://dane.gov.pl/pl/dataset/985,lista-sadow-powszechnych"
-PL,Poland,,District Court,trial,first instance,general,professional,courts,319,319,"https://dane.gov.pl/pl/dataset/985,lista-sadow-powszechnych",several places,0,9,"https://dane.gov.pl/pl/dataset/985,lista-sadow-powszechnych"
+PL,Poland,,District Court,trial,first instance,general,professional,courts,319,319,"https://dane.gov.pl/pl/dataset/985,lista-sadow-powszechnych",several places,0,10,"https://dane.gov.pl/pl/dataset/985,lista-sadow-powszechnych"
 PL,Poland,,Voivodeship Administrative Court,trial,first instance,administrative,professional,courts,16,16,https://www.nsa.gov.pl/,several places,1,1,https://warszawa.wsa.gov.pl
 PL,Poland,,Military Regional Court,appeal,appeal,military,professional,courts,2,2,https://polska-zbrojna.pl/home/articleshow/9569,one place,0,0,
 PL,Poland,,Military Garrison Court,trial,first instance,military,professional,courts,7,7,https://polska-zbrojna.pl/home/articleshow/9569,one place,0,0,
@@ -2241,10 +2241,10 @@ PT,Portugal,,Intellectual Property Court,trial,first instance,commercial,profess
 PT,Portugal,,"Competition, Regulation and Supervision Court",trial,first instance,commercial,professional,courts,1,1,https://justica.gov.pt/Guias/guia-dos-tribunais,one place,0,0,
 PT,Portugal,,Central Court of Criminal Instruction,trial,first instance,criminal,professional,courts,1,1,https://justica.gov.pt/Guias/guia-dos-tribunais,one place,0,0,
 PT,Portugal,,Administrative and Tax Courts,trial,first instance,administrative,professional,courts,17,17,https://www.cstaf.pt/,one place,0,0,
-PT,Portugal,,Justices of the Peace,trial,lower,civil,professional,courts,26,26,https://www.conselhodosjulgadosdepaz.com.pt/,several places,50,10,https://www.conselhodosjulgadosdepaz.com.pt/contactos.php
+PT,Portugal,,Justices of the Peace,trial,lower,civil,professional,courts,26,26,https://www.conselhodosjulgadosdepaz.com.pt/,several places,50,17,https://www.conselhodosjulgadosdepaz.com.pt/contactos.php
 PR,Puerto Rico,,Supreme Court of Puerto Rico,highest,highest,general,professional,courts,1,1,https://poderjudicial.pr/tribunal-supremo/,one place,0,0,
 PR,Puerto Rico,,Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://poderjudicial.pr/tribunal-de-apelaciones/,one place,0,0,
-PR,Puerto Rico,,Court of First Instance,trial,first instance,general,professional,courts,13,13,https://poderjudicial.pr/tribunal-de-primera-instancia/,several places,54,22,https://poderjudicial.pr/directorio-del-poder-judicial/
+PR,Puerto Rico,,Court of First Instance,trial,first instance,general,professional,courts,13,13,https://poderjudicial.pr/tribunal-de-primera-instancia/,several places,54,40,https://poderjudicial.pr/directorio-del-poder-judicial/
 QA,Qatar,,Supreme Constitutional Court,highest,highest,constitutional and human rights,professional,courts,1,1,https://www.almeezan.qa/LawPage.aspx?id=2644&language=en,one place,0,0,
 QA,Qatar,,Court of Cassation,highest,highest,general,professional,courts,1,1,https://www.sjc.gov.qa/en/Pages/CourtTypes.aspx,one place,0,0,
 QA,Qatar,,Court of Appeal,appeal,appeal,general,professional,courts,1,1,https://www.sjc.gov.qa/en/Pages/CourtTypes.aspx,one place,0,0,
@@ -2350,7 +2350,7 @@ RS,Serbia,,Administrative Court,trial,first instance,administrative,professional
 RS,Serbia,,Higher Courts,trial,first instance,general,professional,courts,25,25,https://www.paragraf.rs/propisi/zakon_o_sedistima_i_podrucjima_sudova_i_javnih_tuzilastava.html,one place,0,0,
 RS,Serbia,,Basic Courts,trial,first instance,general,professional,courts,66,66,https://www.paragraf.rs/propisi/zakon_o_sedistima_i_podrucjima_sudova_i_javnih_tuzilastava.html,several places,27,31,https://www.vk.sud.rs/sr-lat/mesta-sedista-i-podrucja-sudova
 RS,Serbia,,Commercial Courts,trial,first instance,commercial,professional,courts,16,16,https://www.paragraf.rs/propisi/zakon_o_sedistima_i_podrucjima_sudova_i_javnih_tuzilastava.html,several places,2,6,https://www.vk.sud.rs/sr-lat/mesta-sedista-i-podrucja-sudova
-RS,Serbia,,Misdemeanor Courts,trial,lower,criminal,professional,courts,44,44,https://www.paragraf.rs/propisi/zakon_o_sedistima_i_podrucjima_sudova_i_javnih_tuzilastava.html,several places,102,99,https://www.vk.sud.rs/sr-lat/mesta-sedista-i-podrucja-sudova
+RS,Serbia,,Misdemeanor Courts,trial,lower,criminal,professional,courts,44,44,https://www.paragraf.rs/propisi/zakon_o_sedistima_i_podrucjima_sudova_i_javnih_tuzilastava.html,several places,102,107,https://www.vk.sud.rs/sr-lat/mesta-sedista-i-podrucja-sudova
 SC,Seychelles,,Court of Appeal,highest,highest,general,professional,courts,1,1,https://www.judiciary.sc/about-us/,one place,0,0,
 SC,Seychelles,,Supreme Court,trial,first instance,general,professional,courts,1,1,https://www.judiciary.sc/about-us/,one place,0,0,
 SC,Seychelles,,Magistrates' Court,trial,lower,general,professional,courts,1,1,https://www.judiciary.sc/contact-us/,several places,3,3,https://www.judiciary.sc/contact-us/
@@ -2486,7 +2486,7 @@ SE,Sweden,,Supreme Administrative Court,highest,highest,administrative,professio
 SE,Sweden,,Labour Court,highest,highest,labour and social,professional,courts,1,1,https://www.arbetsdomstolen.se/sv/om-arbetsdomstolen/,one place,0,0,
 SE,Sweden,,Court of Appeal,appeal,appeal,general,professional,courts,6,6,https://www.domstol.se/om-sveriges-domstolar/sa-fungerar-domstolarna/allmanna-domstolar/,one place,0,0,
 SE,Sweden,,Administrative Court of Appeal,appeal,appeal,administrative,professional,courts,4,4,https://www.domstol.se/om-sveriges-domstolar/sa-fungerar-domstolarna/forvaltningsdomstolar/,one place,0,0,
-SE,Sweden,,District Court,trial,first instance,general,professional,courts,48,48,https://www.domstol.se/om-sveriges-domstolar/sa-fungerar-domstolarna/allmanna-domstolar/,several places,17,12,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982996-om-tingsratternas-domkretsar_sfs-1982-996/
+SE,Sweden,,District Court,trial,first instance,general,professional,courts,48,48,https://www.domstol.se/om-sveriges-domstolar/sa-fungerar-domstolarna/allmanna-domstolar/,several places,17,28,https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-1982996-om-tingsratternas-domkretsar_sfs-1982-996/
 SE,Sweden,,Administrative Court,trial,first instance,administrative,professional,courts,12,12,https://www.domstol.se/om-sveriges-domstolar/sa-fungerar-domstolarna/forvaltningsdomstolar/,one place,0,0,
 SE,Sweden,,Foreign Intelligence Court,trial,first instance,general,professional,courts,1,1,https://www.undom.se/,one place,0,0,
 SE,Sweden,,Regional Rent and Arrende Tribunal,trial,first instance,civil,professional,courts,8,8,https://www.domstol.se/om-sveriges-domstolar/sa-fungerar-domstolarna/hyres--och-arrendenamnder/,one place,0,0,
@@ -2541,9 +2541,9 @@ TZ,Tanzania,,Special Constitutional Court of the United Republic of Tanzania,hig
 TZ,Tanzania,,Court of Appeal of the United Republic of Tanzania,highest,highest,general,professional,courts,1,1,,several places,16,17,https://www.judiciary.go.tz/
 TZ,Tanzania,,High Court of the United Republic of Tanzania,trial,first instance,general,professional,courts,1,1,,several places,23,24,https://www.judiciary.go.tz/
 TZ,Tanzania,,Courts of Resident Magistrate,trial,lower,general,professional,courts,29,28,,one place,0,0,
-TZ,Tanzania,,District Courts,trial,first instance,general,professional,courts,137,137,,one place,0,0,
+TZ,Tanzania,,District Courts,trial,first instance,general,professional,courts,137,137,,one place,0,23,
 TZ,Tanzania,,Juvenile Courts,trial,first instance,family and juvenile,professional,courts,137,137,,one place,0,0,
-TZ,Tanzania,,Primary Courts,trial,lower,general,professional,courts,962,953,,one place,0,0,
+TZ,Tanzania,,Primary Courts,trial,lower,general,professional,courts,962,953,,one place,0,84,
 TZ,Tanzania,,High Court of Zanzibar,trial,first instance,general,professional,courts,1,0,,several places,1,0,https://judiciaryzanzibar.go.tz/
 TZ,Tanzania,,Kadhi's Court of Appeal (Zanzibar),appeal,appeal,religious,professional,courts,1,1,,several places,1,2,https://judiciaryzanzibar.go.tz/
 TZ,Tanzania,,Regional Magistrate Courts (Zanzibar),trial,lower,general,professional,courts,5,5,,one place,0,0,
@@ -2641,12 +2641,12 @@ TV,Tuvalu,,Lands Courts,trial,first instance,other,professional,courts,8,8,https
 UG,Uganda,,Supreme Court of Uganda,highest,highest,general,professional,courts,1,1,https://www.judiciary.go.ug/,one place,0,0,
 UG,Uganda,,Court of Appeal of Uganda,appeal,appeal,general,professional,courts,1,1,https://www.judiciary.go.ug/,several places,8,8,https://judiciary.go.ug/
 UG,Uganda,,Court Martial Appeal Court,appeal,appeal,military,professional,courts,1,1,https://ulii.org/akn/ug/act/2005/7,one place,0,0,
-UG,Uganda,,High Court of Uganda,trial,first instance,general,professional,courts,1,1,https://www.judiciary.go.ug/,several places,38,33,https://judiciary.go.ug/
+UG,Uganda,,High Court of Uganda,trial,first instance,general,professional,courts,1,1,https://www.judiciary.go.ug/,several places,38,39,https://judiciary.go.ug/
 UG,Uganda,,Industrial Court of Uganda,trial,first instance,labour and social,professional,courts,1,1,https://www.judiciary.go.ug/,several places,2,2,https://industrialcourt.go.ug/
 UG,Uganda,,Tax Appeals Tribunal,trial,first instance,tax,professional,courts,1,1,https://tat.go.ug/,one place,0,0,
 UG,Uganda,,General Court Martial,trial,first instance,military,professional,courts,1,1,https://ulii.org/akn/ug/act/2005/7,one place,0,0,
-UG,Uganda,,Chief Magistrates Courts,trial,lower,general,lay or community,courts,82,82,https://www.judiciary.go.ug/,one place,0,1,
-UG,Uganda,,Magistrate Grade I Courts,trial,lower,general,professional,courts,398,398,https://www.judiciary.go.ug/,one place,0,0,
+UG,Uganda,,Chief Magistrates Courts,trial,lower,general,lay or community,courts,82,82,https://www.judiciary.go.ug/,one place,0,109,
+UG,Uganda,,Magistrate Grade I Courts,trial,lower,general,professional,courts,398,398,https://www.judiciary.go.ug/,one place,0,2,
 UG,Uganda,,Magistrate Grade II Courts,trial,lower,general,professional,courts,100,0,https://www.judiciary.go.ug/,one place,0,0,
 UG,Uganda,,Local Council Courts,trial,lower,customary and community,lay or community,courts,83000,0,https://ulii.org/akn/ug/act/2006/13,one place,0,0,
 UA,Ukraine,,Constitutional Court of Ukraine,highest,highest,constitutional and human rights,professional,courts,1,1,https://ccu.gov.ua/,one place,0,0,
@@ -2666,7 +2666,7 @@ AE,United Arab Emirates,,Local Courts of Cassation,highest,"highest, state or pr
 AE,United Arab Emirates,,Federal Courts of Appeal,appeal,appeal,general,professional,courts,4,4,https://uaelegislation.gov.ae/en/legislations/1616,one place,0,0,
 AE,United Arab Emirates,,Local Courts of Appeal,appeal,appeal,general,professional,courts,4,4,https://u.ae/en/about-the-uae/the-uae-government/the-federal-judiciary,several places,5,0,https://www.adjd.gov.ae/
 AE,United Arab Emirates,,Financial Free Zone Courts of Appeal,appeal,appeal,commercial,professional,courts,2,2,https://u.ae/en/about-the-uae/the-uae-government/the-federal-judiciary,one place,0,0,
-AE,United Arab Emirates,,Federal Courts of First Instance,trial,first instance,general,professional,courts,4,4,https://uaelegislation.gov.ae/en/legislations/1616,several places,1,1,https://www.moj.gov.ae/
+AE,United Arab Emirates,,Federal Courts of First Instance,trial,first instance,general,professional,courts,4,4,https://uaelegislation.gov.ae/en/legislations/1616,several places,1,2,https://www.moj.gov.ae/
 AE,United Arab Emirates,,Local Courts of First Instance,trial,first instance,general,professional,courts,4,4,https://u.ae/en/about-the-uae/the-uae-government/the-federal-judiciary,several places,11,0,https://www.adjd.gov.ae/
 AE,United Arab Emirates,,Financial Free Zone Courts of First Instance,trial,first instance,commercial,professional,courts,2,2,https://u.ae/en/about-the-uae/the-uae-government/the-federal-judiciary,one place,0,0,
 GB,United Kingdom,,Supreme Court of the United Kingdom,highest,highest,general,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/2005/4/section/23,one place,0,0,
@@ -2684,8 +2684,8 @@ GB,United Kingdom,,Arches Court of Canterbury (Church of England),appeal,appeal,
 GB,United Kingdom,,Chancery Court of York (Church of England),appeal,appeal,religious,professional,courts,1,1,https://www.legislation.gov.uk/ukcm/2018/9/section/1,one place,0,0,
 GB,United Kingdom,,High Court of Justice (England and Wales),trial,first instance,general,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/1981/54/section/4,several places,24,7,https://www.find-court-tribunal.service.gov.uk/
 GB,United Kingdom,,Crown Court (England and Wales),trial,first instance,general,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/1981/54/section/8,several places,67,84,https://www.find-court-tribunal.service.gov.uk/
-GB,United Kingdom,,County Court (England and Wales),trial,first instance,general,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/1984/28/section/A1,several places,149,133,https://www.find-court-tribunal.service.gov.uk/
-GB,United Kingdom,,Family Court (England and Wales),trial,first instance,family and juvenile,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/1984/42/section/31A,several places,149,145,https://www.find-court-tribunal.service.gov.uk/
+GB,United Kingdom,,County Court (England and Wales),trial,first instance,general,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/1984/28/section/A1,several places,149,148,https://www.find-court-tribunal.service.gov.uk/
+GB,United Kingdom,,Family Court (England and Wales),trial,first instance,family and juvenile,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/1984/42/section/31A,several places,149,160,https://www.find-court-tribunal.service.gov.uk/
 GB,United Kingdom,,Court of Protection (England and Wales),trial,first instance,general,professional,courts,1,1,https://www.legislation.gov.uk/ukpga/2005/9/section/45,several places,14,8,https://www.gov.uk/courts-tribunals/court-of-protection
 GB,United Kingdom,,Magistrates' Courts (England and Wales),trial,lower,general,professional,courts,157,157,https://www.gov.uk/find-court-tribunal,one place,0,0,
 GB,United Kingdom,,Coroners' Courts (England and Wales),trial,first instance,other,professional,courts,77,77,https://www.judiciary.uk/courts-and-tribunals/coroners-courts/,one place,0,0,
@@ -2715,7 +2715,7 @@ US,United States,,United States Court of Appeals for the Armed Forces,appeal,app
 US,United States,,United States Court of Appeals for Veterans Claims,appeal,appeal,administrative,professional,courts,1,1,https://www.uscourts.gov/about-federal-courts/court-role-and-structure,one place,0,0,
 US,United States,,Foreign Intelligence Surveillance Court of Review,appeal,appeal,other,professional,courts,1,1,https://www.fisc.uscourts.gov/about-foreign-intelligence-surveillance-court,one place,0,0,
 US,United States,,Service Courts of Criminal Appeals,appeal,appeal,military,professional,courts,4,4,https://www.law.cornell.edu/uscode/text/10/866,one place,0,0,
-US,United States,,United States District Courts,trial,first instance,general,professional,courts,94,78,https://www.uscourts.gov/about-federal-courts/court-role-and-structure,several places,306,417,https://uscode.house.gov/view.xhtml?path=/prelim@title28/part1/chapter5&edition=prelim
+US,United States,,United States District Courts,trial,first instance,general,professional,courts,94,78,https://www.uscourts.gov/about-federal-courts/court-role-and-structure,several places,306,418,https://uscode.house.gov/view.xhtml?path=/prelim@title28/part1/chapter5&edition=prelim
 US,United States,,United States Bankruptcy Courts,trial,first instance,commercial,professional,courts,90,90,https://www.uscourts.gov/about-federal-courts/court-role-and-structure,several places,210,1,https://www.uscourts.gov/federal-court-finder/search
 US,United States,,United States Court of International Trade,trial,first instance,commercial,professional,courts,1,1,https://www.uscourts.gov/about-federal-courts/court-role-and-structure/comparing-federal-state-courts,one place,0,0,
 US,United States,,United States Court of Federal Claims,trial,first instance,administrative,professional,courts,1,1,https://www.uscourts.gov/about-federal-courts/court-role-and-structure/comparing-federal-state-courts,one place,0,0,
@@ -2741,7 +2741,7 @@ US,United States,Arizona,Justice of the Peace Court,trial,lower,general,professi
 US,United States,Arizona,Municipal Court,trial,lower,general,professional,courts,82,82,https://www.azcourts.gov/statistics/Annual-Data-Reports,one place,0,0,
 US,United States,Arkansas,Arkansas Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.arcourts.gov/,one place,0,0,
 US,United States,Arkansas,Arkansas Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.arcourts.gov/,one place,0,0,
-US,United States,Arkansas,Circuit Court,trial,first instance,general,professional,courts,28,28,https://www.arcourts.gov/,several places,57,50,https://www.arcourts.gov/courts/circuit-courts
+US,United States,Arkansas,Circuit Court,trial,first instance,general,professional,courts,28,28,https://www.arcourts.gov/,several places,57,51,https://www.arcourts.gov/courts/circuit-courts
 US,United States,Arkansas,State District Court,trial,first instance,general,professional,courts,41,41,https://www.arcourts.gov/,several places,174,46,https://www.arcourts.gov/courts/district-courts
 US,United States,Arkansas,County Court,trial,lower,general,professional,courts,75,75,https://www.arcourts.gov/,several places,10,0,https://www.arcourts.gov/directories
 US,United States,California,Supreme Court of California,highest,"highest, state or province",general,professional,courts,1,1,https://courts.ca.gov/about/branch-facts,several places,2,0,https://supreme.courts.ca.gov/case-information/oral-arguments-calendar
@@ -2750,7 +2750,7 @@ US,United States,California,Superior Courts of California,trial,first instance,g
 US,United States,California,State Bar Court of California,trial,first instance,other,professional,courts,1,1,https://www.statebarcourt.ca.gov/About-Us/About-the-Court,several places,1,1,https://www.statebarcourt.ca.gov/Contact-Us
 US,United States,Colorado,Colorado Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.coloradojudicial.gov/annual-statistical-reports,one place,0,0,
 US,United States,Colorado,Colorado Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.coloradojudicial.gov/annual-statistical-reports,one place,0,0,
-US,United States,Colorado,District Court,trial,first instance,general,professional,courts,23,23,https://www.coloradojudicial.gov/annual-statistical-reports,several places,41,42,https://www.coloradojudicial.gov/courts/trial-courts-district
+US,United States,Colorado,District Court,trial,first instance,general,professional,courts,23,23,https://www.coloradojudicial.gov/annual-statistical-reports,several places,41,45,https://www.coloradojudicial.gov/courts/trial-courts-district
 US,United States,Colorado,Denver Probate Court,trial,first instance,family and juvenile,professional,courts,1,1,https://www.coloradojudicial.gov/annual-statistical-reports,one place,0,0,
 US,United States,Colorado,Denver Juvenile Court,trial,first instance,family and juvenile,professional,courts,1,1,https://www.coloradojudicial.gov/annual-statistical-reports,one place,0,0,
 US,United States,Colorado,Water Court,trial,first instance,other,professional,courts,7,7,https://www.coloradojudicial.gov/annual-statistical-reports,one place,0,0,
@@ -2758,7 +2758,7 @@ US,United States,Colorado,County Court,trial,lower,general,professional,courts,6
 US,United States,Colorado,Municipal Court,trial,lower,general,professional,courts,215,215,https://coloradojudicialinstitute.org/resources/colorados-judicial-system-faqs,one place,0,0,
 US,United States,Connecticut,Connecticut Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.jud.ct.gov/supapp/,one place,0,0,
 US,United States,Connecticut,Connecticut Appellate Court,appeal,appeal,general,professional,courts,1,1,https://www.jud.ct.gov/supapp/,one place,0,0,
-US,United States,Connecticut,Connecticut Superior Court,trial,first instance,general,professional,courts,1,1,https://www.jud.ct.gov/Directory/Directory/Directions/,several places,20,20,https://www.jud.ct.gov/directory/directory/directions/
+US,United States,Connecticut,Connecticut Superior Court,trial,first instance,general,professional,courts,1,1,https://www.jud.ct.gov/Directory/Directory/Directions/,several places,20,23,https://www.jud.ct.gov/directory/directory/directions/
 US,United States,Connecticut,Connecticut Probate Court,trial,first instance,family and juvenile,professional,courts,54,54,https://www.ctprobate.gov/Pages/Probate-Court-Directory.aspx,one place,0,0,
 US,United States,D.C.,District of Columbia Court of Appeals,highest,"highest, state or province",general,professional,courts,1,1,https://www.dccourts.gov/about/learn-more-about-the-dc-courts,one place,0,0,
 US,United States,D.C.,Superior Court of the District of Columbia,trial,first instance,general,professional,courts,1,1,https://www.dccourts.gov/about/learn-more-about-the-dc-courts,one place,0,0,
@@ -2771,8 +2771,8 @@ US,United States,Delaware,Justice of the Peace Court,trial,lower,general,profess
 US,United States,Delaware,Alderman's Court,trial,lower,general,professional,courts,6,5,https://courts.delaware.gov/aoc/annualreports/fy25/,one place,0,0,
 US,United States,Florida,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.flcourts.gov/Florida-Courts,one place,0,0,
 US,United States,Florida,District Court of Appeal,appeal,appeal,general,professional,courts,6,6,https://www.flcourts.gov/Florida-Courts/District-Courts-of-Appeal,one place,0,0,
-US,United States,Florida,Circuit Court,trial,first instance,general,professional,courts,20,20,https://www.flcourts.gov/Florida-Courts/Trial-Courts-Circuit,several places,75,53,https://www.flcourts.gov/Florida-Courts
-US,United States,Florida,County Court,trial,lower,general,professional,courts,67,67,https://www.flcourts.gov/Florida-Courts/Trial-Courts-County,several places,33,10,https://www.flcourts.gov/Florida-Courts
+US,United States,Florida,Circuit Court,trial,first instance,general,professional,courts,20,20,https://www.flcourts.gov/Florida-Courts/Trial-Courts-Circuit,several places,75,56,https://www.flcourts.gov/Florida-Courts
+US,United States,Florida,County Court,trial,lower,general,professional,courts,67,67,https://www.flcourts.gov/Florida-Courts/Trial-Courts-County,several places,33,11,https://www.flcourts.gov/Florida-Courts
 US,United States,Georgia,Supreme Court of Georgia,highest,"highest, state or province",general,professional,courts,1,1,https://georgiacourts.gov/,one place,0,0,
 US,United States,Georgia,Court of Appeals of Georgia,appeal,appeal,general,professional,courts,1,1,https://georgiacourts.gov/,one place,0,0,
 US,United States,Georgia,Superior Court,trial,first instance,general,professional,courts,159,159,https://georgiacourts.gov/,one place,0,0,
@@ -2786,7 +2786,7 @@ US,United States,Georgia,Municipal Court,trial,lower,general,professional,courts
 US,United States,Georgia,Civil Court,trial,first instance,civil,professional,courts,2,2,https://georgiacourts.gov/,one place,0,0,
 US,United States,Hawaii,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.courts.state.hi.us/courts/how_courts_are_structured,one place,0,0,
 US,United States,Hawaii,Intermediate Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.courts.state.hi.us/courts/how_courts_are_structured,one place,0,0,
-US,United States,Hawaii,Circuit Court,trial,first instance,general,professional,courts,4,4,https://www.courts.state.hi.us/courts/how_courts_are_structured,several places,1,1,https://www.courts.state.hi.us/
+US,United States,Hawaii,Circuit Court,trial,first instance,general,professional,courts,4,4,https://www.courts.state.hi.us/courts/how_courts_are_structured,several places,1,2,https://www.courts.state.hi.us/
 US,United States,Hawaii,Family Court,trial,first instance,family and juvenile,professional,courts,4,4,https://www.courts.state.hi.us/courts/how_courts_are_structured,several places,4,0,https://www.courts.state.hi.us/
 US,United States,Hawaii,District Court,trial,first instance,general,professional,courts,4,4,https://www.courts.state.hi.us/courts/how_courts_are_structured,several places,9,0,https://www.courts.state.hi.us/
 US,United States,Hawaii,Land Court,trial,first instance,other,professional,courts,1,1,https://www.courts.state.hi.us/courts/land_and_tax_appeal_courts/land_and_tax_appeal_courts,one place,0,0,
@@ -2808,11 +2808,11 @@ US,United States,Kansas,District Court,trial,first instance,general,professional
 US,United States,Kansas,Municipal Court,trial,lower,general,professional,courts,400,400,https://www.ncsc.org/__data/assets/pdf_file/0028/78625/Kansas-Municipal-Court-Needs-Assessment-Final-Report.pdf,one place,0,0,
 US,United States,Kentucky,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.kycourts.gov/Courts/Supreme-Court/Pages/default.aspx,one place,0,0,
 US,United States,Kentucky,Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/default.aspx,several places,119,0,https://www.kycourts.gov/Courts/Court-of-Appeals/Pages/default.aspx
-US,United States,Kentucky,Circuit Court,trial,first instance,general,professional,courts,57,57,https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx,several places,63,57,https://www.kycourts.gov/Courts/County-Information/Pages/default.aspx
+US,United States,Kentucky,Circuit Court,trial,first instance,general,professional,courts,57,57,https://www.kycourts.gov/Courts/Circuit-Court/Pages/default.aspx,several places,63,58,https://www.kycourts.gov/Courts/County-Information/Pages/default.aspx
 US,United States,Kentucky,District Court,trial,first instance,general,professional,courts,59,59,https://www.kycourts.gov/Courts/District-Court/Pages/default.aspx,several places,61,18,https://www.kycourts.gov/Courts/County-Information/Pages/default.aspx
 US,United States,Louisiana,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.lasc.org/About/FAQ,one place,0,0,
 US,United States,Louisiana,Courts of Appeal,appeal,appeal,general,professional,courts,5,5,https://www.lasc.org/About/FAQ,one place,0,0,
-US,United States,Louisiana,District Courts,trial,first instance,general,professional,courts,43,43,https://www.lasc.org/About/FAQ,several places,23,1,https://www.ldja.net/
+US,United States,Louisiana,District Courts,trial,first instance,general,professional,courts,43,43,https://www.lasc.org/About/FAQ,several places,23,2,https://www.ldja.net/
 US,United States,Louisiana,Family Court,trial,first instance,family and juvenile,professional,courts,1,1,https://www.lasc.org/About/FAQ,one place,0,0,
 US,United States,Louisiana,Juvenile Courts,trial,first instance,family and juvenile,professional,courts,4,4,https://www.lasc.org/About/FAQ,one place,0,0,
 US,United States,Louisiana,Parish Courts,trial,lower,general,professional,courts,3,3,https://www.lasc.org/About/FAQ,several places,1,0,https://www.ascensionparishcourt.net/
@@ -2851,7 +2851,7 @@ US,United States,Minnesota,District Court,trial,first instance,general,professio
 US,United States,Minnesota,Tax Court,trial,first instance,tax,professional,courts,1,1,https://mn.gov/tax-court/,several places,86,86,https://www.revisor.mn.gov/statutes/cite/271.04
 US,United States,Mississippi,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://courts.ms.gov/aboutcourts/aboutthecourts.php,one place,0,0,
 US,United States,Mississippi,Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://courts.ms.gov/aboutcourts/aboutthecourts.php,one place,0,0,
-US,United States,Mississippi,Circuit Court,trial,first instance,general,professional,courts,23,23,https://courts.ms.gov/aboutcourts/aboutthecourts.php,several places,69,59,https://www.sos.ms.gov/publications
+US,United States,Mississippi,Circuit Court,trial,first instance,general,professional,courts,23,23,https://courts.ms.gov/aboutcourts/aboutthecourts.php,several places,69,60,https://www.sos.ms.gov/publications
 US,United States,Mississippi,Chancery Court,trial,first instance,civil,professional,courts,20,20,https://courts.ms.gov/aboutcourts/aboutthecourts.php,several places,72,28,https://www.sos.ms.gov/publications
 US,United States,Mississippi,County Court,trial,lower,general,professional,courts,24,24,https://courts.ms.gov/trialcourts/countycourt/countycourt.php,several places,4,1,https://www.sos.ms.gov/publications
 US,United States,Mississippi,Youth Court,trial,first instance,family and juvenile,professional,courts,82,82,https://courts.ms.gov/trialcourts/youthcourt/youthcourt.php,several places,10,0,https://www.sos.ms.gov/publications
@@ -2859,12 +2859,12 @@ US,United States,Mississippi,Justice Court,trial,lower,general,professional,cour
 US,United States,Mississippi,Municipal Court,trial,lower,general,professional,courts,239,239,https://courts.ms.gov/trialcourts/municipalcourt/municipalcourt.php,one place,0,1,
 US,United States,Missouri,Supreme Court of Missouri,highest,"highest, state or province",general,professional,courts,1,1,https://www.courts.mo.gov/page.jsp?id=27,one place,0,0,
 US,United States,Missouri,Missouri Court of Appeals,appeal,appeal,general,professional,courts,3,3,https://www.courts.mo.gov/page.jsp?id=261,several places,3,1,https://revisor.mo.gov/main/OneChapter.aspx?chapter=477
-US,United States,Missouri,Circuit Court,trial,first instance,general,professional,courts,46,46,https://www.courts.mo.gov/page.jsp?id=321,several places,74,65,https://www.courts.mo.gov/page.jsp?id=321
+US,United States,Missouri,Circuit Court,trial,first instance,general,professional,courts,46,46,https://www.courts.mo.gov/page.jsp?id=321,several places,74,66,https://www.courts.mo.gov/page.jsp?id=321
 US,United States,Missouri,Municipal Division,trial,lower,general,professional,courts,450,450,https://www.courts.mo.gov/page.jsp?id=321,one place,0,0,
 US,United States,Montana,Montana Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://courts.mt.gov/,one place,0,0,
 US,United States,Montana,District Court,trial,first instance,general,professional,courts,56,56,https://courts.mt.gov/,one place,0,0,
 US,United States,Montana,Montana Water Court,trial,first instance,other,professional,courts,1,1,https://courts.mt.gov/,one place,0,0,
-US,United States,Montana,Montana Workers' Compensation Court,trial,first instance,labour and social,professional,courts,1,1,https://courts.mt.gov/,several places,5,2,https://courts.mt.gov/Courts/workers-comp/cal-and-case-status
+US,United States,Montana,Montana Workers' Compensation Court,trial,first instance,labour and social,professional,courts,1,1,https://courts.mt.gov/,several places,5,5,https://courts.mt.gov/Courts/workers-comp/cal-and-case-status
 US,United States,Montana,Justice Court,trial,lower,general,professional,courts,65,65,https://courts.mt.gov/Courts/lcourt/,one place,0,0,
 US,United States,Montana,City Court,trial,lower,general,professional,courts,89,89,https://courts.mt.gov/Courts/lcourt/,one place,0,0,
 US,United States,Montana,Municipal Court,trial,lower,general,professional,courts,13,13,https://courts.mt.gov/Courts/lcourt/,one place,0,0,
@@ -2898,7 +2898,7 @@ US,United States,New Mexico,Probate Court,trial,first instance,family and juveni
 US,United States,New York,Court of Appeals,highest,"highest, state or province",general,professional,courts,1,1,https://www.nycourts.gov/courts/structure.shtml,one place,0,0,
 US,United States,New York,Appellate Division of the Supreme Court,appeal,appeal,general,professional,courts,4,4,https://www.nycourts.gov/courts/structure.shtml,one place,0,0,
 US,United States,New York,Appellate Term of the Supreme Court,appeal,appeal,general,professional,courts,2,2,https://www.nycourts.gov/courts/structure.shtml,several places,2,0,https://www.nycourts.gov/courts/ad2/AppellateTerm.shtml
-US,United States,New York,Supreme Court,trial,first instance,general,professional,courts,62,62,https://www.nycourts.gov/courts/structure.shtml,several places,0,0,https://www.nycourts.gov/courts/
+US,United States,New York,Supreme Court,trial,first instance,general,professional,courts,62,62,https://www.nycourts.gov/courts/structure.shtml,several places,0,3,https://www.nycourts.gov/courts/
 US,United States,New York,Court of Claims,trial,first instance,administrative,professional,courts,1,1,https://www.nycourts.gov/courts/structure.shtml,several places,9,0,https://ww2.nycourts.gov/courts/nyscourtofclaims/chambers.shtml
 US,United States,New York,County Court,trial,lower,general,professional,courts,57,57,https://www.nycourts.gov/courts/structure.shtml,one place,0,0,
 US,United States,New York,Family Court,trial,first instance,family and juvenile,professional,courts,58,58,https://www.nycourts.gov/courts/structure.shtml,several places,3,0,https://www.nycourts.gov/courts/
@@ -2910,7 +2910,7 @@ US,United States,New York,City Court,trial,lower,general,professional,courts,61,
 US,United States,New York,Town and Village Court,trial,lower,general,lay or community,courts,1179,1179,https://www.nycourts.gov/legacyPDFS/reports/annual/pdfs/2024-Annual-Report.pdf,one place,0,1,
 US,United States,North Carolina,Supreme Court of North Carolina,highest,"highest, state or province",general,professional,courts,1,1,https://www.nccourts.gov/courts/supreme-court,one place,0,0,
 US,United States,North Carolina,North Carolina Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.nccourts.gov/courts/court-of-appeals,one place,0,0,
-US,United States,North Carolina,North Carolina Superior Court,trial,first instance,general,professional,courts,48,48,https://www.nccourts.gov/courts/superior-court,several places,55,48,https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-42.html
+US,United States,North Carolina,North Carolina Superior Court,trial,first instance,general,professional,courts,48,48,https://www.nccourts.gov/courts/superior-court,several places,55,49,https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-42.html
 US,United States,North Carolina,North Carolina District Court,trial,first instance,general,professional,courts,43,43,https://www.nccourts.gov/courts/district-court,several places,92,11,https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_7A/GS_7A-133.html
 US,United States,North Dakota,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.ndcourts.gov/state-court-administration/annual-report,one place,0,0,
 US,United States,North Dakota,Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.ndcourts.gov/state-court-administration/annual-report,one place,0,0,
@@ -2969,7 +2969,7 @@ US,United States,South Dakota,Magistrate Court,trial,lower,general,professional,
 US,United States,Tennessee,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.tncourts.gov/courts/supreme-court/about,several places,2,0,https://www.tncourts.gov/courts/supreme-court
 US,United States,Tennessee,Court of Appeals,appeal,appeal,general,professional,courts,1,1,https://www.tncourts.gov/courts/court-appeals/about,several places,2,2,https://www.tncourts.gov/courts/court-appeals
 US,United States,Tennessee,Court of Criminal Appeals,appeal,appeal,criminal,professional,courts,1,1,https://www.tncourts.gov/courts/court-criminal-appeals/about,several places,2,2,https://www.tncourts.gov/courts/court-criminal-appeals
-US,United States,Tennessee,Circuit Court,trial,first instance,general,professional,courts,95,95,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts/about,several places,4,0,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts
+US,United States,Tennessee,Circuit Court,trial,first instance,general,professional,courts,95,95,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts/about,several places,4,5,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts
 US,United States,Tennessee,Chancery Court,trial,first instance,civil,professional,courts,95,95,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts/about,several places,4,3,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts
 US,United States,Tennessee,Criminal Court,trial,first instance,criminal,professional,courts,32,32,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts/about,one place,0,0,
 US,United States,Tennessee,Probate Court,trial,first instance,family and juvenile,professional,courts,2,2,https://www.tncourts.gov/courts/circuit-criminal-chancery-courts/about,one place,0,0,
@@ -2979,7 +2979,7 @@ US,United States,Tennessee,Municipal Court,trial,lower,general,professional,cour
 US,United States,Texas,Supreme Court,highest,"highest, state or province",general,professional,courts,1,1,https://www.txcourts.gov/about-texas-courts/,one place,0,0,
 US,United States,Texas,Court of Criminal Appeals,highest,"highest, state or province",criminal,professional,courts,1,1,https://www.txcourts.gov/about-texas-courts/,one place,0,0,
 US,United States,Texas,Courts of Appeals,appeal,appeal,general,professional,courts,15,15,https://www.txcourts.gov/about-texas-courts/,several places,0,0,https://www.txcourts.gov/courts/courts-of-appeals/
-US,United States,Texas,District Courts,trial,first instance,general,professional,courts,507,507,https://www.txcourts.gov/about-texas-courts/,several places,0,0,https://www.txcourts.gov/courts/trial-courts/
+US,United States,Texas,District Courts,trial,first instance,general,professional,courts,507,507,https://www.txcourts.gov/about-texas-courts/,several places,0,4,https://www.txcourts.gov/courts/trial-courts/
 US,United States,Texas,Business Court,trial,first instance,commercial,professional,courts,1,1,https://www.txcourts.gov/about-texas-courts/,several places,5,4,https://www.txcourts.gov/businesscourt/
 US,United States,Texas,Constitutional County Courts,trial,lower,general,professional,courts,254,254,https://www.txcourts.gov/about-texas-courts/,one place,0,0,
 US,United States,Texas,Statutory County Courts,trial,first instance,general,professional,courts,262,262,https://www.txcourts.gov/about-texas-courts/,one place,0,0,

@@ -38,5 +38,10 @@
   "title": "Every place each court sits",
   "date": "30 Nov 2026",
   "text": "A court is now counted once, however many towns it sits in; every other town is a `seat` row linked to its court (`court_id`). Every row of the 193 kinds of court that counted more courts than their official count or had seats without a court was reviewed against official pages: 1,372 rows that were a court counted once per town, or a branch, became seats (the County Court of England and Wales is one row with 139 hearing centres, Ireland's District Court one with 96 venues), 124 made-up rows were removed and 545 courts that no longer sit got their last year. Each kind of court was classified as sitting in one place or several, with the number of places its official list gives. Seats came from official lists (GOV.UK Find a Court or Tribunal, Ireland's Courts Service), from a search of each court's other towns, and from courthouses on public maps (endomorphosis/world_courts, used only to choose where to look). Every seat, removal and closing was checked a second time against official pages, and only those confirmed went in. 8,137 seat rows for 2,570 courts; 6,873 of the 22,654 other places in the official lists (30.3 %)."
+ },
+ {
+  "title": "Every physical place a court sits",
+  "date": "30 Nov 2026",
+  "text": "Every physical place a court sits, from the official lists themselves. China's people's tribunals come from the Supreme People's Court's National People's Tribunal Information Network, which lists every court and tribunal: 10,593 tribunals, each a seat of its basic people's court. Official location lists of courts in some 40 countries (government datasets, judiciaries' directories, gazette notices and statutory instruments) were read whole and matched to our courts: 719 more seats. For each kind of court still short of the places its official list gives, a search found that list, which was then read: 494 more. 5,499 courts and seats now have the position of their building, and 4,318 more an address. 19,750 seat rows (from 8,137) for 5,337 courts; 17,615 of the 22,654 other places in the official lists (77.8 %)."
  }
 ]
