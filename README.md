@@ -62,7 +62,7 @@ Judges: 110,518 courts have professional judges, 31,797 lay or community judges;
 | `name`, `native_name` | English name as commonly used; native name where known |
 | `tier` | `highest`, `appeal` or `trial` (kept as before; `level` splits it) |
 | `level` | `highest`, `highest, state or province`, `appeal`, `first instance`, `lower` or `international`: see [Taxonomy](#taxonomy) |
-| `jurisdiction` | the subject the court hears: `general` (civil and criminal), `civil`, `criminal`, `administrative`, `family and juvenile` ...: see [Taxonomy](#taxonomy) |
+| `jurisdiction` | the subject the court hears: `general` (civil and criminal), `civil`, `criminal`, `administrative`, `family and juvenile`...: see [Taxonomy](#taxonomy) |
 | `type` | the kind of court |
 | `judges` | `professional`, or `lay or community` (justices of the peace without legal training, village, customary and local council courts); empty where the row fits no kind of court |
 | `row_type` | `court`: one court. `courts`: several courts of one kind at one seat, their own names not known. `numbered`: one of several courts of a kind in a town, its own name not known ("District Court, Vienna No. 12"). `seat`: another town where a court sits (a branch, division, chamber, hearing centre or place of holding court). `courthouse`: a building courts sit in |
