@@ -1,6 +1,6 @@
 # World courts
 
-The world's courts, each at its seat, by level, subject and the years it sat (1867-2026): **114,457 rows in 237 countries and territories**, standing for 147,439 courts sitting in 2026.
+The world's courts, each at its seat, by level, subject and the years it sat (1867-2026): **114,455 rows in 237 countries and territories**, standing for 147,437 courts sitting in 2026.
 
 The list behind the [world law map](https://lexifina.com/watch/global-law/timeline), held against each country's official count of each kind of court: **99.1 % of the 103,476 courts with professional judges are listed** (in 151 countries, 99.5 % or more), and 87.5 % of the 36,756 lay and community courts (justices of the peace, village, customary and other local courts; Uganda's 83,082 village council courts, which no list names, left out). About 89 % of the seats added from the seat tables checked out: see [Accuracy](#accuracy).
 
@@ -9,15 +9,15 @@ The list behind the [world law map](https://lexifina.com/watch/global-law/timeli
 | Highest courts of a country | 519 | 0 |
 | Highest courts of a state or province | 325 | 0 |
 | Appeal courts | 3,723 | 1 |
-| First-instance courts | 68,860 | 161 |
-| Lower courts (justices of the peace, magistrates', municipal, police, village and customary courts) | 73,967 | 31,638 |
+| First-instance courts | 68,859 | 161 |
+| Lower courts (justices of the peace, magistrates', municipal, police, village and customary courts) | 73,966 | 31,638 |
 | International courts | 45 | 0 |
 
-Judges: 112,505 courts have professional judges, 31,800 lay or community judges; 3,134 are not matched to a kind of court. Definitions: [Taxonomy](#taxonomy).
+Judges: 112,503 courts have professional judges, 31,800 lay or community judges; 3,134 are not matched to a kind of court. Definitions: [Taxonomy](#taxonomy).
 
 | By subject (`jurisdiction`) | Courts | |
 |---|---|---|
-| general | 97,341 | 66.0 % |
+| general | 97,339 | 66.0 % |
 | criminal | 11,378 | 7.7 % |
 | customary and community | 11,334 | 7.7 % |
 | civil | 7,313 | 5.0 % |
@@ -41,7 +41,7 @@ Judges: 112,505 courts have professional judges, 31,800 lay or community judges;
 | Europe | 26,795 |
 | North America | 30,178 |
 | South America | 37,217 |
-| Oceania | 2,140 |
+| Oceania | 2,138 |
 | International | 45 |
 
 ## Files
@@ -77,7 +77,7 @@ Judges: 112,505 courts have professional judges, 31,800 lay or community judges;
 
 | Source type | Rows |
 |---|---|
-| court sweep: compiled list without a source page, confirmed twice or by local checks | 43,565 |
+| court sweep: compiled list without a source page, confirmed twice or by local checks | 43,563 |
 | seat table without a source page, checked against the official count | 21,983 |
 | list compiled from Wikidata and court-system sources | 20,729 |
 | official or reference list | 15,278 |
@@ -149,7 +149,7 @@ Each country's official number of each kind of court in 2026 ([`data/kinds.csv`]
 | Courts with professional judges | 103,476 | 102,570 | 99.1 % |
 | Lay and community courts (without Uganda's village council courts) | 36,756 | 32,156 | 87.5 % |
 
-Listed is capped at each kind's count. The rows themselves count 10,068 more courts with professional judges than the official totals (5,110 in the United States, 1,075 in Brazil): a row beyond its kind's count stays unless it is shown to be a copy, and India's and Pakistan's subordinate courts, counted by judge post, are outside the totals.
+Listed is capped at each kind's count. The rows themselves count 10,066 more courts with professional judges than the official totals (5,110 in the United States, 1,075 in Brazil): a row beyond its kind's count stays unless it is shown to be a copy, and India's and Pakistan's subordinate courts, counted by judge post, are outside the totals.
 
 | Countries, by courts with professional judges listed | |
 |---|---|
@@ -221,12 +221,12 @@ Each court has a `level` (where it sits in its court system) and a `jurisdiction
 
 The effective number is 1 / (sum of the categories' squared shares): the number of equal categories that would spread the courts as evenly.
 
-What the 142,827 courts of the old `trial` tier are:
+What the 142,825 courts of the old `trial` tier are:
 
 | `level` | `jurisdiction` | Courts | Share |
 |---|---|---|---|
-| lower | general | 56,910 | 39.8 % |
-| first instance | general | 37,388 | 26.2 % |
+| lower | general | 56,909 | 39.8 % |
+| first instance | general | 37,387 | 26.2 % |
 | lower | customary and community | 11,292 | 7.9 % |
 | first instance | criminal | 8,574 | 6.0 % |
 | first instance | family and juvenile | 4,989 | 3.5 % |
@@ -248,7 +248,7 @@ By continent the old tier is 96.1-97.5 % `trial` everywhere; the new axes differ
 | Europe | 26,795 | 96.7 % | 58.4 % | 29.7 % | 0.8 % | 7.9 % | 0.0 % | 29.3 % |
 | North America | 30,178 | 96.1 % | 57.9 % | 29.6 % | 2.4 % | 6.3 % | 1.4 % | 4.8 % |
 | South America | 37,217 | 97.5 % | 50.4 % | 17.2 % | 10.8 % | 19.1 % | 0.0 % | 32.5 % |
-| Oceania | 2,140 | 96.8 % | 88.5 % | 5.2 % | 0.1 % | 3.0 % | 81.6 % | 79.7 % |
+| Oceania | 2,138 | 96.8 % | 88.5 % | 5.1 % | 0.1 % | 3.0 % | 81.7 % | 79.8 % |
 
 The 12 countries with the most courts are 82.7-99.6 % `trial`; their share of lower courts runs from 0.0 % (Brazil, China) to 93.5 % (Spain):
 
@@ -283,7 +283,7 @@ By jurisdiction, coverage runs from 70.5 % (`customary and community`) to 99.9 %
 
 | Classified from | Courts | |
 |---|---|---|
-| kind | 115,239 | 78.2 % |
+| kind | 115,237 | 78.2 % |
 | kind, set by hand | 5,523 | 3.7 % |
 | kind, by the row's name | 8,848 | 6.0 % |
 | type and name | 17,829 | 12.1 % |

@@ -1,11 +1,11 @@
 {
- "rows": 114457,
- "rows_sitting": 110606,
- "courts_sitting": 147439,
+ "rows": 114455,
+ "rows_sitting": 110604,
+ "courts_sitting": 147437,
  "tiers": {
   "highest": 889,
   "appeal": 3723,
-  "trial": 142827
+  "trial": 142825
  },
  "continents": {
   "North America": 30178,
@@ -13,16 +13,16 @@
   "Europe": 26795,
   "South America": 37217,
   "Africa": 19725,
-  "Oceania": 2140,
+  "Oceania": 2138,
   "Asia": 31339
  },
  "judges": {
-  "professional": 112505,
+  "professional": 112503,
   "lay or community": 31800,
   "": 3134
  },
  "row_types": {
-  "court": 94202,
+  "court": 94200,
   "courts": 7031,
   "courthouse": 233,
   "seat": 4012,
@@ -30,7 +30,7 @@
  },
  "sources": {
   "list compiled from Wikidata and court-system sources": 20729,
-  "court sweep: compiled list without a source page, confirmed twice or by local checks": 43565,
+  "court sweep: compiled list without a source page, confirmed twice or by local checks": 43563,
   "seat table without a source page, checked against the official count": 21983,
   "official count, one court per county, district, state or province (GeoNames seats)": 624,
   "search of official pages: courts named": 1411,
@@ -80,7 +80,7 @@
   "official (Morocco news agency MAP; Ministry of Justice decree creating the court)": 1
  },
  "countries": 237,
- "removed": 4849,
+ "removed": 4851,
  "professional": {
   "official": 103476,
   "listed": 102570
@@ -215,12 +215,12 @@
    "highest": 519,
    "highest, state or province": 325,
    "appeal": 3723,
-   "first instance": 68860,
-   "lower": 73967,
+   "first instance": 68859,
+   "lower": 73966,
    "international": 45
   },
   "jurisdictions": {
-   "general": 97341,
+   "general": 97339,
    "civil": 7313,
    "criminal": 11378,
    "constitutional and human rights": 145,
@@ -281,7 +281,7 @@
     "other": 48
    },
    "first instance": {
-    "general": 37388,
+    "general": 37387,
     "civil": 4292,
     "criminal": 8574,
     "constitutional and human rights": 4,
@@ -297,7 +297,7 @@
     "other": 672
    },
    "lower": {
-    "general": 56910,
+    "general": 56909,
     "civil": 2875,
     "criminal": 2659,
     "labour and social": 8,
@@ -323,13 +323,13 @@
     "appeal": 3723
    },
    "trial": {
-    "first instance": 68860,
-    "lower": 73967
+    "first instance": 68859,
+    "lower": 73966
    }
   },
   "trial_split": {
    "first instance": {
-    "general": 37388,
+    "general": 37387,
     "criminal": 8574,
     "family and juvenile": 4989,
     "civil": 4292,
@@ -345,7 +345,7 @@
     "constitutional and human rights": 4
    },
    "lower": {
-    "general": 56910,
+    "general": 56909,
     "customary and community": 11292,
     "civil": 2875,
     "criminal": 2659,
@@ -358,22 +358,22 @@
   "largest": {
    "tier": {
     "category": "trial",
-    "courts": 142827,
+    "courts": 142825,
     "share": 96.9
    },
    "level": {
     "category": "lower",
-    "courts": 73967,
+    "courts": 73966,
     "share": 50.2
    },
    "jurisdiction": {
     "category": "general",
-    "courts": 97341,
+    "courts": 97339,
     "share": 66.0
    },
    "level_and_jurisdiction": {
     "category": "lower, general",
-    "courts": 56910,
+    "courts": 56909,
     "share": 38.6
    }
   },
@@ -419,15 +419,15 @@
     "lay": 38.3
    },
    "Oceania": {
-    "courts": 2140,
+    "courts": 2138,
     "trial": 96.8,
     "lower": 88.5,
-    "first_general": 5.2,
+    "first_general": 5.1,
     "first_branch": 0.1,
     "first_specialised": 3.0,
-    "customary": 81.6,
+    "customary": 81.7,
     "religious": 0.0,
-    "lay": 79.7
+    "lay": 79.8
    },
    "North America": {
     "courts": 30178,
@@ -1185,15 +1185,15 @@
    }
   },
   "classified": {
-   "rows": 110606,
+   "rows": 110604,
    "courts_by": {
-    "kind": 115239,
+    "kind": 115237,
     "type and name": 17829,
     "kind, by the row's name": 8848,
     "kind, set by hand": 5523
    },
    "courts_unclassified": 0,
-   "courts": 147439,
+   "courts": 147437,
    "kinds": 2721,
    "kinds_reviewed": 53,
    "kinds_grouping": 75
