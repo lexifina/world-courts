@@ -80,21 +80,9 @@ A court is counted once, however many towns it sits in: England and Wales's Coun
 
 ## Accuracy
 
-- Seats added from seat tables (Stage 5): about 89 % right in a check of 1,000.
+- Rows added from seat tables: about 89 % right in a check of 1,000.
 - Copies: each matching rule removed 95 % or more true copies in hand checks.
-- Stage 8 changes: 90 % of a random sample right.
-
-## Stages
-
-1. **First list** (29 Nov 2026): 49,582 courts from national court lists, Wikidata, court-system sources and a first sweep.
-2. **Second sweep** (29 Nov 2026): 14,788 more courts, region by region and kind by kind.
-3. **Every district checked** (29 Nov 2026): each kind of first-instance court against every district: 20,437 more courts.
-4. **Official counts** (29 Nov 2026): each kind's official count from the judiciary's pages; 1,472 more courts.
-5. **Every country against its official count** (29 Nov 2026): every kind held against its count: 71,477 more courts; row types; copies removed.
-6. **No copies, every court at its place** (30 Nov 2026): 1,584 copies removed; `level` and `jurisdiction`; places and addresses from official directories.
-7. **Three more lists checked** (30 Nov 2026): courts-db, the UK's court locations and ipfs_world_courts: 969 courts added.
-8. **Every place each court sits** (30 Nov 2026): a court counted once; its other towns are `seat` rows linked by `court_id`.
-9. **Every physical place a court sits** (30 Nov 2026): China's people's tribunals and official location lists of some 40 countries; building positions.
+- Seats, removals and closings: 90 % of a random sample right.
 
 ## Licence
 
