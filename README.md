@@ -78,12 +78,6 @@ A court is counted once, however many towns it sits in: England and Wales's Coun
 
 `jurisdiction`, what a court hears: `general`, `civil`, `criminal`, `constitutional and human rights`, `administrative`, `tax`, `labour and social`, `commercial`, `family and juvenile`, `military`, `religious`, `customary and community`, `electoral`, `several specialised`, `other`, `unclassified`. Levels follow the Council of Europe's CEPEJ categories. Each kind of court is classified by rules on its names, a few by hand; a spot check of 100 random kinds found 90 right.
 
-## Accuracy
-
-- Rows added from seat tables: about 89 % right in a check of 1,000.
-- Copies: each matching rule removed 95 % or more true copies in hand checks.
-- Seats, removals and closings: 90 % of a random sample right.
-
 ## Licence
 
 Data: [CC BY 4.0](LICENSE). Attribution: Lexifina; GeoNames (CC BY 4.0); Wikidata (CC0); OpenStreetMap contributors (ODbL) for rows marked OpenStreetMap; Free Law Project courts-db (BSD-2-Clause); Open Government Licence v3.0 (UK court locations); and the official lists named in `source_type` and `address_source`.
