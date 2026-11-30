@@ -33,5 +33,10 @@
   "title": "Three more lists checked",
   "date": "30 Nov 2026",
   "text": "The Free Law Project's courts-db, the Ministry of Justice's court locations and justicedao's ipfs_world_courts held against the list: machines matched 876 courts by name, the other 3,995 were judged one by one against our rows, and every addition passed the duplicate checks. Added: 969 courts sitting in 2026 (503 Argentine federal and national courts, 409 US courts, among them tribal appellate courts and town and village justice courts, and courts in the UK, France, Spain, Poland and Ireland) and 378 US courts that have closed, each with its years; 296 generic rows gave way to the named courts, and 457 courts of group rows are now named rows. 470 US courts get their own founding year and 32 courts their end year from courts-db; 136 get an official address."
+ },
+ {
+  "title": "Every place each court sits",
+  "date": "30 Nov 2026",
+  "text": "A court is now counted once, however many towns it sits in; every other town is a `seat` row linked to its court (`court_id`). Every row of the 193 kinds of court that counted more courts than their official count or had seats without a court was reviewed against official pages: 1,372 rows that were a court counted once per town, or a branch, became seats (the County Court of England and Wales is one row with 139 hearing centres, Ireland's District Court one with 96 venues), 124 made-up rows were removed and 545 courts that no longer sit got their last year. Each kind of court was classified as sitting in one place or several, with the number of places its official list gives. Seats came from official lists (GOV.UK Find a Court or Tribunal, Ireland's Courts Service), from a search of each court's other towns, and from courthouses on public maps (endomorphosis/world_courts, used only to choose where to look). Every seat, removal and closing was checked a second time against official pages, and only those confirmed went in. 8,137 seat rows for 2,570 courts; 6,873 of the 22,654 other places in the official lists (30.3 %)."
  }
 ]
