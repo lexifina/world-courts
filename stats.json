@@ -1,11 +1,11 @@
 {
- "rows": 130752,
- "rows_sitting": 125946,
- "courts_sitting": 145683,
+ "rows": 135306,
+ "rows_sitting": 130500,
+ "courts_sitting": 150237,
  "tiers": {
   "highest": 894,
   "appeal": 3727,
-  "trial": 141062
+  "trial": 145616
  },
  "continents": {
   "North America": 29498,
@@ -14,15 +14,15 @@
   "South America": 37010,
   "Africa": 19637,
   "Oceania": 2117,
-  "Asia": 31274
+  "Asia": 35828
  },
  "judges": {
   "professional": 110518,
-  "lay or community": 31797,
+  "lay or community": 36351,
   "": 3368
  },
  "row_types": {
-  "court": 94853,
+  "court": 99407,
   "courts": 7017,
   "seat": 19777,
   "courthouse": 233,
@@ -59,6 +59,7 @@
   "official page: wa.gov.au (read through a web search)": 3,
   "official page: courts.sa.gov.au (read through a web search)": 10,
   "official page: localcourt.nt.gov.au (read through a web search)": 35,
+  "official list: Bangladesh National Portal, union parishad offices (Village Courts Act 2006, s. 5: a village court in each union)": 4554,
   "official directory: EU e-Justice European Court Database": 198,
   "official page: rechtbanken-tribunaux.be (read through a web search)": 3,
   "official page: pravosudje.ba (read through a web search)": 2,
@@ -182,9 +183,9 @@
  },
  "community": {
   "official": 119838,
-  "listed": 32238,
+  "listed": 36792,
   "official_without_UG": 36756,
-  "listed_without_UG": 32156
+  "listed_without_UG": 36710
  },
  "bins": {
   "99.5 % or more": 149,
@@ -311,7 +312,7 @@
    "highest, state or province": 329,
    "appeal": 3727,
    "first instance": 67247,
-   "lower": 73815,
+   "lower": 78369,
    "international": 46
   },
   "jurisdictions": {
@@ -326,7 +327,7 @@
    "family and juvenile": 5210,
    "military": 812,
    "religious": 1604,
-   "customary and community": 11364,
+   "customary and community": 15918,
    "electoral": 303,
    "several specialised": 3996,
    "other": 771,
@@ -398,7 +399,7 @@
     "criminal": 2635,
     "labour and social": 8,
     "family and juvenile": 187,
-    "customary and community": 11312,
+    "customary and community": 15866,
     "other": 38
    },
    "international": {
@@ -420,7 +421,7 @@
    },
    "trial": {
     "first instance": 67247,
-    "lower": 73815
+    "lower": 78369
    }
   },
   "trial_split": {
@@ -442,7 +443,7 @@
    },
    "lower": {
     "general": 56746,
-    "customary and community": 11312,
+    "customary and community": 15866,
     "civil": 2889,
     "criminal": 2635,
     "family and juvenile": 187,
@@ -454,43 +455,43 @@
   "largest": {
    "tier": {
     "category": "trial",
-    "courts": 141062,
-    "share": 96.8
+    "courts": 145616,
+    "share": 96.9
    },
    "level": {
     "category": "lower",
-    "courts": 73815,
-    "share": 50.7
+    "courts": 78369,
+    "share": 52.2
    },
    "jurisdiction": {
     "category": "general",
     "courts": 95432,
-    "share": 65.5
+    "share": 63.5
    },
    "level_and_jurisdiction": {
     "category": "lower, general",
     "courts": 56746,
-    "share": 39.0
+    "share": 37.8
    }
   },
   "effective_categories": {
-   "tier": 1.07,
-   "level": 2.13,
-   "jurisdiction": 2.24,
-   "level_and_jurisdiction": 4.42
+   "tier": 1.06,
+   "level": 2.11,
+   "jurisdiction": 2.35,
+   "level_and_jurisdiction": 4.59
   },
   "cells_used": 63,
   "continents": {
    "Asia": {
-    "courts": 31274,
-    "trial": 97.3,
-    "lower": 20.0,
-    "first_general": 33.8,
-    "first_branch": 25.0,
-    "first_specialised": 18.4,
-    "customary": 3.5,
-    "religious": 2.9,
-    "lay": 3.7
+    "courts": 35828,
+    "trial": 97.6,
+    "lower": 30.2,
+    "first_general": 29.5,
+    "first_branch": 21.8,
+    "first_specialised": 16.1,
+    "customary": 15.7,
+    "religious": 2.5,
+    "lay": 15.9
    },
    "Europe": {
     "courts": 26101,
@@ -560,6 +561,18 @@
     "religious": 0.0,
     "lay": 9.3,
     "country": "Argentina"
+   },
+   "BD": {
+    "courts": 4937,
+    "trial": 99.8,
+    "lower": 94.1,
+    "first_general": 1.8,
+    "first_branch": 2.5,
+    "first_specialised": 1.5,
+    "customary": 92.5,
+    "religious": 0.0,
+    "lay": 93.9,
+    "country": "Bangladesh"
    },
    "BO": {
     "courts": 923,
@@ -1063,7 +1076,7 @@
      "lower": {
       "kinds": 392,
       "official": 157229,
-      "listed": 69159
+      "listed": 73713
      },
      "highest, state or province": {
       "kinds": 127,
@@ -1145,7 +1158,7 @@
      "customary and community": {
       "kinds": 87,
       "official": 98541,
-      "listed": 10950
+      "listed": 15504
      }
     }
    },
@@ -1169,7 +1182,7 @@
      "lower": {
       "kinds": 390,
       "official": 74147,
-      "listed": 69077
+      "listed": 73631
      },
      "highest, state or province": {
       "kinds": 127,
@@ -1251,21 +1264,21 @@
      "customary and community": {
       "kinds": 86,
       "official": 15541,
-      "listed": 10950
+      "listed": 15504
      }
     }
    }
   },
   "classified": {
-   "rows": 125946,
+   "rows": 130500,
    "courts_by": {
-    "kind": 112718,
+    "kind": 117272,
     "type and name": 18804,
     "kind, by the row's name": 8678,
     "kind, set by hand": 5483
    },
    "courts_unclassified": 0,
-   "courts": 145683,
+   "courts": 150237,
    "kinds": 2721,
    "kinds_reviewed": 53,
    "kinds_grouping": 75
