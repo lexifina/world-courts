@@ -2,11 +2,11 @@
 
 Every court sitting in 2026 and the places it sits, in 237 countries and territories: **145,683 courts**, each counted once as its country's law counts it, and 19,750 other places where they sit, each linked to its court. With the years each sat (1867-2026).
 
-- **98.9 %** of the 103,476 courts with professional judges are listed (149 countries at 99.5 % or more), and 87.5 % of the 36,756 lay and community courts.
+- **98.9 %** of the 103,476 courts with professional judges are listed (149 countries at 99.5 % or more), and 87.5 % of the 36,756 courts whose judges are not lawyers (justices of the peace, village and customary courts, set up by law).
 - **77.8 %** of the 22,654 other places that official lists give for courts sitting in several towns.
 - 119,708 rows have a position: 11,994 at the court's building (from official lists), the rest at its town.
 
-| Sitting in 2026 | Courts | with lay or community judges |
+| Sitting in 2026 | Courts | of them with judges who are not lawyers |
 |---|---|---|
 | Highest courts of a country | 519 | 0 |
 | Highest courts of a state or province | 329 | 0 |
@@ -56,8 +56,20 @@ Each kind of court is held against its official count, from the judiciary's page
 
 | | Official count | Listed | |
 |---|---|---|---|
-| Courts with professional judges | 103,476 | 102,358 | 98.9 % |
-| Lay and community courts (without Uganda's village council courts) | 36,756 | 32,156 | 87.5 % |
+| Courts with professional judges (lawyers) | 103,476 | 102,358 | 98.9 % |
+| Courts with judges who are not lawyers | 36,756 | 32,156 | 87.5 % |
+
+Courts with judges who are not lawyers are set up by law like any other: justices of the peace, village and customary courts. Uganda's some 83,000 local council courts are left out: no list names them. The largest:
+
+| Country | Court | Official count | Listed |
+|---|---|---|---|
+| Spain | justices of the peace | 7,700 | 7,700 |
+| Peru | lay peace courts | 5,973 | 5,973 |
+| Venezuela | communal peace courts | 4,862 | 4,858 |
+| Bangladesh | village court | 4,578 | 11 |
+| Papua New Guinea | village court | 1,680 | 1,680 |
+| South Africa | traditional courts | 1,500 | 1,500 |
+
 
 Largest gaps: Mexico (3,975 of 4,234), Russia (10,082 of 10,265), Uganda (405 of 505), South Africa (751 of 836), Turkey (10,552 of 10,630).
 
