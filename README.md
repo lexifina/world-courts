@@ -4,7 +4,7 @@ Every court sitting in 2026 and the places it sits, in 237 countries and territo
 
 - **98.9 %** of the 103,476 courts with professional judges are listed (149 countries at 99.5 % or more), and 87.5 % of the 36,756 courts whose judges are not lawyers (justices of the peace, village and customary courts, set up by law).
 - **77.8 %** of the 22,654 other places that official lists give for courts sitting in several towns.
-- 119,708 rows have a position: 11,994 at the court's building (from official lists), the rest at its town.
+- 119,708 rows have a position: 11,994 at the court's building from official lists, 28,012 more at a courthouse building in [`data/buildings_odbl.csv`](data/buildings_odbl.csv), the rest at the town.
 
 | Sitting in 2026 | Courts | of them with judges who are not lawyers |
 |---|---|---|
@@ -20,6 +20,7 @@ Every court sitting in 2026 and the places it sits, in 237 countries and territo
 - [`data/courts.csv`](data/courts.csv), and the same rows per country in [`data/countries/`](data/countries); [`data/courts.geojson`](data/courts.geojson) for maps.
 - [`data/kinds.csv`](data/kinds.csv): each country's kinds of court, the official count of each with its source, how many are listed, and the places each sits.
 - [`data/coverage.csv`](data/coverage.csv): the same per country. [`data/removed.csv`](data/removed.csv): rows taken out, and why.
+- [`data/buildings_odbl.csv`](data/buildings_odbl.csv): the courthouse building of 28,012 rows we place at their town (join on `id`; `how` says whether the courthouse carries the court's name or is the town's only known courthouse), from endomorphosis/world_courts. **ODbL 1.0**, unlike the rest.
 
 | Column | |
 |---|---|
@@ -105,6 +106,6 @@ Largest gaps in other places: United States (1,694 of 3,164), South Africa (16 o
 
 ## Licence
 
-Data: [CC BY 4.0](LICENSE). Attribution: Lexifina; GeoNames (CC BY 4.0); Wikidata (CC0); OpenStreetMap contributors (ODbL) for rows marked OpenStreetMap; Free Law Project courts-db (BSD-2-Clause); Open Government Licence v3.0 (UK court locations); and the official lists named in `source_type` and `address_source`.
+Data: [CC BY 4.0](LICENSE). Attribution: Lexifina; GeoNames (CC BY 4.0); Wikidata (CC0); OpenStreetMap contributors (ODbL) for rows marked OpenStreetMap; Free Law Project courts-db (BSD-2-Clause); Open Government Licence v3.0 (UK court locations); and the official lists named in `source_type` and `address_source`. [`data/buildings_odbl.csv`](data/buildings_odbl.csv) is under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/): from endomorphosis/world_courts, © OpenStreetMap contributors.
 
 Corrections are welcome: open an issue or a pull request with the court, its seat and a source.
