@@ -48,5 +48,10 @@
   "title": "Bangladesh's village courts",
   "date": "30 Nov 2026",
   "text": "4,554 village courts from the Bangladesh National Portal's list of union parishads (Village Courts Act 2006, s. 5: a village court in each union), 4,565 of the official 4,578 now listed."
+ },
+ {
+  "title": "Courts from official lists, one row each",
+  "date": "30 Nov 2026",
+  "text": "Official court lists read whole and matched to our courts: Peru's judiciary directory, Colombia's Rama Judicial, the provincial judiciaries of Argentina, South Africa's Department of Justice and Nigeria's courts. 4,872 courts that were counted inside group rows now each have their own row with the address the list gives (529 group rows replaced entirely). 2,188 more courts and seats have the position of their building and 851 more an address; 199 more places where a court sits. Courts with judges who are not lawyers are no longer given their town's only courthouse from OpenStreetMap, since they sit in town halls and council offices (buildings_odbl.csv: 25,982 rows)."
  }
 ]
