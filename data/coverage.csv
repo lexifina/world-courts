@@ -1,5 +1,5 @@
 country_code,country,professional_courts_official,professional_courts_listed,professional_coverage_percent,lay_community_courts_official,lay_community_courts_listed,lay_community_coverage_percent,rows
-AF,Afghanistan,435,435,100.0,0,0,,433
+AF,Afghanistan,435,435,100.0,0,0,,431
 AX,Aland Islands,8,2,25.0,0,0,,2
 AL,Albania,21,21,100.0,0,0,,27
 DZ,Algeria,381,381,100.0,0,0,,410
@@ -7,159 +7,159 @@ AD,Andorra,4,4,100.0,0,0,,7
 AO,Angola,52,52,100.0,0,0,,92
 AI,Anguilla,7,5,71.4,0,0,,5
 AG,Antigua and Barbuda,7,5,71.4,0,0,,5
-AR,Argentina,4613,4576,99.2,475,475,100.0,3273
+AR,Argentina,4613,4576,99.2,475,475,100.0,3272
 AM,Armenia,20,20,100.0,0,0,,23
-AU,Australia,117,117,100.0,1,1,100.0,129
-AT,Austria,151,151,100.0,0,0,,162
+AU,Australia,71,71,100.0,1,1,100.0,400
+AT,Austria,151,151,100.0,0,0,,161
 AZ,Azerbaijan,118,118,100.0,0,0,,124
 BS,Bahamas,21,20,95.2,0,0,,10
 BH,Bahrain,18,18,100.0,0,0,,20
 BD,Bangladesh,295,295,100.0,4650,83,1.8,330
 BB,Barbados,9,8,88.9,0,0,,9
-BY,Belarus,159,158,99.4,0,0,,208
-BE,Belgium,254,239,94.1,0,0,,274
-BZ,Belize,101,101,100.0,0,0,,101
-BJ,Benin,43,38,88.4,0,0,,52
+BY,Belarus,159,158,99.4,0,0,,200
+BE,Belgium,254,239,94.1,0,0,,301
+BZ,Belize,101,101,100.0,0,0,,100
+BJ,Benin,43,38,88.4,0,0,,42
 BM,Bermuda,4,3,75.0,0,0,,3
 BT,Bhutan,37,37,100.0,0,0,,38
-BO,Bolivia,638,638,100.0,279,279,100.0,363
+BO,Bolivia,638,638,100.0,279,279,100.0,360
 BA,Bosnia and Herzegovina,85,85,100.0,0,0,,89
 BW,Botswana,30,30,100.0,438,438,100.0,405
-BR,Brazil,4582,4582,100.0,0,0,,5559
+BR,Brazil,4582,4582,100.0,0,0,,5547
 VG,British Virgin Islands,4,2,50.0,0,0,,2
-BN,Brunei,25,24,96.0,0,0,,24
+BN,Brunei,25,24,96.0,0,0,,23
 BG,Bulgaria,181,181,100.0,0,0,,281
 BF,Burkina Faso,459,458,99.8,0,0,,438
 BI,Burundi,176,175,99.4,0,0,,172
 CV,Cabo Verde,27,25,92.6,0,0,,25
 KH,Cambodia,32,32,100.0,0,0,,32
-CM,Cameroon,184,175,95.1,441,441,100.0,582
-CA,Canada,292,292,100.0,1,0,0.0,742
+CM,Cameroon,184,175,95.1,441,441,100.0,575
+CA,Canada,167,167,100.0,1,0,0.0,634
 KY,Cayman Islands,7,6,85.7,0,0,,6
-CF,Central African Republic,50,49,98.0,0,0,,63
+CF,Central African Republic,50,49,98.0,0,0,,62
 TD,Chad,41,41,100.0,0,0,,52
-CL,Chile,902,902,100.0,0,0,,989
-CN,China,3685,3685,100.0,0,0,,4071
-CO,Colombia,6055,6055,100.0,3,3,100.0,2384
+CL,Chile,902,902,100.0,0,0,,985
+CN,China,3685,3685,100.0,0,0,,4070
+CO,Colombia,6055,6055,100.0,3,3,100.0,2381
 KM,Comoros,11,11,100.0,0,0,,17
-CK,Cook Islands,3,3,100.0,0,0,,3
+CK,Cook Islands,3,3,100.0,0,0,,2
 CR,Costa Rica,322,322,100.0,0,0,,417
-HR,Croatia,69,69,100.0,0,0,,78
-CU,Cuba,187,187,100.0,0,0,,195
+HR,Croatia,69,69,100.0,0,0,,151
+CU,Cuba,187,187,100.0,0,0,,194
 CY,Cyprus,29,29,100.0,0,0,,33
 CZ,Czechia,99,99,100.0,0,0,,106
 CI,Côte d’Ivoire,65,65,100.0,0,0,,65
 CD,DR Congo,348,348,100.0,0,0,,361
-DK,Denmark,39,39,100.0,0,0,,94
+DK,Denmark,39,39,100.0,0,0,,93
 DJ,Djibouti,16,15,93.8,0,0,,15
 DM,Dominica,9,7,77.8,0,0,,7
-DO,Dominican Republic,346,346,100.0,0,0,,304
+DO,Dominican Republic,346,346,100.0,0,0,,303
 EC,Ecuador,405,405,100.0,512,512,100.0,646
 EG,Egypt,423,423,100.0,0,0,,356
 SV,El Salvador,598,598,100.0,0,0,,385
 GQ,Equatorial Guinea,108,108,100.0,19,19,100.0,124
 ER,Eritrea,8,8,100.0,683,683,100.0,78
-EE,Estonia,9,9,100.0,0,0,,25
+EE,Estonia,9,9,100.0,0,0,,35
 SZ,Eswatini,19,19,100.0,0,0,,19
 ET,Ethiopia,36,36,100.0,0,0,,40
-FO,Faroe Islands,5,5,100.0,0,0,,5
-FJ,Fiji,20,20,100.0,0,0,,44
+FO,Faroe Islands,5,5,100.0,0,0,,2
+FJ,Fiji,20,20,100.0,0,0,,43
 FI,Finland,38,38,100.0,0,0,,49
-FR,France,756,755,99.9,0,0,,1358
+FR,France,756,755,99.9,0,0,,1409
 GA,Gabon,42,40,95.2,0,0,,44
 GM,Gambia,62,62,100.0,0,0,,66
 GE,Georgia,35,34,97.1,0,0,,37
-DE,Germany,1097,1097,100.0,0,0,,2054
+DE,Germany,1097,1097,100.0,0,0,,2026
 GH,Ghana,433,433,100.0,0,0,,381
 GI,Gibraltar,8,7,87.5,0,0,,8
-GR,Greece,133,131,98.5,0,0,,233
-GL,Greenland,7,7,100.0,0,0,,7
+GR,Greece,133,131,98.5,0,0,,283
+GL,Greenland,7,7,100.0,0,0,,6
 GD,Grenada,7,5,71.4,0,0,,6
 GU,Guam,2,2,100.0,0,0,,3
 GT,Guatemala,637,637,100.0,0,0,,462
 GG,Guernsey,8,7,87.5,0,0,,10
-GN,Guinea,49,48,98.0,0,0,,53
+GN,Guinea,49,48,98.0,0,0,,52
 GW,Guinea-Bissau,43,43,100.0,0,0,,51
-GY,Guyana,29,17,58.6,0,0,,18
+GY,Guyana,29,17,58.6,0,0,,17
 HT,Haiti,212,196,92.5,0,0,,195
-HN,Honduras,401,401,100.0,0,0,,399
+HN,Honduras,401,401,100.0,0,0,,398
 HK,Hong Kong,22,22,100.0,0,0,,31
 HU,Hungary,140,140,100.0,0,0,,143
 IS,Iceland,13,13,100.0,0,0,,14
-IN,India,1725,1725,100.0,309,309,100.0,2515
+IN,India,1725,1725,100.0,309,309,100.0,2510
 ID,Indonesia,952,952,100.0,0,0,,953
 IQ,Iraq,210,210,100.0,0,0,,202
-IE,Ireland,10,10,100.0,0,0,,62
+IE,Ireland,10,10,100.0,0,0,,119
 IM,Isle of Man,8,7,87.5,0,0,,12
 IL,Israel,81,81,100.0,30,30,100.0,116
-IT,Italy,879,877,99.8,0,0,,1424
+IT,Italy,879,877,99.8,0,0,,1416
 JM,Jamaica,52,50,96.2,0,0,,73
 JP,Japan,547,547,100.0,0,0,,1011
 JE,Jersey,15,14,93.3,0,0,,14
 JO,Jordan,254,254,100.0,0,0,,251
 KZ,Kazakhstan,388,388,100.0,0,0,,547
 KE,Kenya,290,290,100.0,0,0,,344
-KI,Kiribati,27,27,100.0,0,0,,27
+KI,Kiribati,27,27,100.0,0,0,,26
 XK,Kosovo,12,11,91.7,0,0,,12
 KW,Kuwait,21,21,100.0,0,0,,22
 KG,Kyrgyzstan,76,76,100.0,0,0,,79
-LA,Laos,73,73,100.0,0,0,,76
-LV,Latvia,16,16,100.0,0,0,,17
-LB,Lebanon,85,85,100.0,0,0,,92
+LA,Laos,73,73,100.0,0,0,,77
+LV,Latvia,16,16,100.0,0,0,,41
+LB,Lebanon,85,85,100.0,0,0,,91
 LS,Lesotho,84,84,100.0,0,0,,24
 LR,Liberia,284,284,100.0,0,0,,274
 LY,Libya,238,238,100.0,0,0,,154
 LI,Liechtenstein,5,5,100.0,0,0,,6
-LT,Lithuania,21,21,100.0,0,0,,62
+LT,Lithuania,21,21,100.0,0,0,,77
 LU,Luxembourg,14,12,85.7,0,0,,18
 MO,Macau,4,4,100.0,0,0,,5
-MG,Madagascar,76,76,100.0,0,0,,88
-MW,Malawi,247,247,100.0,0,0,,233
+MG,Madagascar,76,76,100.0,0,0,,84
+MW,Malawi,247,247,100.0,0,0,,204
 MY,Malaysia,36,36,100.0,0,0,,421
 MV,Maldives,192,192,100.0,0,0,,185
-ML,Mali,141,141,100.0,0,0,,174
+ML,Mali,141,141,100.0,0,0,,143
 MT,Malta,21,20,95.2,0,0,,20
 MH,Marshall Islands,3,3,100.0,25,25,100.0,28
 MR,Mauritania,84,72,85.7,0,0,,76
 MU,Mauritius,17,16,94.1,0,0,,18
-MX,Mexico,4234,4107,97.0,0,0,,3760
+MX,Mexico,4234,4107,97.0,0,0,,3731
 FM,Micronesia,70,70,100.0,0,0,,72
 MD,Moldova,19,19,100.0,0,0,,55
 MC,Monaco,8,8,100.0,0,0,,8
 MN,Mongolia,98,96,98.0,0,0,,153
 ME,Montenegro,26,26,100.0,0,0,,27
 MS,Montserrat,4,2,50.0,0,0,,2
-MA,Morocco,159,158,99.4,0,0,,212
+MA,Morocco,159,158,99.4,0,0,,206
 MZ,Mozambique,203,203,100.0,0,0,,210
-MM,Myanmar,436,436,100.0,0,0,,485
-NA,Namibia,48,48,100.0,46,46,100.0,116
+MM,Myanmar,436,436,100.0,0,0,,481
+NA,Namibia,48,48,100.0,46,46,100.0,88
 NR,Nauru,4,4,100.0,0,0,,4
 NP,Nepal,97,97,100.0,753,731,97.1,814
-NL,Netherlands,21,21,100.0,0,0,,153
-NZ,New Zealand,12,9,75.0,0,0,,81
+NL,Netherlands,21,21,100.0,0,0,,150
+NZ,New Zealand,12,9,75.0,0,0,,97
 NI,Nicaragua,424,424,100.0,0,0,,197
 NE,Niger,109,109,100.0,37,37,100.0,179
-NG,Nigeria,1978,1969,99.5,1777,1777,100.0,2762
+NG,Nigeria,1901,1892,99.5,1777,1777,100.0,2708
 KP,North Korea,1,1,100.0,0,0,,17
 MK,North Macedonia,35,35,100.0,0,0,,37
 NO,Norway,57,57,100.0,0,0,,174
 OM,Oman,62,62,100.0,0,0,,62
-PK,Pakistan,860,860,100.0,0,0,,924
+PK,Pakistan,860,860,100.0,0,0,,922
 PW,Palau,4,4,100.0,0,0,,6
 PS,Palestine,72,72,100.0,0,0,,74
-PA,Panama,259,259,100.0,702,700,99.7,884
+PA,Panama,259,259,100.0,702,700,99.7,883
 PG,Papua New Guinea,67,66,98.5,1680,1680,100.0,91
-PY,Paraguay,845,845,100.0,0,0,,448
+PY,Paraguay,845,845,100.0,0,0,,431
 PE,Peru,3206,3206,100.0,5973,5973,100.0,2331
-PH,Philippines,2904,2904,100.0,0,0,,1675
+PH,Philippines,2904,2904,100.0,0,0,,1676
 PN,Pitcairn Islands,4,3,75.0,0,0,,4
 PL,Poland,406,406,100.0,0,0,,450
-PT,Portugal,87,87,100.0,0,0,,117
+PT,Portugal,87,87,100.0,0,0,,324
 PR,Puerto Rico,15,15,100.0,0,0,,17
 QA,Qatar,6,6,100.0,0,0,,7
 CG,Republic of Congo,108,108,100.0,0,0,,105
-RO,Romania,244,244,100.0,0,0,,258
-RU,Russia,10265,10091,98.3,0,0,,9314
+RO,Romania,244,244,100.0,0,0,,252
+RU,Russia,10265,10091,98.3,0,0,,8475
 RW,Rwanda,60,60,100.0,0,0,,73
 KN,Saint Kitts and Nevis,7,5,71.4,0,0,,6
 LC,Saint Lucia,6,5,83.3,0,0,,7
@@ -176,41 +176,41 @@ SK,Slovakia,51,51,100.0,0,0,,58
 SI,Slovenia,67,67,100.0,0,0,,70
 SB,Solomon Islands,29,29,100.0,0,0,,25
 SO,Somalia,123,123,100.0,0,0,,128
-ZA,South Africa,836,828,99.0,1500,1500,100.0,1602
+ZA,South Africa,836,828,99.0,1500,1500,100.0,1146
 KR,South Korea,189,189,100.0,0,0,,280
 SS,South Sudan,98,98,100.0,540,540,100.0,120
-ES,Spain,528,528,100.0,7700,7700,100.0,8243
+ES,Spain,528,528,100.0,7700,7700,100.0,8242
 LK,Sri Lanka,382,382,100.0,0,0,,400
 SD,Sudan,494,494,100.0,1128,1128,100.0,434
 SR,Suriname,6,6,100.0,0,0,,6
-SE,Sweden,82,82,100.0,0,0,,240
-CH,Switzerland,257,257,100.0,162,162,100.0,288
+SE,Sweden,82,82,100.0,0,0,,236
+CH,Switzerland,257,257,100.0,162,162,100.0,286
 SY,Syria,33,33,100.0,0,0,,49
 ST,São Tomé and Príncipe,7,6,85.7,0,0,,7
 TW,Taiwan,37,37,100.0,0,0,,61
 TJ,Tajikistan,82,82,100.0,0,0,,96
-TZ,Tanzania,1304,1301,99.8,0,0,,1273
+TZ,Tanzania,1304,1301,99.8,0,0,,1262
 TH,Thailand,329,329,100.0,0,0,,337
 TL,Timor-Leste,5,5,100.0,0,0,,9
-TG,Togo,50,49,98.0,0,0,,79
+TG,Togo,50,49,98.0,0,0,,66
 TO,Tonga,5,5,100.0,0,0,,10
-TT,Trinidad and Tobago,31,31,100.0,0,0,,44
+TT,Trinidad and Tobago,31,31,100.0,0,0,,43
 TN,Tunisia,139,139,100.0,0,0,,143
-TR,Turkey,10630,10551,99.3,0,0,,4549
+TR,Turkey,10630,10552,99.3,0,0,,4547
 TM,Turkmenistan,9,9,100.0,0,0,,16
-TV,Tuvalu,29,29,100.0,0,0,,29
+TV,Tuvalu,29,29,100.0,0,0,,28
 UG,Uganda,505,405,80.2,83082,82,0.1,296
-UA,Ukraine,595,592,99.5,0,0,,1386
+UA,Ukraine,595,592,99.5,0,0,,1482
 AE,United Arab Emirates,25,25,100.0,0,0,,36
-GB,United Kingdom,383,382,99.7,0,0,,669
-US,United States,14647,14644,100.0,1179,1179,100.0,21074
+GB,United Kingdom,383,382,99.7,0,0,,694
+US,United States,14647,14644,100.0,1179,1179,100.0,21800
 VI,United States Virgin Islands,2,2,100.0,0,0,,3
 UY,Uruguay,524,524,100.0,0,0,,278
-UZ,Uzbekistan,408,408,100.0,0,0,,470
+UZ,Uzbekistan,408,408,100.0,0,0,,462
 VU,Vanuatu,14,14,100.0,0,0,,17
 VA,Vatican City,3,3,100.0,0,0,,5
-VE,Venezuela,2164,2163,100.0,4862,4862,100.0,1295
+VE,Venezuela,2164,2163,100.0,4862,4862,100.0,1291
 VN,Vietnam,411,411,100.0,0,0,,884
-YE,Yemen,282,282,100.0,0,0,,225
+YE,Yemen,282,282,100.0,0,0,,221
 ZM,Zambia,600,600,100.0,0,0,,267
 ZW,Zimbabwe,68,67,98.5,850,850,100.0,121

@@ -1,62 +1,101 @@
 {
- "rows": 114462,
- "rows_sitting": 110660,
- "courts_sitting": 148840,
+ "rows": 114457,
+ "rows_sitting": 110606,
+ "courts_sitting": 147439,
  "tiers": {
-  "highest": 890,
-  "appeal": 3781,
-  "trial": 144169
+  "highest": 889,
+  "appeal": 3723,
+  "trial": 142827
  },
  "continents": {
-  "North America": 29932,
-  "Asia": 31361,
-  "Oceania": 2167,
-  "Africa": 20355,
-  "South America": 37258,
-  "International": 33,
-  "Europe": 27734
+  "North America": 30178,
+  "International": 45,
+  "Europe": 26795,
+  "South America": 37217,
+  "Africa": 19725,
+  "Oceania": 2140,
+  "Asia": 31339
  },
  "judges": {
-  "professional": 114197,
-  "lay or community": 31807,
-  "": 2836
+  "professional": 112505,
+  "lay or community": 31800,
+  "": 3134
  },
  "row_types": {
-  "court": 95522,
-  "courts": 7033,
+  "court": 94202,
+  "courts": 7031,
   "courthouse": 233,
-  "seat": 2670,
-  "numbered": 9004
+  "seat": 4012,
+  "numbered": 8979
  },
  "sources": {
-  "list compiled from Wikidata and court-system sources": 20661,
-  "search of official pages: courts named": 1425,
-  "court sweep: compiled list without a source page, confirmed twice or by local checks": 45065,
-  "seat table without a source page, checked against the official count": 22211,
-  "official count, one court per county, district, state or province (GeoNames seats)": 636,
-  "official or reference list": 15281,
+  "list compiled from Wikidata and court-system sources": 20729,
+  "court sweep: compiled list without a source page, confirmed twice or by local checks": 43565,
+  "seat table without a source page, checked against the official count": 21983,
+  "official count, one court per county, district, state or province (GeoNames seats)": 624,
+  "search of official pages: courts named": 1411,
+  "official or reference list": 15278,
+  "official (American Samoa Code Title 3, via PacLII)": 2,
+  "official (US Department of Justice country page; American Samoa Code Title 3)": 1,
   "OpenStreetMap courthouse": 16,
-  "search of official pages: named list checked against the official count": 761,
-  "case-law collection (decisions on record)": 716,
-  "statute: one court per municipality (GeoNames municipalities)": 7690
+  "official (Staatsblad 2010, 335: Rijkswet Gemeenschappelijk Hof van Justitie)": 1,
+  "official dataset: Geoscience Australia Judicial Courts (CC BY 4.0)": 28,
+  "official dataset: NSW Spatial Services Justice Facilities, court houses (Creative Commons)": 4,
+  "official directory: NSW Local Court court locations, Department of Communities and Justice (CC BY 4.0)": 163,
+  "official directory: Queensland Government courthouse and QGAP locations (CC BY 4.0)": 68,
+  "official dataset: Court Locations (Victoria), DataVic (CC BY)": 52,
+  "official directory: EU e-Justice European Court Database": 199,
+  "official (BIOT Administration, Courts Ordinance 1983); BAILII judgments headed London": 1,
+  "official (BIOT Administration, Courts Ordinance 1983)": 2,
+  "official (BIOT Administration, Courts Ordinance 1983 and rules)": 1,
+  "official directory: DataBC Court Locations (Open Government Licence - British Columbia)": 17,
+  "official (Staatsblad 2010, 335)": 2,
+  "search of official pages: named list checked against the official count": 759,
+  "case-law collection (decisions on record)": 710,
+  "official directory: Annuaire de l'administration, Service-Public.gouv.fr / DILA (Licence Ouverte 2.0)": 115,
+  "official (Council of Europe, list of participating administrative tribunals)": 11,
+  "official (Court of Justice of the EU)": 1,
+  "official directory: Courts Service of Ireland, Active Courthouses open data (CC BY 4.0)": 57,
+  "official directory: New Zealand Ministry of Justice court finder (CC BY 4.0)": 16,
+  "official (Niue Government Gazette 04/2026; Niue Act 1966 on PacLII)": 1,
+  "PacLII (Pacific legal information institute) court page": 1,
+  "official (CNMI Judiciary)": 4,
+  "official (US District Court for the NMI)": 1,
+  "statute: Decreto-Lei 49/2014 maps (juízos and seats), as republished by Decreto-Lei 38/2019 and Decreto-Lei 174/2019": 207,
+  "official (St Helena Government, Courts (Appeals and Rules) Ordinance)": 1,
+  "official (St Helena Government ordinances; one of four courts of the territory)": 1,
+  "official (St Helena Government, Magistrates' Court (Ascension) Ordinance)": 1,
+  "official (St Helena Government, Magistrates' Court Ordinance)": 1,
+  "official (St Helena Government, Magistrates' Court (Tristan da Cunha) Ordinance 2019)": 1,
+  "official (St Helena Government, Courts (Appeals and Rules) Ordinance; 2009 Constitution Order Part 6)": 1,
+  "statute: one court per municipality (GeoNames municipalities)": 7690,
+  "official (UK legislation: Turks and Caicos Islands Constitution Order 2006, Part VI; Attorney General's Chambers speeches)": 2,
+  "official tourism site of the territory (government-run); structure confirmed by the AG's Chambers pages": 2,
+  "official directory: GOV.UK Find a Court or Tribunal (HMCTS)": 25,
+  "official (Washington Courts, tribal court directory)": 4,
+  "reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org)": 323,
+  "BIA Courts of Indian Offenses list; reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org)": 17,
+  "statute: 28 U.S.C. chapter 5, places of holding court": 356,
+  "official (Morocco news agency MAP, opening of judicial year 2025; Ministry of Justice carte judiciaire)": 1,
+  "official (Morocco news agency MAP; Ministry of Justice decree creating the court)": 1
  },
- "countries": 216,
- "removed": 3115,
+ "countries": 237,
+ "removed": 4849,
  "professional": {
-  "official": 103734,
-  "listed": 103050
+  "official": 103476,
+  "listed": 102570
  },
  "community": {
   "official": 119838,
-  "listed": 32246,
+  "listed": 32238,
   "official_without_UG": 36756,
-  "listed_without_UG": 32164
+  "listed_without_UG": 32156
  },
  "bins": {
-  "99.5 % or more": 160,
+  "99.5 % or more": 151,
   "below 50 %": 1,
-  "50-90 %": 24,
-  "90-99.5 %": 30
+  "50-90 %": 27,
+  "90-99.5 %": 36
  },
  "check": {
   "checked": 1000,
@@ -75,6 +114,1111 @@
   "counts": {
    "differs": 24,
    "close": 76
+  }
+ },
+ "taxonomy": {
+  "definitions": {
+   "level": [
+    [
+     "highest",
+     "top court of a country: supreme courts, courts of cassation, constitutional courts and councils, and the top administrative, labour, tax or military court where a country has one"
+    ],
+    [
+     "highest, state or province",
+     "top court of a state, province, canton, emirate or other part of a federal country (US state supreme courts, German state constitutional courts, Brazilian state courts of justice)"
+    ],
+    [
+     "appeal",
+     "courts that hear appeals from first-instance courts (courts of appeal, high courts of second instance, appellate tribunals)"
+    ],
+    [
+     "first instance",
+     "first-instance courts with full jurisdiction in their field: the ordinary district, regional, county or circuit court and the specialised courts at that level"
+    ],
+    [
+     "lower",
+     "first-instance courts for minor cases, below the ordinary first-instance court: justices of the peace, magistrates', municipal, police and small-claims courts, and village, customary and other community courts"
+    ],
+    [
+     "international",
+     "courts of international organisations and treaties, and hybrid international courts"
+    ]
+   ],
+   "jurisdiction": [
+    [
+     "general",
+     "civil and criminal cases (ordinary courts)"
+    ],
+    [
+     "civil",
+     "civil cases only (including civil and commercial courts, small claims, tenancy and enforcement)"
+    ],
+    [
+     "criminal",
+     "criminal cases only (including misdemeanour, traffic, investigating, guarantee and sentence-enforcement judges)"
+    ],
+    [
+     "constitutional and human rights",
+     "constitutional review; international human-rights courts"
+    ],
+    [
+     "administrative",
+     "cases against the state (including courts of accounts, asylum and staff tribunals)"
+    ],
+    [
+     "tax",
+     "tax, customs and other fiscal cases"
+    ],
+    [
+     "labour and social",
+     "employment, industrial relations, social security and workers' compensation"
+    ],
+    [
+     "commercial",
+     "commercial, economic and business cases, insolvency, intellectual property, competition and maritime cases"
+    ],
+    [
+     "family and juvenile",
+     "family, children, juvenile offenders, probate and guardianship"
+    ],
+    [
+     "military",
+     "military courts and courts-martial"
+    ],
+    [
+     "religious",
+     "courts applying religious law (sharia, rabbinical and church courts)"
+    ],
+    [
+     "customary and community",
+     "courts applying customary law or run by a community: chiefs', traditional, village, local council and other community courts"
+    ],
+    [
+     "electoral",
+     "elections"
+    ],
+    [
+     "several specialised",
+     "a kind that groups courts of several specialised subjects, where the row does not say which"
+    ],
+    [
+     "other",
+     "other specialised subjects: land, environment, water, agrarian, judicial discipline and similar"
+    ],
+    [
+     "unclassified",
+     "nothing in the kind, type or name says what the court hears"
+    ]
+   ]
+  },
+  "levels": {
+   "highest": 519,
+   "highest, state or province": 325,
+   "appeal": 3723,
+   "first instance": 68860,
+   "lower": 73967,
+   "international": 45
+  },
+  "jurisdictions": {
+   "general": 97341,
+   "civil": 7313,
+   "criminal": 11378,
+   "constitutional and human rights": 145,
+   "administrative": 2076,
+   "tax": 306,
+   "labour and social": 3900,
+   "commercial": 909,
+   "family and juvenile": 5243,
+   "military": 812,
+   "religious": 1608,
+   "customary and community": 11334,
+   "electoral": 305,
+   "several specialised": 3988,
+   "other": 781,
+   "unclassified": 0
+  },
+  "level_jurisdiction": {
+   "highest": {
+    "general": 256,
+    "criminal": 4,
+    "constitutional and human rights": 115,
+    "administrative": 71,
+    "tax": 1,
+    "labour and social": 6,
+    "commercial": 2,
+    "military": 16,
+    "religious": 10,
+    "customary and community": 1,
+    "electoral": 14,
+    "other": 23
+   },
+   "highest, state or province": {
+    "general": 234,
+    "criminal": 3,
+    "constitutional and human rights": 19,
+    "administrative": 23,
+    "labour and social": 1,
+    "military": 3,
+    "religious": 9,
+    "customary and community": 3,
+    "electoral": 30
+   },
+   "appeal": {
+    "general": 2537,
+    "civil": 146,
+    "criminal": 134,
+    "constitutional and human rights": 4,
+    "administrative": 221,
+    "tax": 82,
+    "labour and social": 133,
+    "commercial": 74,
+    "family and juvenile": 69,
+    "military": 98,
+    "religious": 72,
+    "customary and community": 38,
+    "electoral": 54,
+    "several specialised": 13,
+    "other": 48
+   },
+   "first instance": {
+    "general": 37388,
+    "civil": 4292,
+    "criminal": 8574,
+    "constitutional and human rights": 4,
+    "administrative": 1744,
+    "tax": 223,
+    "labour and social": 3752,
+    "commercial": 828,
+    "family and juvenile": 4989,
+    "military": 695,
+    "religious": 1517,
+    "electoral": 207,
+    "several specialised": 3975,
+    "other": 672
+   },
+   "lower": {
+    "general": 56910,
+    "civil": 2875,
+    "criminal": 2659,
+    "labour and social": 8,
+    "family and juvenile": 185,
+    "customary and community": 11292,
+    "other": 38
+   },
+   "international": {
+    "general": 16,
+    "criminal": 4,
+    "constitutional and human rights": 3,
+    "administrative": 17,
+    "commercial": 5
+   }
+  },
+  "tier_level": {
+   "highest": {
+    "highest": 519,
+    "highest, state or province": 325,
+    "international": 45
+   },
+   "appeal": {
+    "appeal": 3723
+   },
+   "trial": {
+    "first instance": 68860,
+    "lower": 73967
+   }
+  },
+  "trial_split": {
+   "first instance": {
+    "general": 37388,
+    "criminal": 8574,
+    "family and juvenile": 4989,
+    "civil": 4292,
+    "several specialised": 3975,
+    "labour and social": 3752,
+    "administrative": 1744,
+    "religious": 1517,
+    "commercial": 828,
+    "military": 695,
+    "other": 672,
+    "tax": 223,
+    "electoral": 207,
+    "constitutional and human rights": 4
+   },
+   "lower": {
+    "general": 56910,
+    "customary and community": 11292,
+    "civil": 2875,
+    "criminal": 2659,
+    "family and juvenile": 185,
+    "other": 38,
+    "labour and social": 8
+   },
+   "international": {}
+  },
+  "largest": {
+   "tier": {
+    "category": "trial",
+    "courts": 142827,
+    "share": 96.9
+   },
+   "level": {
+    "category": "lower",
+    "courts": 73967,
+    "share": 50.2
+   },
+   "jurisdiction": {
+    "category": "general",
+    "courts": 97341,
+    "share": 66.0
+   },
+   "level_and_jurisdiction": {
+    "category": "lower, general",
+    "courts": 56910,
+    "share": 38.6
+   }
+  },
+  "effective_categories": {
+   "tier": 1.06,
+   "level": 2.13,
+   "jurisdiction": 2.21,
+   "level_and_jurisdiction": 4.4
+  },
+  "cells_used": 62,
+  "continents": {
+   "Asia": {
+    "courts": 31339,
+    "trial": 97.3,
+    "lower": 20.1,
+    "first_general": 33.8,
+    "first_branch": 24.9,
+    "first_specialised": 18.4,
+    "customary": 3.5,
+    "religious": 2.9,
+    "lay": 3.7
+   },
+   "Europe": {
+    "courts": 26795,
+    "trial": 96.7,
+    "lower": 58.4,
+    "first_general": 29.7,
+    "first_branch": 0.8,
+    "first_specialised": 7.9,
+    "customary": 0.0,
+    "religious": 0.2,
+    "lay": 29.3
+   },
+   "Africa": {
+    "courts": 19725,
+    "trial": 96.8,
+    "lower": 70.5,
+    "first_general": 17.2,
+    "first_branch": 0.6,
+    "first_specialised": 8.5,
+    "customary": 41.0,
+    "religious": 3.3,
+    "lay": 38.3
+   },
+   "Oceania": {
+    "courts": 2140,
+    "trial": 96.8,
+    "lower": 88.5,
+    "first_general": 5.2,
+    "first_branch": 0.1,
+    "first_specialised": 3.0,
+    "customary": 81.6,
+    "religious": 0.0,
+    "lay": 79.7
+   },
+   "North America": {
+    "courts": 30178,
+    "trial": 96.1,
+    "lower": 57.9,
+    "first_general": 29.6,
+    "first_branch": 2.4,
+    "first_specialised": 6.3,
+    "customary": 1.4,
+    "religious": 0.0,
+    "lay": 4.8
+   },
+   "South America": {
+    "courts": 37217,
+    "trial": 97.5,
+    "lower": 50.4,
+    "first_general": 17.2,
+    "first_branch": 10.8,
+    "first_specialised": 19.1,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 32.5
+   }
+  },
+  "countries": {
+   "AR": {
+    "courts": 5059,
+    "trial": 94.6,
+    "lower": 38.9,
+    "first_general": 15.9,
+    "first_branch": 23.7,
+    "first_specialised": 16.1,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 9.4,
+    "country": "Argentina"
+   },
+   "BO": {
+    "courts": 923,
+    "trial": 97.4,
+    "lower": 30.0,
+    "first_general": 1.4,
+    "first_branch": 49.2,
+    "first_specialised": 16.8,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 30.2,
+    "country": "Bolivia"
+   },
+   "BR": {
+    "courts": 5658,
+    "trial": 98.3,
+    "lower": 0.0,
+    "first_general": 69.9,
+    "first_branch": 0.0,
+    "first_specialised": 28.4,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Brazil"
+   },
+   "CM": {
+    "courts": 609,
+    "trial": 98.0,
+    "lower": 72.2,
+    "first_general": 21.8,
+    "first_branch": 0.3,
+    "first_specialised": 3.6,
+    "customary": 72.2,
+    "religious": 0.0,
+    "lay": 72.2,
+    "country": "Cameroon"
+   },
+   "CL": {
+    "courts": 1008,
+    "trial": 97.6,
+    "lower": 37.4,
+    "first_general": 21.9,
+    "first_branch": 24.4,
+    "first_specialised": 13.9,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Chile"
+   },
+   "CN": {
+    "courts": 4045,
+    "trial": 98.9,
+    "lower": 0.0,
+    "first_general": 95.7,
+    "first_branch": 0.0,
+    "first_specialised": 3.2,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "China"
+   },
+   "CO": {
+    "courts": 6058,
+    "trial": 98.9,
+    "lower": 51.4,
+    "first_general": 6.2,
+    "first_branch": 17.8,
+    "first_specialised": 23.5,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Colombia"
+   },
+   "EC": {
+    "courts": 917,
+    "trial": 97.1,
+    "lower": 55.8,
+    "first_general": 36.3,
+    "first_branch": 3.9,
+    "first_specialised": 1.0,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 55.8,
+    "country": "Ecuador"
+   },
+   "SV": {
+    "courts": 611,
+    "trial": 94.6,
+    "lower": 53.5,
+    "first_general": 35.7,
+    "first_branch": 1.0,
+    "first_specialised": 4.4,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "El Salvador"
+   },
+   "ER": {
+    "courts": 698,
+    "trial": 99.0,
+    "lower": 97.9,
+    "first_general": 1.1,
+    "first_branch": 0.0,
+    "first_specialised": 0.0,
+    "customary": 97.9,
+    "religious": 0.0,
+    "lay": 97.9,
+    "country": "Eritrea"
+   },
+   "FR": {
+    "courts": 899,
+    "trial": 94.9,
+    "lower": 0.0,
+    "first_general": 34.4,
+    "first_branch": 10.9,
+    "first_specialised": 49.6,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "France"
+   },
+   "DE": {
+    "courts": 1401,
+    "trial": 91.9,
+    "lower": 0.0,
+    "first_general": 58.1,
+    "first_branch": 0.0,
+    "first_specialised": 33.8,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Germany"
+   },
+   "GT": {
+    "courts": 638,
+    "trial": 92.0,
+    "lower": 58.0,
+    "first_general": 34.0,
+    "first_branch": 0.0,
+    "first_specialised": 0.0,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Guatemala"
+   },
+   "IN": {
+    "courts": 2883,
+    "trial": 98.7,
+    "lower": 10.7,
+    "first_general": 28.9,
+    "first_branch": 27.3,
+    "first_specialised": 31.7,
+    "customary": 10.7,
+    "religious": 0.0,
+    "lay": 10.7,
+    "country": "India"
+   },
+   "ID": {
+    "courts": 953,
+    "trial": 91.1,
+    "lower": 0.0,
+    "first_general": 41.4,
+    "first_branch": 0.0,
+    "first_specialised": 49.6,
+    "customary": 0.0,
+    "religious": 47.4,
+    "lay": 0.0,
+    "country": "Indonesia"
+   },
+   "IR": {
+    "courts": 873,
+    "trial": 96.1,
+    "lower": 43.4,
+    "first_general": 43.8,
+    "first_branch": 5.4,
+    "first_specialised": 3.6,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Iran"
+   },
+   "IT": {
+    "courts": 900,
+    "trial": 94.0,
+    "lower": 44.4,
+    "first_general": 18.8,
+    "first_branch": 6.4,
+    "first_specialised": 24.3,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Italy"
+   },
+   "JP": {
+    "courts": 589,
+    "trial": 98.3,
+    "lower": 81.3,
+    "first_general": 8.5,
+    "first_branch": 0.0,
+    "first_specialised": 8.5,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Japan"
+   },
+   "KZ": {
+    "courts": 546,
+    "trial": 97.3,
+    "lower": 0.0,
+    "first_general": 68.9,
+    "first_branch": 9.9,
+    "first_specialised": 18.5,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Kazakhstan"
+   },
+   "MX": {
+    "courts": 4229,
+    "trial": 82.7,
+    "lower": 21.8,
+    "first_general": 49.5,
+    "first_branch": 4.0,
+    "first_specialised": 7.5,
+    "customary": 0.1,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Mexico"
+   },
+   "NP": {
+    "courts": 828,
+    "trial": 98.2,
+    "lower": 88.3,
+    "first_general": 9.4,
+    "first_branch": 0.1,
+    "first_specialised": 0.4,
+    "customary": 88.3,
+    "religious": 0.0,
+    "lay": 88.3,
+    "country": "Nepal"
+   },
+   "NG": {
+    "courts": 3692,
+    "trial": 98.5,
+    "lower": 77.6,
+    "first_general": 2.2,
+    "first_branch": 0.4,
+    "first_specialised": 18.3,
+    "customary": 48.8,
+    "religious": 15.3,
+    "lay": 48.1,
+    "country": "Nigeria"
+   },
+   "PK": {
+    "courts": 1123,
+    "trial": 97.2,
+    "lower": 24.6,
+    "first_general": 17.9,
+    "first_branch": 15.2,
+    "first_specialised": 39.4,
+    "customary": 0.1,
+    "religious": 0.2,
+    "lay": 0.0,
+    "country": "Pakistan"
+   },
+   "PA": {
+    "courts": 1018,
+    "trial": 97.7,
+    "lower": 87.4,
+    "first_general": 2.2,
+    "first_branch": 3.6,
+    "first_specialised": 4.5,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 68.8,
+    "country": "Panama"
+   },
+   "PG": {
+    "courts": 1747,
+    "trial": 99.9,
+    "lower": 96.2,
+    "first_general": 3.7,
+    "first_branch": 0.0,
+    "first_specialised": 0.0,
+    "customary": 96.2,
+    "religious": 0.0,
+    "lay": 96.2,
+    "country": "Papua New Guinea"
+   },
+   "PY": {
+    "courts": 829,
+    "trial": 90.6,
+    "lower": 37.4,
+    "first_general": 50.8,
+    "first_branch": 0.0,
+    "first_specialised": 2.4,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Paraguay"
+   },
+   "PE": {
+    "courts": 9181,
+    "trial": 99.5,
+    "lower": 73.4,
+    "first_general": 1.0,
+    "first_branch": 1.1,
+    "first_specialised": 24.0,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 65.1,
+    "country": "Peru"
+   },
+   "PH": {
+    "courts": 2906,
+    "trial": 99.8,
+    "lower": 39.9,
+    "first_general": 51.4,
+    "first_branch": 0.0,
+    "first_specialised": 8.5,
+    "customary": 0.0,
+    "religious": 2.4,
+    "lay": 0.0,
+    "country": "Philippines"
+   },
+   "RU": {
+    "courts": 9657,
+    "trial": 98.6,
+    "lower": 70.1,
+    "first_general": 26.2,
+    "first_branch": 0.0,
+    "first_specialised": 2.3,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Russia"
+   },
+   "ZA": {
+    "courts": 2507,
+    "trial": 99.8,
+    "lower": 96.6,
+    "first_general": 0.7,
+    "first_branch": 0.1,
+    "first_specialised": 2.3,
+    "customary": 59.8,
+    "religious": 0.0,
+    "lay": 59.8,
+    "country": "South Africa"
+   },
+   "SS": {
+    "courts": 638,
+    "trial": 99.4,
+    "lower": 84.6,
+    "first_general": 14.6,
+    "first_branch": 0.0,
+    "first_specialised": 0.2,
+    "customary": 84.6,
+    "religious": 0.0,
+    "lay": 84.6,
+    "country": "South Sudan"
+   },
+   "ES": {
+    "courts": 8223,
+    "trial": 99.1,
+    "lower": 93.5,
+    "first_general": 5.3,
+    "first_branch": 0.0,
+    "first_specialised": 0.3,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 93.5,
+    "country": "Spain"
+   },
+   "SD": {
+    "courts": 1623,
+    "trial": 98.1,
+    "lower": 69.5,
+    "first_general": 28.6,
+    "first_branch": 0.0,
+    "first_specialised": 0.0,
+    "customary": 55.3,
+    "religious": 0.0,
+    "lay": 69.5,
+    "country": "Sudan"
+   },
+   "TZ": {
+    "courts": 1295,
+    "trial": 99.7,
+    "lower": 77.0,
+    "first_general": 10.9,
+    "first_branch": 0.0,
+    "first_specialised": 11.8,
+    "customary": 0.0,
+    "religious": 1.3,
+    "lay": 0.0,
+    "country": "Tanzania"
+   },
+   "TR": {
+    "courts": 10554,
+    "trial": 99.6,
+    "lower": 19.2,
+    "first_general": 0.0,
+    "first_branch": 58.7,
+    "first_specialised": 21.7,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Turkey"
+   },
+   "UG": {
+    "courts": 500,
+    "trial": 99.4,
+    "lower": 98.6,
+    "first_general": 0.2,
+    "first_branch": 0.0,
+    "first_specialised": 0.6,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 19.0,
+    "country": "Uganda"
+   },
+   "UA": {
+    "courts": 1618,
+    "trial": 97.3,
+    "lower": 17.9,
+    "first_general": 76.1,
+    "first_branch": 0.1,
+    "first_specialised": 3.3,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Ukraine"
+   },
+   "GB": {
+    "courts": 542,
+    "trial": 97.4,
+    "lower": 36.7,
+    "first_general": 36.7,
+    "first_branch": 0.2,
+    "first_specialised": 23.8,
+    "customary": 0.0,
+    "religious": 7.9,
+    "lay": 0.0,
+    "country": "United Kingdom"
+   },
+   "US": {
+    "courts": 21042,
+    "trial": 99.1,
+    "lower": 64.0,
+    "first_general": 27.8,
+    "first_branch": 1.2,
+    "first_specialised": 6.0,
+    "customary": 1.6,
+    "religious": 0.0,
+    "lay": 3.5,
+    "country": "United States"
+   },
+   "UY": {
+    "courts": 531,
+    "trial": 95.9,
+    "lower": 40.7,
+    "first_general": 29.2,
+    "first_branch": 9.6,
+    "first_specialised": 16.4,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Uruguay"
+   },
+   "VE": {
+    "courts": 7021,
+    "trial": 96.2,
+    "lower": 74.7,
+    "first_general": 0.3,
+    "first_branch": 12.2,
+    "first_specialised": 9.0,
+    "customary": 0.0,
+    "religious": 0.0,
+    "lay": 69.2,
+    "country": "Venezuela"
+   },
+   "ZM": {
+    "courts": 605,
+    "trial": 99.5,
+    "lower": 88.1,
+    "first_general": 11.4,
+    "first_branch": 0.0,
+    "first_specialised": 0.0,
+    "customary": 87.4,
+    "religious": 0.0,
+    "lay": 0.0,
+    "country": "Zambia"
+   },
+   "ZW": {
+    "courts": 918,
+    "trial": 99.6,
+    "lower": 99.1,
+    "first_general": 0.1,
+    "first_branch": 0.0,
+    "first_specialised": 0.3,
+    "customary": 92.6,
+    "religious": 0.0,
+    "lay": 92.6,
+    "country": "Zimbabwe"
+   }
+  },
+  "official": {
+   "all": {
+    "level": {
+     "highest": {
+      "kinds": 474,
+      "official": 487,
+      "listed": 447
+     },
+     "appeal": {
+      "kinds": 657,
+      "official": 4298,
+      "listed": 4128
+     },
+     "first instance": {
+      "kinds": 1473,
+      "official": 61104,
+      "listed": 60877
+     },
+     "lower": {
+      "kinds": 392,
+      "official": 157229,
+      "listed": 69160
+     },
+     "highest, state or province": {
+      "kinds": 127,
+      "official": 196,
+      "listed": 196
+     }
+    },
+    "jurisdiction": {
+     "general": {
+      "kinds": 1344,
+      "official": 86642,
+      "listed": 86038
+     },
+     "administrative": {
+      "kinds": 229,
+      "official": 1985,
+      "listed": 1961
+     },
+     "labour and social": {
+      "kinds": 151,
+      "official": 3439,
+      "listed": 3422
+     },
+     "commercial": {
+      "kinds": 127,
+      "official": 862,
+      "listed": 853
+     },
+     "constitutional and human rights": {
+      "kinds": 108,
+      "official": 126,
+      "listed": 122
+     },
+     "criminal": {
+      "kinds": 247,
+      "official": 11164,
+      "listed": 11110
+     },
+     "other": {
+      "kinds": 137,
+      "official": 708,
+      "listed": 697
+     },
+     "military": {
+      "kinds": 162,
+      "official": 781,
+      "listed": 768
+     },
+     "family and juvenile": {
+      "kinds": 196,
+      "official": 4906,
+      "listed": 4891
+     },
+     "civil": {
+      "kinds": 142,
+      "official": 9117,
+      "listed": 8967
+     },
+     "electoral": {
+      "kinds": 36,
+      "official": 280,
+      "listed": 279
+     },
+     "several specialised": {
+      "kinds": 15,
+      "official": 2940,
+      "listed": 2937
+     },
+     "tax": {
+      "kinds": 61,
+      "official": 302,
+      "listed": 293
+     },
+     "religious": {
+      "kinds": 81,
+      "official": 1521,
+      "listed": 1520
+     },
+     "customary and community": {
+      "kinds": 87,
+      "official": 98541,
+      "listed": 10950
+     }
+    }
+   },
+   "without_UG": {
+    "level": {
+     "highest": {
+      "kinds": 474,
+      "official": 487,
+      "listed": 447
+     },
+     "appeal": {
+      "kinds": 657,
+      "official": 4298,
+      "listed": 4128
+     },
+     "first instance": {
+      "kinds": 1473,
+      "official": 61104,
+      "listed": 60877
+     },
+     "lower": {
+      "kinds": 390,
+      "official": 74147,
+      "listed": 69078
+     },
+     "highest, state or province": {
+      "kinds": 127,
+      "official": 196,
+      "listed": 196
+     }
+    },
+    "jurisdiction": {
+     "general": {
+      "kinds": 1343,
+      "official": 86560,
+      "listed": 85956
+     },
+     "administrative": {
+      "kinds": 229,
+      "official": 1985,
+      "listed": 1961
+     },
+     "labour and social": {
+      "kinds": 151,
+      "official": 3439,
+      "listed": 3422
+     },
+     "commercial": {
+      "kinds": 127,
+      "official": 862,
+      "listed": 853
+     },
+     "constitutional and human rights": {
+      "kinds": 108,
+      "official": 126,
+      "listed": 122
+     },
+     "criminal": {
+      "kinds": 247,
+      "official": 11164,
+      "listed": 11110
+     },
+     "other": {
+      "kinds": 137,
+      "official": 708,
+      "listed": 697
+     },
+     "military": {
+      "kinds": 162,
+      "official": 781,
+      "listed": 768
+     },
+     "family and juvenile": {
+      "kinds": 196,
+      "official": 4906,
+      "listed": 4891
+     },
+     "civil": {
+      "kinds": 142,
+      "official": 9117,
+      "listed": 8967
+     },
+     "electoral": {
+      "kinds": 36,
+      "official": 280,
+      "listed": 279
+     },
+     "several specialised": {
+      "kinds": 15,
+      "official": 2940,
+      "listed": 2937
+     },
+     "tax": {
+      "kinds": 61,
+      "official": 302,
+      "listed": 293
+     },
+     "religious": {
+      "kinds": 81,
+      "official": 1521,
+      "listed": 1520
+     },
+     "customary and community": {
+      "kinds": 86,
+      "official": 15541,
+      "listed": 10950
+     }
+    }
+   }
+  },
+  "classified": {
+   "rows": 110606,
+   "courts_by": {
+    "kind": 115239,
+    "type and name": 17829,
+    "kind, by the row's name": 8848,
+    "kind, set by hand": 5523
+   },
+   "courts_unclassified": 0,
+   "courts": 147439,
+   "kinds": 2721,
+   "kinds_reviewed": 53,
+   "kinds_grouping": 75
+  },
+  "spot_check": {
+   "development": {
+    "kinds": 120,
+    "seed": 20261129,
+    "both": 104,
+    "level": 117,
+    "jurisdiction": 107,
+    "courts": 10222,
+    "courts_both": 10061,
+    "fixed_since": 15
+   },
+   "held_out": {
+    "kinds": 100,
+    "seed": 1130,
+    "both": 90,
+    "level": 99,
+    "jurisdiction": 90,
+    "courts": 10159,
+    "courts_both": 9987,
+    "fixed_since": 10
+   }
   }
  }
 }
