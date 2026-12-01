@@ -1,37 +1,37 @@
 {
- "rows": 141023,
- "rows_sitting": 136217,
- "courts_sitting": 150203,
+ "rows": 141083,
+ "rows_sitting": 136277,
+ "courts_sitting": 150204,
  "tiers": {
   "highest": 894,
   "appeal": 3726,
-  "trial": 145583
+  "trial": 145584
  },
  "continents": {
   "North America": 29497,
   "International": 46,
   "Europe": 26101,
-  "South America": 36981,
+  "South America": 36982,
   "Africa": 19633,
   "Oceania": 2117,
   "Asia": 35828
  },
  "judges": {
   "professional": 110485,
-  "lay or community": 36350,
+  "lay or community": 36351,
   "": 3368
  },
  "row_types": {
-  "court": 105175,
+  "court": 105178,
   "courts": 6379,
-  "seat": 20364,
+  "seat": 20421,
   "courthouse": 233,
   "numbered": 8872
  },
  "sources": {
   "list compiled from Wikidata and court-system sources": 20650,
   "court sweep: compiled list without a source page, confirmed twice or by local checks": 43019,
-  "seat table without a source page, checked against the official count": 21263,
+  "seat table without a source page, checked against the official count": 21264,
   "official count, one court per county, district, state or province (GeoNames seats)": 624,
   "the seat of a court whose other towns are listed (no source page)": 208,
   "search of official pages: courts named": 1409,
@@ -66,7 +66,7 @@
   "official page: courts.qld.gov.au (read through a web search)": 10,
   "official directory: Queensland Government courthouse and QGAP locations (CC BY 4.0)": 68,
   "official page: drugcourt.nsw.gov.au": 2,
-  "official list: localcourt.nsw.gov.au": 5,
+  "official list: localcourt.nsw.gov.au": 6,
   "official page: localcourt.nt.gov.au": 35,
   "official page: courts.sa.gov.au": 7,
   "official list: courts.sa.gov.au": 1,
@@ -82,8 +82,8 @@
   "official list: Bangladesh National Portal, union parishad offices (Village Courts Act 2006, s. 5: a village court in each union)": 4554,
   "official directory: EU e-Justice European Court Database": 198,
   "official page: rechtbanken-tribunaux.be (read through a web search)": 3,
-  "official list: tribunalagroambiental.bo": 17,
-  "official list: tsj.organojudicial.gob.bo": 47,
+  "official list: tribunalagroambiental.bo": 11,
+  "official list: tsj.organojudicial.gob.bo": 27,
   "official list: tdjlapaz.organojudicial.gob.bo": 68,
   "official list: tdj.santacruz.organojudicial.gob.bo": 1,
   "official page: pravosudje.ba (read through a web search)": 2,
@@ -104,6 +104,7 @@
   "official page: sasklawcourts.ca": 30,
   "official directory: Saskatchewan Law Courts, Provincial Court locations and sitting times": 23,
   "official page: sasklawcourts.ca (read through a web search)": 12,
+  "official list: sasklawcourts.ca": 1,
   "official page: manitobacourts.mb.ca (read through a web search)": 2,
   "official directory: Courts of Nova Scotia, locations": 1,
   "official page: tcc-cci.ca (read through a web search)": 13,
@@ -119,7 +120,7 @@
   "official page: retsinformation.dk (read through a web search)": 3,
   "official page: dominica.gov.dm (read through a web search)": 2,
   "official list: moj.gov.eg": 31,
-  "search of official pages: named list checked against the official count": 756,
+  "search of official pages: named list checked against the official count": 755,
   "case-law collection (decisions on record)": 708,
   "official list: api.palvelutietovaranto.suomi.fi": 3,
   "official directory: Annuaire de l'administration, Service-Public.gouv.fr / DILA (Licence Ouverte 2.0)": 56,
@@ -241,16 +242,14 @@
   "official list: pngjudiciary.gov.pg": 7,
   "official list: magisterialservices.gov.pg": 1,
   "official list: pj.gov.py": 265,
-  "official list: gob.pe": 83,
-  "official list: apps.pj.gob.pe": 1746,
+  "official list: gob.pe": 98,
+  "official list: apps.pj.gob.pe": 1748,
   "official directory (Art. 4 Polish Copyright Act (official material)), via justicedao ipfs_world_courts": 2,
   "official dataset: Ministerstwo Sprawiedliwości, lista sądów powszechnych, dane.gov.pl (CC0)": 1,
   "statute: Decreto-Lei 49/2014 maps (juízos and seats), as republished by Decreto-Lei 38/2019 and Decreto-Lei 174/2019": 207,
   "official dataset: Ministério da Justiça, Justiça no mapa, dados.gov.pt (CC BY 4.0)": 7,
   "official list: apiestatisticas.justica.gov.pt (CC BY 4.0)": 1,
   "official dataset: HIFLD / USGS Courthouses (US government work, public domain)": 74,
-  "official list: poderjudicial.pr": 1,
-  "official list: carto.nationalmap.gov (public domain)": 13,
   "official list: avia1.mirsud.tatarstan.ru": 1,
   "official list: n-savin10.mirsud.tatarstan.ru": 1,
   "official list: n-savin11.mirsud.tatarstan.ru": 1,
@@ -276,7 +275,7 @@
   "official list: judiciary.org.za": 1,
   "official list: cogta.mpg.gov.za": 12,
   "official list: gov.za (public domain)": 7,
-  "official list: justice.gov.za": 150,
+  "official list: justice.gov.za": 162,
   "official dataset: Department of Planning, Monitoring and Evaluation GIS, courts (DoJ 2021)": 119,
   "official dataset: Western Cape Government GIS, national facilities: courts": 2,
   "official directory (ES-datos.gob.es-reutilizacion (condiciones generales; attribution required)), via justicedao ipfs_world_courts": 11,
@@ -286,7 +285,7 @@
   "official list: rechtspraak.sr": 1,
   "official page: riksdagen.se": 12,
   "official page: riksdagen.se (read through a web search)": 4,
-  "official list: jmap.judiciary.go.tz": 30,
+  "official list: jmap.judiciary.go.tz": 32,
   "official directory: Judiciary of Tanzania, court map (JMAP)": 106,
   "official list: judiciaryzanzibar.go.tz": 1,
   "official list: tribunais.tl": 1,
@@ -330,27 +329,33 @@
   "official page: kcoj.info": 2,
   "official page: kycourts.gov (read through a web search)": 2,
   "reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org)": 323,
-  "official list: courts.wa.gov (public domain)": 24,
+  "official list: courts.wa.gov (public domain)": 25,
   "official page: uscode.house.gov (read through a web search)": 12,
-  "official list: card.txcourts.gov (public domain)": 42,
+  "official list: card.txcourts.gov (public domain)": 43,
+  "official list: courts.ms.gov": 43,
   "BIA Courts of Indian Offenses list; reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org)": 17,
   "official list: maineprobate.net": 11,
-  "official list: card.txcourts.gov": 12,
+  "official list: card.txcourts.gov": 14,
   "official list: services1.arcgis.com (public domain)": 8,
   "official list: vacourts.gov": 4,
-  "official list: services.arcgis.com": 5,
+  "official list: services.arcgis.com": 4,
   "official page: ww2.nycourts.gov (read through a web search)": 2,
-  "official list: services5.arcgis.com (public domain)": 3,
-  "official list: public.gis.lacounty.gov": 2,
+  "official list: carto.nationalmap.gov (public domain)": 12,
+  "official list: wicourts.gov": 7,
+  "official list: services5.arcgis.com (public domain)": 2,
+  "official list: public.gis.lacounty.gov": 1,
   "official list: services1.arcgis.com": 3,
   "official list: courts.mt.gov": 1,
   "official page: courts.mt.gov": 3,
   "official page: njcourts.gov (read through a web search)": 1,
   "official list: courts.maine.gov": 1,
+  "official list: in.gov (public domain)": 1,
+  "official list: courts.ri.gov": 2,
   "official list: ujs.sd.gov": 1,
   "official list: internal.open.piercecountywa.gov (public domain)": 1,
   "official page: uscourts.gov (read through a web search)": 1,
   "statute: 28 U.S.C. chapter 5, places of holding court": 356,
+  "official list: inventory.data.gov (CC0)": 1,
   "official list: United States Tax Court places of trial (US government work)": 43,
   "official page: ustaxcourt.gov (read through a web search)": 7,
   "official list: coloradojudicial.gov": 1,
@@ -363,16 +368,16 @@
   "official list: jsc.org.zw:8222": 2
  },
  "countries": 237,
- "removed": 6452,
+ "removed": 6451,
  "professional": {
   "official": 103476,
   "listed": 102338
  },
  "community": {
   "official": 119838,
-  "listed": 36791,
+  "listed": 36792,
   "official_without_UG": 36756,
-  "listed_without_UG": 36709
+  "listed_without_UG": 36710
  },
  "bins": {
   "99.5 % or more": 148,
@@ -499,13 +504,13 @@
    "highest, state or province": 329,
    "appeal": 3726,
    "first instance": 67223,
-   "lower": 78360,
+   "lower": 78361,
    "international": 46
   },
   "jurisdictions": {
    "general": 95757,
    "civil": 7640,
-   "criminal": 12396,
+   "criminal": 12397,
    "constitutional and human rights": 147,
    "administrative": 2114,
    "tax": 299,
@@ -565,9 +570,9 @@
     "other": 49
    },
    "first instance": {
-    "general": 36021,
+    "general": 36020,
     "civil": 4573,
-    "criminal": 9610,
+    "criminal": 9611,
     "constitutional and human rights": 6,
     "administrative": 1785,
     "tax": 220,
@@ -581,7 +586,7 @@
     "other": 668
    },
    "lower": {
-    "general": 56701,
+    "general": 56702,
     "civil": 2919,
     "criminal": 2635,
     "labour and social": 8,
@@ -608,13 +613,13 @@
    },
    "trial": {
     "first instance": 67223,
-    "lower": 78360
+    "lower": 78361
    }
   },
   "trial_split": {
    "first instance": {
-    "general": 36021,
-    "criminal": 9610,
+    "general": 36020,
+    "criminal": 9611,
     "family and juvenile": 4978,
     "civil": 4573,
     "labour and social": 3708,
@@ -629,7 +634,7 @@
     "constitutional and human rights": 6
    },
    "lower": {
-    "general": 56701,
+    "general": 56702,
     "customary and community": 15866,
     "civil": 2919,
     "criminal": 2635,
@@ -642,12 +647,12 @@
   "largest": {
    "tier": {
     "category": "trial",
-    "courts": 145583,
+    "courts": 145584,
     "share": 96.9
    },
    "level": {
     "category": "lower",
-    "courts": 78360,
+    "courts": 78361,
     "share": 52.2
    },
    "jurisdiction": {
@@ -657,7 +662,7 @@
    },
    "level_and_jurisdiction": {
     "category": "lower, general",
-    "courts": 56701,
+    "courts": 56702,
     "share": 37.7
    }
   },
@@ -725,7 +730,7 @@
     "lay": 4.9
    },
    "South America": {
-    "courts": 36981,
+    "courts": 36982,
     "trial": 97.5,
     "lower": 50.6,
     "first_general": 16.9,
@@ -1062,9 +1067,9 @@
     "country": "Paraguay"
    },
    "PE": {
-    "courts": 9171,
+    "courts": 9172,
     "trial": 99.5,
-    "lower": 73.4,
+    "lower": 73.5,
     "first_general": 5.1,
     "first_branch": 12.7,
     "first_specialised": 8.2,
@@ -1263,7 +1268,7 @@
      "lower": {
       "kinds": 392,
       "official": 157229,
-      "listed": 73706
+      "listed": 73707
      },
      "highest, state or province": {
       "kinds": 127,
@@ -1275,7 +1280,7 @@
      "general": {
       "kinds": 1344,
       "official": 86642,
-      "listed": 85826
+      "listed": 85827
      },
      "administrative": {
       "kinds": 229,
@@ -1369,7 +1374,7 @@
      "lower": {
       "kinds": 390,
       "official": 74147,
-      "listed": 73624
+      "listed": 73625
      },
      "highest, state or province": {
       "kinds": 127,
@@ -1381,7 +1386,7 @@
      "general": {
       "kinds": 1343,
       "official": 86560,
-      "listed": 85744
+      "listed": 85745
      },
      "administrative": {
       "kinds": 229,
@@ -1457,15 +1462,15 @@
    }
   },
   "classified": {
-   "rows": 136217,
+   "rows": 136277,
    "courts_by": {
-    "kind": 117251,
+    "kind": 117252,
     "type and name": 18804,
     "kind, by the row's name": 8670,
     "kind, set by hand": 5478
    },
    "courts_unclassified": 0,
-   "courts": 150203,
+   "courts": 150204,
    "kinds": 2721,
    "kinds_reviewed": 53,
    "kinds_grouping": 75
@@ -1477,8 +1482,8 @@
     "both": 104,
     "level": 117,
     "jurisdiction": 107,
-    "courts": 10166,
-    "courts_both": 10013,
+    "courts": 10167,
+    "courts_both": 10014,
     "fixed_since": 15
    },
    "held_out": {
@@ -1494,22 +1499,22 @@
   }
  },
  "seats": {
-  "seat_rows": 20337,
-  "seats_linked": 20275,
-  "courts_with_seats": 5644,
+  "seat_rows": 20394,
+  "seats_linked": 20332,
+  "courts_with_seats": 5693,
   "kinds_several_places": 578,
   "kinds_with_seat_model": 3125,
   "other_places_official": 22654,
-  "other_places_listed": 17646
+  "other_places_listed": 17680
  },
  "places": {
-  "stage 9 seats: official lists": 1333,
+  "stage 9 seats: official lists": 1390,
   "stage 9 seats: stage 8 search": 3811,
   "stage 9 seats: official pages": 494,
   "stage 9 seats: China's people's tribunals": 10593,
-  "address from an official list": 15098,
-  "building position from an official list": 16519,
-  "rows with a building position": 37038
+  "address from an official list": 15346,
+  "building position from an official list": 16625,
+  "rows with a building position": 37415
  },
  "seats_check": {
   "claims": 230,
