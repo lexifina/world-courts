@@ -1,18 +1,18 @@
 # World courts
 
-Every court sitting in 2026 and the places it sits, in 237 countries and territories: **150,229 courts**, each counted once as its country's law counts it, and 19,949 other places where they sit, each linked to its court. With the years each sat (1867-2026).
+Every court sitting in 2026 and the places it sits, in 237 countries and territories: **150,217 courts**, each counted once as its country's law counts it, and 20,265 other places where they sit, each linked to its court. With the years each sat (1867-2026).
 
-- **98.9 %** of the 103,476 courts with professional judges are listed (149 countries at 99.5 % or more), and 99.9 % of the 36,756 courts whose judges are not lawyers (justices of the peace, village and customary courts, set up by law).
-- **77.8 %** of the 22,654 other places that official lists give for courts sitting in several towns.
-- 127,645 rows have a position: 19,498 at the court's building from official lists, 25,982 more at a courthouse building in [`data/buildings_odbl.csv`](data/buildings_odbl.csv), the rest at the town.
+- **98.9 %** of the 103,476 courts with professional judges are listed (148 countries at 99.5 % or more), and 99.9 % of the 36,756 courts whose judges are not lawyers (justices of the peace, village and customary courts, set up by law).
+- **77.9 %** of the 22,654 other places that official lists give for courts sitting in several towns.
+- 128,449 rows have a position: 34,739 at the court's building from official lists, 22,849 more at a courthouse building in [`data/buildings_odbl.csv`](data/buildings_odbl.csv), the rest at the town.
 
 | Sitting in 2026 | Courts | of them with judges who are not lawyers |
 |---|---|---|
 | Highest courts of a country | 519 | 0 |
 | Highest courts of a state or province | 329 | 0 |
 | Appeal courts | 3,727 | 1 |
-| First-instance courts | 67,239 | 161 |
-| Lower courts (justices of the peace, magistrates', municipal, police, village and customary courts) | 78,369 | 36,189 |
+| First-instance courts | 67,229 | 161 |
+| Lower courts (justices of the peace, magistrates', municipal, police, village and customary courts) | 78,367 | 36,189 |
 | International courts | 46 | 0 |
 
 ## Files
@@ -20,7 +20,7 @@ Every court sitting in 2026 and the places it sits, in 237 countries and territo
 - [`data/courts.csv`](data/courts.csv), and the same rows per country in [`data/countries/`](data/countries); [`data/courts.geojson`](data/courts.geojson) for maps.
 - [`data/kinds.csv`](data/kinds.csv): each country's kinds of court, the official count of each with its source, how many are listed, and the places each sits.
 - [`data/coverage.csv`](data/coverage.csv): the same per country. [`data/removed.csv`](data/removed.csv): rows taken out, and why.
-- [`data/buildings_odbl.csv`](data/buildings_odbl.csv): the courthouse building of 25,982 rows we place at their town (join on `id`; `how` says whether the courthouse carries the court's name or is the town's only known courthouse), from endomorphosis/world_courts. **ODbL 1.0**, unlike the rest.
+- [`data/buildings_odbl.csv`](data/buildings_odbl.csv): the courthouse building of 22,849 rows we place at their town (join on `id`; `how` says whether the courthouse carries the court's name or is the town's only known courthouse), from endomorphosis/world_courts. **ODbL 1.0**, unlike the rest.
 
 | Column | |
 |---|---|
@@ -41,11 +41,11 @@ Every court sitting in 2026 and the places it sits, in 237 countries and territo
 | Source | Rows |
 |---|---|
 | Court sweep: courts compiled without a source page, kept when confirmed twice or by local checks | 43,019 |
-| Official lists, directories, datasets and statutes | 36,842 |
-| Seat tables without a source page, added only up to each kind's official count | 21,369 |
+| Official lists, directories, datasets and statutes | 37,617 |
+| Seat tables without a source page, added only up to each kind's official count | 21,301 |
 | Wikidata and court-system sources | 20,650 |
 | China's National People's Tribunal Information Network (Supreme People's Court) | 10,580 |
-| Official pages found by search | 6,443 |
+| Official pages found by search | 6,441 |
 | Case-law collections | 708 |
 | Other (OpenStreetMap, PacLII, seats taken from a court name) | 229 |
 
@@ -57,7 +57,7 @@ Each kind of court is held against its official count, from the judiciary's page
 
 | | Official count | Listed | |
 |---|---|---|---|
-| Courts with professional judges (lawyers) | 103,476 | 102,351 | 98.9 % |
+| Courts with professional judges (lawyers) | 103,476 | 102,339 | 98.9 % |
 | Courts with judges who are not lawyers | 36,756 | 36,710 | 99.9 % |
 
 Courts with judges who are not lawyers are **official courts**: each is part of its country's court system, created by statute and given its powers by the legislature, like any other court. Most are justices of the peace and village or customary courts, whose judges are lay members of the community. Uganda's some 83,000 local council courts (Local Council Courts Act 2006) are left out of the count: no list names them. The largest:
@@ -84,12 +84,12 @@ A **court** is one court in law. A **place** is a town or building where a court
 
 | | |
 |---|---|
-| Courts sitting in 2026 (the sum of `courts_here`) | 150,229 |
-| Rows for courts | 114,854, of which 6,488 stand for 41,856 courts |
-| Other places where courts sit (`seat` rows) | 19,949 |
-| Other places the official lists give | 22,654, of which 77.8 % are listed |
+| Courts sitting in 2026 (the sum of `courts_here`) | 150,217 |
+| Rows for courts | 115,243, of which 6,418 stand for 41,385 courts |
+| Other places where courts sit (`seat` rows) | 20,265 |
+| Other places the official lists give | 22,654, of which 77.9 % are listed |
 
-Largest gaps in other places: United States (1,694 of 3,164), South Africa (16 of 765), Canada (541 of 1,224), Australia (655 of 1,045), Nigeria (79 of 415).
+Largest gaps in other places: United States (1,699 of 3,164), South Africa (16 of 765), Canada (541 of 1,224), Australia (656 of 1,045), Nigeria (79 of 415).
 
 ## Taxonomy
 
