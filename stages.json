@@ -52,6 +52,6 @@
  {
   "title": "Courts from official lists, one row each",
   "date": "30 Nov 2026",
-  "text": "Official court lists read whole and matched to our courts, from Bangladesh, United States, Colombia, Brazil, Spain, Peru, Argentina, South Africa, Japan, Italy, India, Tanzania and 76 more countries. 5,343 courts that were counted inside group rows now each have their own row with the address the list gives (599 group rows replaced entirely). 10,362 more courts and seats have the position of their building and 8,649 more an address; 515 more places where a court sits. Courts with judges who are not lawyers are no longer given their town's only courthouse from OpenStreetMap, since they sit in town halls and council offices (buildings_odbl.csv: 22,849 rows)."
+  "text": "Official court lists read whole and matched to our courts, from United States, Bangladesh, Colombia, Brazil, Spain, Peru, Argentina, South Africa, Japan, France, India, Italy and 165 more countries. 5,802 courts that were counted inside group rows now each have their own row with the address the list gives (638 group rows replaced entirely). 11,020 more courts and seats have the position of their building and 10,780 more an address; 587 more places where a court sits. Courts with judges who are not lawyers are no longer given their town's only courthouse from OpenStreetMap, since they sit in town halls and council offices (buildings_odbl.csv: 22,236 rows)."
  }
 ]

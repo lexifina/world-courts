@@ -1,37 +1,37 @@
 {
- "rows": 140545,
- "rows_sitting": 135739,
- "courts_sitting": 150217,
+ "rows": 141023,
+ "rows_sitting": 136217,
+ "courts_sitting": 150203,
  "tiers": {
   "highest": 894,
-  "appeal": 3727,
-  "trial": 145596
+  "appeal": 3726,
+  "trial": 145583
  },
  "continents": {
-  "North America": 29498,
+  "North America": 29497,
   "International": 46,
   "Europe": 26101,
-  "South America": 36992,
-  "Africa": 19635,
+  "South America": 36981,
+  "Africa": 19633,
   "Oceania": 2117,
   "Asia": 35828
  },
  "judges": {
-  "professional": 110498,
-  "lay or community": 36351,
+  "professional": 110485,
+  "lay or community": 36350,
   "": 3368
  },
  "row_types": {
-  "court": 104730,
-  "courts": 6418,
-  "seat": 20292,
+  "court": 105175,
+  "courts": 6379,
+  "seat": 20364,
   "courthouse": 233,
   "numbered": 8872
  },
  "sources": {
   "list compiled from Wikidata and court-system sources": 20650,
   "court sweep: compiled list without a source page, confirmed twice or by local checks": 43019,
-  "seat table without a source page, checked against the official count": 21301,
+  "seat table without a source page, checked against the official count": 21263,
   "official count, one court per county, district, state or province (GeoNames seats)": 624,
   "the seat of a court whose other towns are listed (no source page)": 208,
   "search of official pages: courts named": 1409,
@@ -39,17 +39,18 @@
   "search of official pages: places of sitting": 3781,
   "official (American Samoa Code Title 3, via PacLII)": 2,
   "official (US Department of Justice country page; American Samoa Code Title 3)": 1,
-  "official list: scba.gov.ar": 403,
-  "official list: guia.justicialarioja.gob.ar": 9,
+  "official list: scba.gov.ar": 361,
+  "official list: guia.justicialarioja.gob.ar": 8,
   "OpenStreetMap courthouse": 16,
   "official list: jusformosa.gob.ar": 10,
+  "official list: wms.ign.gob.ar": 96,
   "official list: jussantiago.gov.ar": 7,
   "official directory (CC-BY-4.0), via justicedao ipfs_world_courts": 503,
-  "official list: datos.jus.gob.ar (CC BY 4.0)": 86,
-  "official list: juscatamarca.gob.ar": 25,
-  "official list: jusmisiones.gov.ar": 46,
+  "official list: datos.jus.gob.ar (CC BY 4.0)": 84,
+  "official list: juscatamarca.gob.ar": 20,
+  "official list: jusmisiones.gov.ar": 37,
   "official list: jusentrerios.gov.ar": 14,
-  "official list: juschubut.gov.ar": 15,
+  "official list: juschubut.gov.ar": 14,
   "official list: pjn.gov.ar": 8,
   "official list: justiciajujuy.gov.ar": 19,
   "official list: justiciacordoba.gob.ar": 1,
@@ -67,24 +68,26 @@
   "official page: drugcourt.nsw.gov.au": 2,
   "official list: localcourt.nsw.gov.au": 5,
   "official page: localcourt.nt.gov.au": 35,
-  "official list: localcourt.nt.gov.au": 1,
   "official page: courts.sa.gov.au": 7,
   "official list: courts.sa.gov.au": 1,
   "official dataset: Court Locations (Victoria), DataVic (CC BY)": 52,
   "official list: mcv.vic.gov.au": 4,
+  "official list: opendata.maps.vic.gov.au": 1,
   "official page: vcat.vic.gov.au (read through a web search)": 6,
   "official page: wa.gov.au (read through a web search)": 3,
   "official page: courts.sa.gov.au (read through a web search)": 10,
   "official page: localcourt.nt.gov.au (read through a web search)": 35,
+  "official list: justiz.gv.at": 34,
+  "official list: bfg.gv.at": 1,
   "official list: Bangladesh National Portal, union parishad offices (Village Courts Act 2006, s. 5: a village court in each union)": 4554,
   "official directory: EU e-Justice European Court Database": 198,
   "official page: rechtbanken-tribunaux.be (read through a web search)": 3,
-  "official list: tribunalagroambiental.bo": 8,
-  "official list: tsj.organojudicial.gob.bo": 36,
-  "official list: tdjlapaz.organojudicial.gob.bo": 140,
+  "official list: tribunalagroambiental.bo": 17,
+  "official list: tsj.organojudicial.gob.bo": 47,
+  "official list: tdjlapaz.organojudicial.gob.bo": 68,
   "official list: tdj.santacruz.organojudicial.gob.bo": 1,
   "official page: pravosudje.ba (read through a web search)": 2,
-  "official list: mpm.cnj.jus.br": 230,
+  "official list: mpm.cnj.jus.br": 245,
   "the court its seats belong to (seat from its name, GeoNames)": 4,
   "official (BIOT Administration, Courts Ordinance 1983); BAILII judgments headed London": 1,
   "official (BIOT Administration, Courts Ordinance 1983)": 2,
@@ -93,7 +96,7 @@
   "official page: courts.ns.ca (read through a web search)": 22,
   "official page: yukoncourts.ca (read through a web search)": 4,
   "official page: yukoncourts.ca": 4,
-  "official list: ontario.ca": 2,
+  "official list: ontario.ca": 1,
   "official page: courtsnb-coursnb.ca (read through a web search)": 15,
   "official directory: DataBC Court Locations (Open Government Licence - British Columbia)": 16,
   "official directory: Manitoba Courts, Provincial Court locations": 8,
@@ -112,18 +115,22 @@
   "official list: tsp.gob.cu": 1,
   "official page: tsp.gob.cu": 1,
   "official (Staatsblad 2010, 335)": 2,
+  "official list: rpp-opendata.egon.gov.cz (CC0)": 10,
   "official page: retsinformation.dk (read through a web search)": 3,
   "official page: dominica.gov.dm (read through a web search)": 2,
-  "official list: moj.gov.eg": 30,
-  "search of official pages: named list checked against the official count": 757,
+  "official list: moj.gov.eg": 31,
+  "search of official pages: named list checked against the official count": 756,
   "case-law collection (decisions on record)": 708,
+  "official list: api.palvelutietovaranto.suomi.fi": 3,
   "official directory: Annuaire de l'administration, Service-Public.gouv.fr / DILA (Licence Ouverte 2.0)": 56,
   "official dataset: Ministère de la Justice, données géocodées des structures de la justice, data.gouv.fr (Licence Ouverte 2.0)": 7,
   "official directory (etalab-2.0 (Licence Ouverte 2.0 / Open Licence 2.0)), via justicedao ipfs_world_courts": 14,
   "official directory (facts-only (court name and postal address) from the official Justizportal des Bundes und der Länder court directory, archived copy), via justicedao ipfs_world_courts": 1,
   "official dataset: Bayerisches Staatsministerium der Justiz, Verwaltungsatlas WFS (CC BY 4.0)": 1,
+  "official list: judicial.gov.gh": 5,
   "reference list: Free Law Project courts-db (BSD-2-Clause)": 790,
   "official list: cscca.gouv.ht": 9,
+  "official list: island.is": 1,
   "official list: cestat.gov.in": 2,
   "official list: cgat.gov.in": 3,
   "official list: drt.gov.in": 10,
@@ -131,6 +138,7 @@
   "official list: ballari.dcourts.gov.in": 1,
   "official list: barwani.dcourts.gov.in": 1,
   "official list: ramanagara.dcourts.gov.in": 1,
+  "official list: bengaluru.dcourts.gov.in": 1,
   "official list: bidar.dcourts.gov.in": 1,
   "official list: bokaro.dcourts.gov.in": 1,
   "official list: chamba.dcourts.gov.in": 2,
@@ -166,10 +174,16 @@
   "official list: giustizia.it": 3,
   "official list: parishcourt.gov.jm": 3,
   "official page: cad.gov.jm (read through a web search)": 4,
+  "official list: courts.je": 4,
+  "official list: judiciary.go.ke": 1,
   "official page: judiciary.go.ke": 1,
   "official report: Judiciary of Kenya, State of the Judiciary and Administration of Justice Report 2024/25": 4,
   "official list: justice.gov.lb": 15,
-  "official list: tfja.gob.mx": 30,
+  "official list: judiciary.gov.lr": 5,
+  "official list: webmap.gis.gov.mo": 1,
+  "official list: supremecourt.govmu.org": 1,
+  "official list: cours-appel.justice.fr (Licence Ouverte (Ministère de la Justice)": 1,
+  "official list: tfja.gob.mx": 33,
   "official list: poderjudicial-gto.gob.mx": 2,
   "official list: cjj.gob.mx": 1,
   "official page: instante.justice.md (read through a web search)": 1,
@@ -177,6 +191,7 @@
   "official notice: Namibia Government Gazette, Government Notice 22 of 1994 (places of magistrates' courts), as amended 1999": 31,
   "official list: labourcourt.gov.np": 1,
   "official page: zoek.officielebekendmakingen.nl": 2,
+  "official list: justice.govt.nz": 2,
   "official directory: New Zealand Ministry of Justice court finder (CC BY 4.0)": 16,
   "official page: maorilandcourt.govt.nz (read through a web search)": 12,
   "official list: fctcca.gov.ng": 4,
@@ -213,8 +228,8 @@
   "official (Niue Government Gazette 04/2026; Niue Act 1966 on PacLII)": 1,
   "PacLII (Pacific legal information institute) court page": 1,
   "official (CNMI Judiciary)": 4,
-  "official list: nmijudiciary.gov": 1,
   "official (US District Court for the NMI)": 1,
+  "official list: data.brreg.no": 1,
   "official page: casemate.pk": 7,
   "official list: sacgb.gov.pk": 1,
   "official list: bhc.gov.pk": 2,
@@ -225,14 +240,17 @@
   "official page: pngjudiciary.gov.pg": 3,
   "official list: pngjudiciary.gov.pg": 7,
   "official list: magisterialservices.gov.pg": 1,
-  "official list: gob.pe": 119,
+  "official list: pj.gov.py": 265,
+  "official list: gob.pe": 83,
   "official list: apps.pj.gob.pe": 1746,
-  "official list: pj.gob.pe": 1,
   "official directory (Art. 4 Polish Copyright Act (official material)), via justicedao ipfs_world_courts": 2,
   "official dataset: Ministerstwo Sprawiedliwości, lista sądów powszechnych, dane.gov.pl (CC0)": 1,
   "statute: Decreto-Lei 49/2014 maps (juízos and seats), as republished by Decreto-Lei 38/2019 and Decreto-Lei 174/2019": 207,
   "official dataset: Ministério da Justiça, Justiça no mapa, dados.gov.pt (CC BY 4.0)": 7,
+  "official list: apiestatisticas.justica.gov.pt (CC BY 4.0)": 1,
   "official dataset: HIFLD / USGS Courthouses (US government work, public domain)": 74,
+  "official list: poderjudicial.pr": 1,
+  "official list: carto.nationalmap.gov (public domain)": 13,
   "official list: avia1.mirsud.tatarstan.ru": 1,
   "official list: n-savin10.mirsud.tatarstan.ru": 1,
   "official list: n-savin11.mirsud.tatarstan.ru": 1,
@@ -253,19 +271,25 @@
   "official (St Helena Government, Magistrates' Court (Tristan da Cunha) Ordinance 2019)": 1,
   "official (St Helena Government, Courts (Appeals and Rules) Ordinance; 2009 Constitution Order Part 6)": 1,
   "official page: vk.sud.rs": 8,
-  "official list: justice.gov.za": 154,
+  "official list: judiciary.sc": 2,
+  "official list: gov.si": 2,
+  "official list: judiciary.org.za": 1,
+  "official list: cogta.mpg.gov.za": 12,
+  "official list: gov.za (public domain)": 7,
+  "official list: justice.gov.za": 150,
   "official dataset: Department of Planning, Monitoring and Evaluation GIS, courts (DoJ 2021)": 119,
   "official dataset: Western Cape Government GIS, national facilities: courts": 2,
-  "official list: gov.za (public domain)": 2,
   "official directory (ES-datos.gob.es-reutilizacion (condiciones generales; attribution required)), via justicedao ipfs_world_courts": 11,
   "official list: analisi.transparenciacatalunya.cat (CC BY 4.0)": 1,
   "statute: one court per municipality (GeoNames municipalities)": 7690,
   "official list: opendata.euskadi.eus (CC BY 4.0)": 2,
+  "official list: rechtspraak.sr": 1,
   "official page: riksdagen.se": 12,
   "official page: riksdagen.se (read through a web search)": 4,
-  "official list: jmap.judiciary.go.tz": 28,
+  "official list: jmap.judiciary.go.tz": 30,
   "official directory: Judiciary of Tanzania, court map (JMAP)": 106,
   "official list: judiciaryzanzibar.go.tz": 1,
+  "official list: tribunais.tl": 1,
   "official list: ttlawcourts.org": 1,
   "official list: ankarabam.adalet.gov.tr": 1,
   "official list: bursa.adalet.gov.tr": 2,
@@ -291,7 +315,6 @@
   "official list: unye.adalet.gov.tr": 1,
   "official list: konyabim.adalet.gov.tr": 1,
   "official list: inegol.adalet.gov.tr": 1,
-  "official list: sanliurfa.adalet.gov.tr": 1,
   "official (UK legislation: Turks and Caicos Islands Constitution Order 2006, Part VI; Attorney General's Chambers speeches)": 2,
   "official tourism site of the territory (government-run); structure confirmed by the AG's Chambers pages": 2,
   "statutory instrument: Uganda Magisterial Areas Instrument 2017": 110,
@@ -299,7 +322,7 @@
   "official directory (see source terms), via justicedao ipfs_world_courts": 25,
   "official page: legislation.gov.uk": 15,
   "official page: gov.uk": 15,
-  "official list: find-court-tribunal.service.gov.uk (Open Government Licence v3.0 (HMCTS)": 2,
+  "official list: find-court-tribunal.service.gov.uk (Open Government Licence v3.0 (HMCTS)": 1,
   "official page: legislature.idaho.gov (read through a web search)": 5,
   "official page: courts.ca.gov (read through a web search)": 6,
   "official (Washington Courts, tribal court directory)": 4,
@@ -307,43 +330,49 @@
   "official page: kcoj.info": 2,
   "official page: kycourts.gov (read through a web search)": 2,
   "reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org)": 323,
-  "official list: courts.oregon.gov": 9,
-  "official list: courts.wa.gov (public domain)": 1,
+  "official list: courts.wa.gov (public domain)": 24,
   "official page: uscode.house.gov (read through a web search)": 12,
-  "official list: in.gov (public domain)": 1,
+  "official list: card.txcourts.gov (public domain)": 42,
   "BIA Courts of Indian Offenses list; reference list: Tribal Law and Policy Institute, Tribal Court Clearinghouse (tribal-institute.org)": 17,
   "official list: maineprobate.net": 11,
-  "official list: services1.arcgis.com (public domain)": 10,
+  "official list: card.txcourts.gov": 12,
+  "official list: services1.arcgis.com (public domain)": 8,
+  "official list: vacourts.gov": 4,
+  "official list: services.arcgis.com": 5,
   "official page: ww2.nycourts.gov (read through a web search)": 2,
-  "official list: coloradojudicial.gov": 2,
   "official list: services5.arcgis.com (public domain)": 3,
   "official list: public.gis.lacounty.gov": 2,
+  "official list: services1.arcgis.com": 3,
   "official list: courts.mt.gov": 1,
   "official page: courts.mt.gov": 3,
   "official page: njcourts.gov (read through a web search)": 1,
   "official list: courts.maine.gov": 1,
-  "official list: carto.nationalmap.gov (public domain)": 2,
-  "official list: denvercountycourt.org": 1,
+  "official list: ujs.sd.gov": 1,
+  "official list: internal.open.piercecountywa.gov (public domain)": 1,
   "official page: uscourts.gov (read through a web search)": 1,
   "statute: 28 U.S.C. chapter 5, places of holding court": 356,
   "official list: United States Tax Court places of trial (US government work)": 43,
   "official page: ustaxcourt.gov (read through a web search)": 7,
+  "official list: coloradojudicial.gov": 1,
+  "official list: yorkcountymaine.gov": 1,
   "official list: vicourts.org": 1,
-  "official list: tapchitoaan.vn": 1,
+  "official list: poderjudicial.gub.uy": 93,
+  "official list: tapchitoaan.vn": 12,
   "official (Morocco news agency MAP, opening of judicial year 2025; Ministry of Justice carte judiciaire)": 1,
-  "official (Morocco news agency MAP; Ministry of Justice decree creating the court)": 1
+  "official (Morocco news agency MAP; Ministry of Justice decree creating the court)": 1,
+  "official list: jsc.org.zw:8222": 2
  },
  "countries": 237,
- "removed": 6392,
+ "removed": 6452,
  "professional": {
   "official": 103476,
-  "listed": 102339
+  "listed": 102338
  },
  "community": {
   "official": 119838,
-  "listed": 36792,
+  "listed": 36791,
   "official_without_UG": 36756,
-  "listed_without_UG": 36710
+  "listed_without_UG": 36709
  },
  "bins": {
   "99.5 % or more": 148,
@@ -468,26 +497,26 @@
   "levels": {
    "highest": 519,
    "highest, state or province": 329,
-   "appeal": 3727,
-   "first instance": 67229,
-   "lower": 78367,
+   "appeal": 3726,
+   "first instance": 67223,
+   "lower": 78360,
    "international": 46
   },
   "jurisdictions": {
-   "general": 95754,
-   "civil": 7653,
-   "criminal": 12389,
+   "general": 95757,
+   "civil": 7640,
+   "criminal": 12396,
    "constitutional and human rights": 147,
-   "administrative": 2116,
+   "administrative": 2114,
    "tax": 299,
    "labour and social": 3858,
    "commercial": 936,
-   "family and juvenile": 5247,
+   "family and juvenile": 5239,
    "military": 812,
    "religious": 1604,
    "customary and community": 15918,
    "electoral": 303,
-   "several specialised": 2402,
+   "several specialised": 2401,
    "other": 779,
    "unclassified": 0
   },
@@ -519,8 +548,8 @@
     "other": 1
    },
    "appeal": {
-    "general": 2526,
-    "civil": 147,
+    "general": 2525,
+    "civil": 148,
     "criminal": 140,
     "constitutional and human rights": 4,
     "administrative": 218,
@@ -532,19 +561,19 @@
     "religious": 71,
     "customary and community": 48,
     "electoral": 54,
-    "several specialised": 13,
+    "several specialised": 12,
     "other": 49
    },
    "first instance": {
-    "general": 36025,
-    "civil": 4574,
-    "criminal": 9603,
+    "general": 36021,
+    "civil": 4573,
+    "criminal": 9610,
     "constitutional and human rights": 6,
-    "administrative": 1787,
+    "administrative": 1785,
     "tax": 220,
     "labour and social": 3708,
     "commercial": 850,
-    "family and juvenile": 4984,
+    "family and juvenile": 4978,
     "military": 696,
     "religious": 1514,
     "electoral": 205,
@@ -552,11 +581,11 @@
     "other": 668
    },
    "lower": {
-    "general": 56693,
-    "civil": 2932,
+    "general": 56701,
+    "civil": 2919,
     "criminal": 2635,
     "labour and social": 8,
-    "family and juvenile": 195,
+    "family and juvenile": 193,
     "customary and community": 15866,
     "other": 38
    },
@@ -575,22 +604,22 @@
     "international": 46
    },
    "appeal": {
-    "appeal": 3727
+    "appeal": 3726
    },
    "trial": {
-    "first instance": 67229,
-    "lower": 78367
+    "first instance": 67223,
+    "lower": 78360
    }
   },
   "trial_split": {
    "first instance": {
-    "general": 36025,
-    "criminal": 9603,
-    "family and juvenile": 4984,
-    "civil": 4574,
+    "general": 36021,
+    "criminal": 9610,
+    "family and juvenile": 4978,
+    "civil": 4573,
     "labour and social": 3708,
     "several specialised": 2389,
-    "administrative": 1787,
+    "administrative": 1785,
     "religious": 1514,
     "commercial": 850,
     "military": 696,
@@ -600,11 +629,11 @@
     "constitutional and human rights": 6
    },
    "lower": {
-    "general": 56693,
+    "general": 56701,
     "customary and community": 15866,
-    "civil": 2932,
+    "civil": 2919,
     "criminal": 2635,
-    "family and juvenile": 195,
+    "family and juvenile": 193,
     "other": 38,
     "labour and social": 8
    },
@@ -613,22 +642,22 @@
   "largest": {
    "tier": {
     "category": "trial",
-    "courts": 145596,
+    "courts": 145583,
     "share": 96.9
    },
    "level": {
     "category": "lower",
-    "courts": 78367,
+    "courts": 78360,
     "share": 52.2
    },
    "jurisdiction": {
     "category": "general",
-    "courts": 95754,
-    "share": 63.7
+    "courts": 95757,
+    "share": 63.8
    },
    "level_and_jurisdiction": {
     "category": "lower, general",
-    "courts": 56693,
+    "courts": 56701,
     "share": 37.7
    }
   },
@@ -663,7 +692,7 @@
     "lay": 30.1
    },
    "Africa": {
-    "courts": 19635,
+    "courts": 19633,
     "trial": 96.8,
     "lower": 70.8,
     "first_general": 17.0,
@@ -685,7 +714,7 @@
     "lay": 80.6
    },
    "North America": {
-    "courts": 29498,
+    "courts": 29497,
     "trial": 95.9,
     "lower": 59.1,
     "first_general": 28.1,
@@ -696,12 +725,12 @@
     "lay": 4.9
    },
    "South America": {
-    "courts": 36992,
+    "courts": 36981,
     "trial": 97.5,
     "lower": 50.6,
     "first_general": 16.9,
-    "first_branch": 14.4,
-    "first_specialised": 15.6,
+    "first_branch": 14.5,
+    "first_specialised": 15.5,
     "customary": 0.0,
     "religious": 0.0,
     "lay": 32.7
@@ -709,15 +738,15 @@
   },
   "countries": {
    "AR": {
-    "courts": 5072,
+    "courts": 5060,
     "trial": 94.6,
     "lower": 38.2,
     "first_general": 9.5,
     "first_branch": 28.7,
-    "first_specialised": 18.2,
+    "first_specialised": 18.1,
     "customary": 0.0,
     "religious": 0.0,
-    "lay": 9.3,
+    "lay": 9.4,
     "country": "Argentina"
    },
    "BD": {
@@ -733,15 +762,15 @@
     "country": "Bangladesh"
    },
    "BO": {
-    "courts": 913,
+    "courts": 923,
     "trial": 97.4,
-    "lower": 30.3,
+    "lower": 30.0,
     "first_general": 1.5,
-    "first_branch": 48.5,
-    "first_specialised": 17.0,
+    "first_branch": 49.1,
+    "first_specialised": 16.8,
     "customary": 0.0,
     "religious": 0.0,
-    "lay": 30.6,
+    "lay": 30.2,
     "country": "Bolivia"
    },
    "BR": {
@@ -1021,10 +1050,10 @@
     "country": "Papua New Guinea"
    },
    "PY": {
-    "courts": 827,
+    "courts": 819,
     "trial": 90.6,
-    "lower": 37.5,
-    "first_general": 50.9,
+    "lower": 37.4,
+    "first_general": 51.0,
     "first_branch": 0.0,
     "first_specialised": 2.2,
     "customary": 0.0,
@@ -1033,9 +1062,9 @@
     "country": "Paraguay"
    },
    "PE": {
-    "courts": 9172,
+    "courts": 9171,
     "trial": 99.5,
-    "lower": 73.5,
+    "lower": 73.4,
     "first_general": 5.1,
     "first_branch": 12.7,
     "first_specialised": 8.2,
@@ -1153,7 +1182,7 @@
     "country": "Ukraine"
    },
    "US": {
-    "courts": 20670,
+    "courts": 20669,
     "trial": 98.9,
     "lower": 65.7,
     "first_general": 26.0,
@@ -1224,17 +1253,17 @@
      "appeal": {
       "kinds": 657,
       "official": 4298,
-      "listed": 4128
+      "listed": 4127
      },
      "first instance": {
       "kinds": 1473,
       "official": 61104,
-      "listed": 60650
+      "listed": 60654
      },
      "lower": {
       "kinds": 392,
       "official": 157229,
-      "listed": 73711
+      "listed": 73706
      },
      "highest, state or province": {
       "kinds": 127,
@@ -1271,7 +1300,7 @@
      "criminal": {
       "kinds": 247,
       "official": 11164,
-      "listed": 11110
+      "listed": 11108
      },
      "other": {
       "kinds": 137,
@@ -1330,17 +1359,17 @@
      "appeal": {
       "kinds": 657,
       "official": 4298,
-      "listed": 4128
+      "listed": 4127
      },
      "first instance": {
       "kinds": 1473,
       "official": 61104,
-      "listed": 60650
+      "listed": 60654
      },
      "lower": {
       "kinds": 390,
       "official": 74147,
-      "listed": 73629
+      "listed": 73624
      },
      "highest, state or province": {
       "kinds": 127,
@@ -1377,7 +1406,7 @@
      "criminal": {
       "kinds": 247,
       "official": 11164,
-      "listed": 11110
+      "listed": 11108
      },
      "other": {
       "kinds": 137,
@@ -1428,15 +1457,15 @@
    }
   },
   "classified": {
-   "rows": 135739,
+   "rows": 136217,
    "courts_by": {
-    "kind": 117271,
+    "kind": 117251,
     "type and name": 18804,
-    "kind, by the row's name": 8671,
-    "kind, set by hand": 5471
+    "kind, by the row's name": 8670,
+    "kind, set by hand": 5478
    },
    "courts_unclassified": 0,
-   "courts": 150217,
+   "courts": 150203,
    "kinds": 2721,
    "kinds_reviewed": 53,
    "kinds_grouping": 75
@@ -1448,8 +1477,8 @@
     "both": 104,
     "level": 117,
     "jurisdiction": 107,
-    "courts": 10167,
-    "courts_both": 10014,
+    "courts": 10166,
+    "courts_both": 10013,
     "fixed_since": 15
    },
    "held_out": {
@@ -1465,22 +1494,22 @@
   }
  },
  "seats": {
-  "seat_rows": 20265,
-  "seats_linked": 20203,
-  "courts_with_seats": 5556,
+  "seat_rows": 20337,
+  "seats_linked": 20275,
+  "courts_with_seats": 5644,
   "kinds_several_places": 578,
   "kinds_with_seat_model": 3125,
   "other_places_official": 22654,
-  "other_places_listed": 17639
+  "other_places_listed": 17646
  },
  "places": {
-  "stage 9 seats: official lists": 1254,
+  "stage 9 seats: official lists": 1333,
   "stage 9 seats: stage 8 search": 3811,
   "stage 9 seats: official pages": 494,
   "stage 9 seats: China's people's tribunals": 10593,
-  "address from an official list": 12967,
-  "building position from an official list": 15861,
-  "rows with a building position": 34745
+  "address from an official list": 15098,
+  "building position from an official list": 16519,
+  "rows with a building position": 37038
  },
  "seats_check": {
   "claims": 230,
