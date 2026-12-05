@@ -62,6 +62,6 @@
  {
   "title": "Every court at its building, or the reason it is not",
   "date": "5 Dec 2026",
-  "text": "data/building_gaps.csv gives, for courts or groups of courts still without a building (55,855 presences so far; the rest are still being searched), why no open source gives one: lay courts listed only as a group, courts counted officially but in no list, towns or villages not in GeoNames, China and Russia (building positions only in sources whose terms forbid reuse), judiciaries that publish no addresses, and courts whose address was searched for and not found or does not resolve to a building."
+  "text": "More courts at their building, and for the rest the reason there is none. 567 courts are placed in the courthouse the other numbered courts of their name, or of their kind, already use in their town. data/building_gaps.csv gives, for courts or groups of courts still without a building (55,836 presences so far; the rest are still being searched), why no open source gives one: lay courts listed only as a group, courts counted officially but in no list, towns or villages not in GeoNames, China and Russia (building positions only in sources whose terms forbid reuse), judiciaries that publish no addresses, and courts whose address was searched for and not found or does not resolve to a building."
  }
 ]
