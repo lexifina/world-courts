@@ -58,5 +58,10 @@
   "title": "Court buildings from open map data",
   "date": "1 Dec 2026",
   "text": "Courts we placed at their town now have their building from three open sources, each in its own file: 4,074 official addresses geocoded with national open geocoders (US Census Bureau geocoder 3,175, CartoCiudad, IGN/CNIG 666, Base Adresse Nationale 208, PDOK Locatieserver, Kadaster 25; data/buildings_geocoded.csv), 13,834 at a courthouse from Overture Maps places (data/buildings_overture.csv, CDLA-Permissive-2.0) and 30,986 at an OpenStreetMap courthouse (data/buildings_odbl.csv, ODbL). For 19,802 courts in towns with several courthouses, the court's own was picked by comparing names and addresses; elsewhere the courthouse carries the court's name or is the town's only one. Lay courts are placed only by name. 5,760 local courts that sit in their town hall (Spain's justices of the peace, US municipal, town and village courts, Philippine municipal trial courts, Mexican municipal courts and others) are placed at it, from CartoCiudad and Overture Maps."
+ },
+ {
+  "title": "Every court at its building, or the reason it is not",
+  "date": "5 Dec 2026",
+  "text": "data/building_gaps.csv gives, for courts or groups of courts still without a building (55,855 presences so far; the rest are still being searched), why no open source gives one: lay courts listed only as a group, courts counted officially but in no list, towns or villages not in GeoNames, China and Russia (building positions only in sources whose terms forbid reuse), judiciaries that publish no addresses, and courts whose address was searched for and not found or does not resolve to a building."
  }
 ]
