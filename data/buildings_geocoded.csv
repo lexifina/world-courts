@@ -1,31 +1,16 @@
 id,latitude,longitude,how,source
 france/cour-de-cassation/caselaw#cour-de-cassation,48.856656,2.344612,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#cour-d-appel-d-aix-en-provence,43.527993,5.451034,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-france/cours-d-appel/caselaw#cour-d-appel-de-chambery,45.568082,5.919192,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#cour-d-appel-de-douai,50.369144,3.078145,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#cour-d-appel-de-metz,49.116845,6.171141,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#cour-d-appel-d-orleans,47.904772,1.905686,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-france/cours-d-appel/caselaw#cour-d-appel-de-rennes,48.111923,-1.677812,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtaixenprovence,43.527993,5.451034,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtangouleme,45.649394,0.154162,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtauxerre,47.798159,3.568273,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtbobigny,48.909071,2.449687,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtchambery,45.568082,5.919192,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtdouai,50.370456,3.078406,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtdraguignan,43.537192,6.465585,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtgap,44.557993,6.077445,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtlaon,49.564834,3.625127,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtlepuyenvelay,45.041793,3.883267,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtlonslesaunier,46.673485,5.556514,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtmetz,49.116845,6.171141,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtmontauban,44.016768,1.353604,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtorleans,47.904772,1.905686,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtperpignan,42.69821,2.892329,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtpoitiers,46.583004,0.342025,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtprivas,44.734583,4.600252,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtrennes,48.111923,-1.677812,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourtsaintes,45.747572,-0.634221,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-assizecourttulle,45.264538,1.769376,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-assizecourtevrycourcouronnes,48.629781,2.430881,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#conseil-de-prud-hommes-d-agen,44.200582,0.6183,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#conseil-de-prud-hommes-d-auxerre,47.79833,3.569273,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
@@ -35,33 +20,23 @@ france/cours-d-appel/caselaw#conseil-de-prud-hommes-de-montargis,47.998832,2.730
 france/cours-d-appel/caselaw#conseil-de-prud-hommes-de-nevers,46.989852,3.159759,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#conseil-de-prud-hommes-de-nimes,43.84795,4.354631,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#conseil-de-prud-hommes-d-orleans,47.904772,1.905686,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-france/cours-d-appel/caselaw#conseil-de-prud-hommes-de-saint-quentin,49.848376,3.285883,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#conseil-de-prud-hommes-de-vannes,47.655787,-2.76204,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q125542618,47.656255,-2.761493,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtofamiensabbeville,50.103833,1.83723,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtofbesanconpontarlier,46.901086,6.353593,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtofbobigny,48.909071,2.449687,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtofbobignymontreuil,48.863738,2.444302,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtoforleans,47.904772,1.905686,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtofstrasbourgillkirchgraffen,48.529614,7.71094,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtangouleme,45.649394,0.154162,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtaurillacstflour,45.03317,3.090934,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtcastres,43.605773,2.23813,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtchambery,45.568082,5.919192,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtdouai,50.369432,3.078273,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtfoixstgirons,42.982702,1.143689,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtgonesse,48.987053,2.447738,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtlibourne,44.913805,-0.244657,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtmontargis,47.998832,2.730074,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtnimes,43.834927,4.359033,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtperpignan,42.69821,2.892329,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtpontoise,49.051931,2.100645,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtprivas,44.734775,4.601102,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtsaintgaudens,43.107817,0.721769,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourttoulon,43.12573,5.927659,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourttulle,45.265574,1.770556,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtvannes,47.656255,-2.761493,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-judicialcourtversailles,48.803833,2.13083,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-judicialcourtversaillesstgermainenlaye,48.89341,2.080521,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-juvenilecourtofpontoise,49.051931,2.100645,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-labourcourtbrivelagaillarde,45.157549,1.531401,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
@@ -75,11 +50,8 @@ court/fr/sweep-labourcourtvilleneuvesurlot,44.407564,0.705603,"the official addr
 court/fr/sweep-labourcourtevreux,49.025202,1.149696,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-proximitycourtabbeville,50.103833,1.83723,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-proximitycourtbressuire,46.839579,-0.489479,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-proximitycourtclamecy,47.459767,3.521116,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-proximitycourtmontreuilsurmer,50.46444,1.766577,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-proximitycourtsaintflour,45.03317,3.090934,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-proximitycourtsaintgirons,42.982702,1.143689,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-proximitycourtsarlatlacaneda,44.891227,1.215344,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-regionalchamberofaccountsofcentrevaldelo,47.902738,1.906166,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-regionalchamberofaccountsofgrandest,49.114654,6.169335,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-regionalchamberofaccountsofiledefrance,48.845498,2.613402,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
@@ -87,18 +59,13 @@ court/fr/Q113989760,49.025202,1.149696,"the official address, geocoded",Base Adr
 france/cours-d-appel/caselaw#tribunal-de-commerce-de-douai,50.371102,3.076503,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 france/cours-d-appel/caselaw#tribunal-de-commerce-de-versailles,48.802658,2.131058,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319780,48.754645,2.300112,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319968,48.433873,2.161231,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319952,50.722867,2.537787,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319783,44.012351,4.4219,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320114,47.023121,4.839309,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84320109,45.76004,5.689185,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319930,48.835267,2.239236,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320096,44.039889,1.107438,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84320090,47.059549,-0.881566,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319913,48.89862,2.255807,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319771,47.091271,5.487675,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320073,44.60763,2.031001,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319910,43.433405,6.735852,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319713,48.562819,-3.152168,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320058,47.699061,-0.075871,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320054,48.593695,6.491896,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
@@ -107,74 +74,45 @@ court/fr/Q84319813,44.099336,3.077832,"the official address, geocoded",Base Adre
 court/fr/Q84320039,48.541096,7.494428,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320028,45.609654,4.065375,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320017,43.460978,1.326176,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84320012,43.694043,5.501108,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319803,48.884419,2.237979,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320006,47.651013,-2.082476,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319993,46.388269,5.865884,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319986,48.635854,4.947218,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319973,49.702183,4.943931,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319703,48.260161,7.449344,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319956,44.407564,0.705603,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319687,48.743474,-0.019705,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319372,47.798159,3.568273,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319605,46.078106,6.405563,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319491,50.725078,1.612593,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319485,45.58675,5.277093,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319600,45.156693,1.532555,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-tribunaljudiciairedecaenvirenormandie,48.852133,-0.882436,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319593,44.054526,5.047062,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-tribunaljudiciairedechaumontstdizier,48.635854,4.947218,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319333,49.638005,-1.623446,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319580,49.417152,2.828451,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319468,43.709611,-1.051545,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319208,43.537192,6.465585,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319453,51.031153,2.375301,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319445,48.409349,2.704266,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319441,44.557993,6.077445,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319130,43.656777,6.928573,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319304,49.564834,3.625127,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319244,46.673485,5.556514,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-tribunaljudiciairedelonslesaunierstclaud,46.388269,5.865884,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319080,49.116845,6.171141,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319293,44.016768,1.353604,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-tribunaljudiciairedeneversclamecy,47.459767,3.521116,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-tribunaljudiciairedeniortbressuire,46.839579,-0.489479,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/sweep-tribunaljudiciairedepauoloronstemarie,43.192356,-0.607321,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319546,45.747572,-0.634221,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319151,49.108834,7.068297,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-tribunaljudiciairedesarregueminesstavold,49.107341,6.704667,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319398,46.369037,6.478831,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319649,49.249274,5.939175,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319391,45.5258,4.874086,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319386,45.041793,3.883267,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575312,45.76004,5.689185,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575320,49.089304,0.598227,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575345,45.586821,5.276805,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575381,45.568082,5.919192,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575395,49.640911,-1.625764,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575398,49.417928,2.829089,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575420,47.091271,5.487675,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575423,43.537192,6.465585,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575425,48.736259,1.363997,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575426,51.031376,2.375951,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575443,48.406622,2.701114,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575452,44.557993,6.077445,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575460,48.562819,-3.152168,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575458,46.170012,1.869123,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575589,48.989823,1.712823,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575626,44.099336,3.077832,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575642,44.016768,1.353604,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575826,43.107817,0.721769,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575856,45.747572,-0.634221,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575976,48.731328,2.450137,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575511,46.498761,-1.783441,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575195,50.103833,1.83723,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575215,45.673798,6.39157,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575225,44.123686,4.080337,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60575235,45.649394,0.154162,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575248,48.745994,-0.017731,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60575731,46.257514,5.657761,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q55475541,42.698593,9.442402,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577517,49.087561,0.59687,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577585,45.157549,1.531401,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577635,43.604929,2.239144,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
@@ -182,15 +120,12 @@ court/fr/Q60577685,45.567011,5.922778,"the official address, geocoded",Base Adre
 court/fr/Q60577727,49.637366,-1.624387,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577755,49.417928,2.829089,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577823,43.537192,6.465585,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60577830,51.031153,2.375301,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577904,43.434021,6.737314,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60577912,44.557993,6.077445,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577920,43.656777,6.928573,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578154,44.017084,1.35105,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578232,46.989245,3.159462,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578288,47.904772,1.905686,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578352,49.051931,2.100645,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q60578453,49.847593,3.285078,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578458,45.747954,-0.634401,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578466,49.702321,4.944001,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60578483,46.369037,6.478831,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
@@ -199,13 +134,10 @@ court/fr/Q60578517,49.249274,5.939175,"the official address, geocoded",Base Adre
 court/fr/Q60578531,47.656703,-2.761691,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577372,43.526753,5.450144,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q60577458,47.79833,3.569273,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319932,49.089304,0.598227,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84320078,48.736259,1.363997,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319811,46.152387,5.60726,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319749,48.836486,2.486347,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q81726965,44.123686,4.080337,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/sweep-tribunaljudiciairedebourgessaintamandmon,46.720845,2.505592,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
-court/fr/Q84319539,49.848376,3.285883,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/fr/Q84319183,48.740567,7.364958,"the official address, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
 court/nl/sweep-administrativejurisdictiondivisionofthec,52.081242,4.308472,"the official address, geocoded","PDOK Locatieserver, Kadaster (CC0)"
 netherlands/centrale-raad-van-beroep/caselaw,52.086214,5.116415,"the official address, geocoded","PDOK Locatieserver, Kadaster (CC0)"
@@ -8798,7 +8730,6 @@ court/us/dorchestercountyprobatecourt-b1cbe,33.181621,-80.562058,the courthouse 
 court/us/edmonsondistrictcourt-0e963,37.19316,-86.268939,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-edmundscountymagistratecourt,45.445827,-99.025637,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/emerycountyjusticecourt-51f81,39.243448,-111.027599,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
-court/us/eurekatownshipjusticecourt-2b29f,39.512591,-115.961011,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/fentresscountychancerycourt-ade45,36.417618,-84.927142,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/sweep-fentresscountycriminalcourt,36.417618,-84.927142,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/fentresscountygeneralsessionscourt-ae5f9,36.417618,-84.927142,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
@@ -8846,8 +8777,6 @@ court/us/hawkinscountygeneralsessionscourt-a253e,36.421264,-82.99365,the courtho
 court/us/sweep-hawkinscountyjuvenilecourt,36.421264,-82.99365,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/haywoodcountychancerycourt-31700,35.591688,-89.23902,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/haywoodcountygeneralsessionscourt-07752,35.591688,-89.23902,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
-court/us/hendersoncountychancerycourt-53b21,35.69739,-88.379226,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
-court/us/hendersoncountygeneralsessionscourt-f862f,35.69739,-88.379226,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/henrycountychancerycourt-f1029,36.302677,-88.325383,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/henrycountygeneralsessionscourt-cd4a8,36.302677,-88.325383,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/hidalgocountyprobatecourt-e2b5d,32.348383,-108.708111,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
@@ -8927,7 +8856,6 @@ court/us/lexingtoncountyprobatecourt-0848d,33.981031,-81.235785,the courthouse w
 court/us/lincolncountychancerycourt-45de0,35.152082,-86.570538,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/lincolncountygeneralsessionscourt-2ae89,35.152082,-86.570538,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-lucecountyprobatecourt,46.352317,-85.514679,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
-court/us/lunenburgcountyjuvenileanddomesticrelati-bded6,42.594,-71.725,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
 court/us/madisoncountychancerycourt-2b016,35.61393,-88.818821,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/madisoncountygeneralsessionscourt-09d43,35.61393,-88.818821,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/madisoncountyjuvenileanddomesticrelation-35b30,43.073,-89.401,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
@@ -9064,8 +8992,6 @@ court/us/roanecountyfamilycourt-7cec6,38.801654,-81.350443,the courthouse where 
 court/us/roanokecountyjuvenileanddomesticrelation-39679,44.943,-123.035,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
 court/us/rockcastledistrictcourt-92be6,37.352636,-84.338478,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/rocklanddistrictcourt-1f59f,44.103605,-69.111038,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
-court/us/sweep-russellcountygeneraldistrictcourtlebanon,36.901006,-82.079894,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
-court/us/sweep-russellcountyjuvenileanddomesticrelation,36.901006,-82.079894,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/salemcountysurrogatescourt-58588,39.573791,-75.466173,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/salemgeneraldistrictcourt-1300c,37.291645,-80.057897,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/salemjuvenileanddomesticrelationsdistric-e8e43,37.291645,-80.057897,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
@@ -9162,7 +9088,6 @@ court/us/sweep-stateandterritorialgeneraljurisdictiontr-12e3be,41.11362,-97.9994
 court/us/sweep-stateandterritorialgeneraljurisdictiontr-46ba58,44.787635,-93.592437,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/sweep-stateandterritorialgeneraljurisdictiontr-4117c4,40.521714,-98.054547,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritorialgeneraljurisdictiontr-e431ee,44.755245,-96.684823,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
-court/us/sweep-stateandterritorialgeneraljurisdictiontr-b95860,33.046236,-109.291057,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/sweep-stateandterritorialgeneraljurisdictiontr-5e83c8,34.404773,-103.205429,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritorialgeneraljurisdictiontr-a07a60,33.976338,-89.672759,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritorialgeneraljurisdictiontr-87402f,33.976338,-89.672759,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
@@ -9691,7 +9616,6 @@ court/us/sweep-stateandterritoriallimitedjurisdictiontr-962807,38.401934,-111.64
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-f313fc,41.736,-111.834,the courthouse where the town's other courts of this kind sit,official list: https://www.courtswv.gov/lower-courts/county-information/logan-county
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-1e632e,41.736,-111.834,the courthouse where the town's other courts of this kind sit,official list: https://www.courtswv.gov/lower-courts/county-information/logan-county
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-c26c2e,41.736,-111.834,the courthouse where the town's other courts of this kind sit,official list: https://www.courtswv.gov/lower-courts/county-information/logan-county
-court/us/sweep-stateandterritoriallimitedjurisdictiontr-7fc7a9,33.170396,-96.546867,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-603631,32.720432,-110.642001,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-487077,35.478155,-86.084204,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-326169,35.478155,-86.084204,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
@@ -9703,7 +9627,6 @@ court/us/sweep-stateandterritoriallimitedjurisdictiontr-3617f9,30.053005,-83.174
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-cd68cf,39.24658,-82.478904,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-fa4a43,47.484739,-100.441082,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-1d7d57,36.107475,-87.633425,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
-court/us/sweep-stateandterritoriallimitedjurisdictiontr-5d3d35,35.678,-119.2293,the courthouse where the town's other courts of this kind sit,official list: https://www.wicourts.gov/contact/docs/muni.pdf
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-6b8847,26.561,-81.915,the courthouse where the town's other courts of this kind sit,"official list: https://card.txcourts.gov/ExcelExportPublic.aspx?type=C&export=E&SortBy=tblCounty.Sort_ID,%20tblCourt.Court_Identifier&Active_Flg=true&Court_Type_CD=0&Court_Sub_Type_CD=0&County_ID=0&City_CD=0&Court=&DistrictPrimaryLocOnly=1&AdminJudicialRegion=0&COADistrictId=0"
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-f9c450,26.561,-81.915,the courthouse where the town's other courts of this kind sit,"official list: https://card.txcourts.gov/ExcelExportPublic.aspx?type=C&export=E&SortBy=tblCounty.Sort_ID,%20tblCourt.Court_Identifier&Active_Flg=true&Court_Type_CD=0&Court_Sub_Type_CD=0&County_ID=0&City_CD=0&Court=&DistrictPrimaryLocOnly=1&AdminJudicialRegion=0&COADistrictId=0"
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-4eb4c9,35.681893,-85.773025,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
@@ -9872,8 +9795,6 @@ court/us/sweep-stateandterritoriallimitedjurisdictiontr-883a4e,29.603961,-95.637
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-507edc,40.74,-73.935,the courthouse where the town's other courts of this kind sit,official list: https://www.courts.wa.gov/court_dir/courtdirectory.pdf
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-7aa26d,36.469336,-82.852316,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-b7d982,44.496,-68.502,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
-court/us/sweep-stateandterritoriallimitedjurisdictiontr-fbeb6d,43.134,-88.222,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
-court/us/sweep-stateandterritoriallimitedjurisdictiontr-e31ef3,43.134,-88.222,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-f534ba,41.898,-87.814,the courthouse where the town's other courts of this kind sit,official list: https://services1.arcgis.com/UpxtrwRYNaXVpkGe/arcgis/rest/services/Courthouse_Locations/FeatureServer/0
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-18bfc1,35.767696,-88.845443,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-d445a9,36.701359,-85.692138,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
@@ -9938,7 +9859,6 @@ court/us/summerscountymagistratecourt-d36e7,37.672625,-80.891552,the courthouse 
 court/us/summitcountyjusticecourt-e4667,40.720007,-111.479351,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/sunflowercountychancerycourt-3bf46,33.45131,-90.649658,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/superiorcourtofdelawarenewcastlecounty-73357,39.740077,-75.549131,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
-court/us/sussexcountyjuvenileanddomesticrelations-635d5,43.134,-88.222,the courthouse where the town's other courts of this kind sit,official list: https://www.vacourts.gov/static/directories/dist.pdf
 court/us/texasbusinesscourt-f4376,29.760841,-95.35752,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
 court/us/tippahcountychancerycourt-22f4b,34.730425,-88.949013,the courthouse where the town's other courts of this kind sit,US Census Bureau geocoder (public domain)
 court/us/tiptoncountychancerycourt-18033,35.543317,-89.650712,the courthouse where the town's other courts of this kind sit,official list: https://catalog.data.gov/dataset/courthouses
@@ -11783,3 +11703,770 @@ court/us/sweep-yorkshiretowncourt,42.487307,-78.480275,"the address published fo
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-4deda8,42.269648,-77.605091,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-75ab52,32.346088,-108.715466,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
 court/us/sweep-stateandterritoriallimitedjurisdictiontr-83307d,32.346088,-108.715466,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/fr/sweep-courtofaccountsparis,48.866956,2.325669,"the address published for this court, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
+france/tribunaux-administratifs/caselaw#section-du-contentieux,48.862728,2.336185,"the address published for this court, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
+court/fr/Q48755315,45.842658,1.243061,"the address published for this court, geocoded",Base Adresse Nationale (Licence Ouverte 2.0)
+court/es/Q6064840,42.68828,-8.494492,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/Q6064666,42.032228,-7.97759,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/Q6064693,42.30316,-1.96636,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/Q6064750,37.279783,-6.056538,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/Q117258179,28.092414,-17.110532,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/Q12267799,42.52705,-1.674751,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/Q17624620,37.648659,-2.072203,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-courtofinstancemadrid,40.456672,-3.691999,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofamezquita,42.013716,-7.045295,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofadradala,40.299604,-4.63643,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofalbercala,40.489038,-6.110436,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofalbergueriadearg,40.41184,-6.814279,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofalmoldala,41.554504,-0.212433,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofandosilla,42.377907,-1.944195,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofantasdeulla,42.782678,-7.890511,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofantiguala,42.17859,-5.689712,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofarbo,42.11068,-8.312816,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofarcasdelvillar,39.988704,-2.114416,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofarenysdelledoare,40.992518,0.270922,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbarracoel,40.477261,-4.643486,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbarriosdeburebal,42.645745,-3.391414,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbascunanadesanpe,40.214003,-2.227357,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbejis,39.909713,-0.707525,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbelmontedecampos,41.94249,-4.987235,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbenafer,39.934407,-0.577832,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbeniculldexuquer,39.185054,-0.3825,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbercianosdelreal,42.387245,-5.144332,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofberlanaslas,40.799488,-4.762795,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbeseitbeceite,40.831786,0.182581,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbinissalem,39.688394,2.843144,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofblancosos,41.997456,-7.752453,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbohodonel,40.915309,-4.730362,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofboloo,42.307456,-7.098943,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofboqueixon,42.827339,-8.417402,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofburgodeebroel,41.573051,-0.741661,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbusteel,41.8855,-1.601985,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofbuger,39.758318,2.983298,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcalzadadecalatra,38.703081,-3.777152,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcampanala,37.569487,-5.426529,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcampos,39.430843,3.019662,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcapelaa,43.435889,-8.068209,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcarbajalesdealba,41.65338,-5.998081,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcasarel,40.645398,-3.504484,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcastillejodemart,40.70047,-6.644322,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcastrelodoval,41.987732,-7.422787,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcaudiel,39.946644,-0.568581,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcanizaa,42.214949,-8.277472,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcerralboslos,39.983777,-4.569215,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofciervala,40.056064,-1.851477,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcodoserala,39.208192,-7.172775,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcospeito,43.296208,-7.678624,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcostitx,39.657745,2.950048,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcubillasdelosote,42.371462,-5.508571,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcubillodeucedael,40.823611,-3.406086,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcubodedonsanchoe,40.892305,-6.304952,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcubodetierradelv,41.255458,-5.710416,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofcuervodesevillae,36.85152,-6.04198,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofecharri,42.781603,-1.825131,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofestellencs,39.653346,2.481986,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoffornalutx,39.782539,2.741688,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoffregenedala,40.98785,-6.866405,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoffresnedala,40.928612,0.074423,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoffriol,43.029381,-7.791081,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoffuenteelolmodefu,41.380165,-4.000247,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoffuentesdecarbaja,42.177303,-5.446398,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgaianes,38.813025,-0.407927,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgaia,41.916535,1.925221,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgargantala,40.328592,-5.823381,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgarrovillala,38.920695,-6.47333,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgilbuena,40.414476,-5.607172,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgradoel,42.152603,0.221583,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgrandesysanmarti,40.755225,-4.958577,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgranjuelala,38.371089,-5.351325,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgudinaa,42.060636,-7.138983,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofgatova,39.769494,-0.520706,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofherenciaslas,39.867889,-4.921892,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofherrumblarel,39.402829,-1.622899,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhijadediosla,40.530984,-4.966517,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhinojosala,39.727267,-2.416067,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhinojososlos,39.604074,-2.826277,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhiruelala,41.077657,-3.45501,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhormazaslas,42.525729,-3.928481,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhorrala,41.740474,-3.875148,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhuerto,41.93138,-0.166494,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofhuertoslos,41.010323,-4.220656,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoflacarrera,40.347917,-5.555017,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoflagueruela,41.042199,-1.192542,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoflapala,38.453534,-6.52041,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoflastrillala,40.968477,-4.102987,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofleiro,42.367983,-8.125882,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofllosala,39.768966,-0.206282,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofluisianala,37.526393,-5.248921,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmajadaslas,40.297986,-2.023012,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmanjabalago,40.664447,-5.076586,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmatadeledesmala,41.001299,-5.972075,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmatademorellala,40.616348,-0.280269,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmatadelosolmosla,40.86565,-0.521014,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmatala,39.94376,-4.43828,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmatilladeloscano,40.825338,-5.942004,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmelon,42.257188,-8.215998,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmercaa,42.219106,-7.908469,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmerindadderioubi,42.436833,-3.679749,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmironel,40.532086,-5.405414,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmojonerala,36.752481,-2.688132,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmolinos,40.819816,-0.45009,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmorerala,38.546678,-6.654179,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmoros,41.398549,-1.82739,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofmuelala,41.580153,-1.116844,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofnavalmoraleslos,39.724933,-4.64131,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofneda,43.501774,-8.155779,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofnovelenovetle,38.980035,-0.548121,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoforotavala,28.390277,-16.524905,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpalasderei,42.873158,-7.869351,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpalomardearroyos,40.779944,-0.750016,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpalomarel,38.854401,-0.499862,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofparadadesil,42.383821,-7.571395,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofparrala,38.521269,-6.623323,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpayoel,40.287193,-6.727602,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpedrafitadocebre,42.726827,-7.021478,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpedrosaderiourbe,42.409781,-3.821471,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpenaguila,38.679389,-0.359152,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofperdigonel,41.412662,-5.753476,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpesquerala,39.572121,-1.585185,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpintanoslos,42.537572,-1.043805,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpoboel,40.507834,-0.861116,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpobradobrollona,42.557084,-7.393459,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofponteceso,43.242911,-8.900954,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpontecesures,42.721819,-8.650902,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofportelladala,40.88278,0.057326,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpozuelosdecalatr,38.900383,-4.169385,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpuebladecastrola,42.144556,0.288199,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpuebladevaldavia,42.670592,-4.610418,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpuebladevalverde,40.224704,-0.93032,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpueblanuevala,39.912278,-4.680139,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpuertas,41.096246,-6.287228,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpueyodesantacruz,41.858577,0.156926,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofpunxin,42.36966,-8.000223,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofquintanillaslas,42.372167,-3.843652,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofrafelbunyolrafel,39.588955,-0.3345,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofrecuencoel,40.615653,-2.340049,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofriegodelavega,42.389045,-5.982312,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofroblala,42.80305,-5.628662,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofrobledo,38.758056,-2.450474,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofrossell,40.618661,0.222112,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsahugoel,40.414552,-6.542983,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsancristobaldela-79f295,41.028798,-5.618384,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsancristobaldela,42.390815,-5.906623,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsancristobaldela-26d269,41.111038,-4.645599,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanestebandelite,41.90545,0.326088,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanestebandenoga,42.159482,-5.930855,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanestebandelasi,40.506307,-5.906536,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsangarciadeingel,40.769527,-5.114452,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanjuandelolmo,40.653018,-5.050571,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmamesdeburgos,42.336563,-3.792894,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmartindebonic,39.885893,-1.573814,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmartindeunx,42.52372,-1.561864,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmartindevalve,41.753172,-4.56526,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmigueldeabona,28.078846,-16.612974,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmigueldeserre,40.670362,-5.288303,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanmigueldelarib,41.333789,-5.577591,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanpedrodelatarc,41.734625,-5.32608,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsanvicentedelaca,41.805181,-6.252429,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantjoandemoro,40.060104,-0.139558,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantacroyadetera,41.983782,-5.977371,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantaeulaliadega,42.286488,-0.760519,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamarinadelre,42.513891,-5.860849,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamariadeorda,42.726292,-5.822941,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamariadelarr,40.60113,-4.924046,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamariadelcam-3b4f1c,39.55945,-2.42385,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamariadelmer,41.859733,-3.559177,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamariadelmon,42.491114,-5.117107,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantamariadelval,40.504255,-2.04134,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantaolalladebur,42.477076,-3.440484,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantanyi,39.354342,3.128653,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsantasmartas,42.43093,-5.369456,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsilleda,42.698304,-8.246931,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofsotorribas,40.195278,-2.162579,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftaboadela,42.241208,-7.825444,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftanqueel,28.357966,-16.774295,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftejadoel,40.450089,-5.5382,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftiembloel,40.412239,-4.501165,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftobala,41.00409,-2.982135,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftriacastela,42.754497,-7.243048,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftriollo,42.925531,-4.679416,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoftirig,40.423796,0.07929,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvaldesanmartin,41.057385,-1.447646,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvaldodubra,43.026766,-8.656888,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvaleraslas,39.76994,-2.15769,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvallllobrega,41.881894,3.124681,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvalledeecho,42.739286,-0.750254,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvalledeoca,42.436884,-3.321498,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvalledesedano,42.716275,-3.749851,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvalledeyerrideie,42.726537,-1.998957,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofveguillasdelasie,40.153893,-1.405589,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofveguillaslas,40.714713,-5.831634,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofventasderetamosa,40.155112,-4.113285,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvicedoo,43.732158,-7.66499,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvictoriala,37.680997,-4.852658,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofviddeojedala,42.659756,-4.384869,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvidybarriosla,41.622808,-3.45853,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilaboa,42.360885,-8.636707,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilafrancadebona,39.568538,3.088908,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilamarin,42.462847,-7.893232,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilardebarrio,42.161108,-7.610509,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilardesantos,42.198338,-7.60827,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilardevos,41.906479,-7.312255,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvilarinodeconso,42.165591,-7.18206,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvillanuevadesanm,41.928127,-5.011785,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvillartadesanjua,39.238929,-3.424738,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofvidolala,41.153423,-6.487197,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtofzaidala,41.32757,-0.427937,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/es/sweep-justiceofthepeacecourtoflavalldeboi,42.50468,0.799616,"the address published for this court, geocoded","CartoCiudad, IGN/CNIG (CC BY 4.0)"
+court/us/Q16973018,35.49092,-97.502155,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-supremecourtofnewjersey,40.213604,-74.765705,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-supremecourtpierre,44.366165,-100.346449,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/bankruptcyappellatepanelofthetenthcircui-2883b,39.747998,-104.990404,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/californiacourtofappealfourthdistrict-070ef,32.717872,-117.15789,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-californiacourtofappealfourthdistrictriv,33.976429,-117.373388,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/coastguardcourtofcriminalappeals-8705a,38.848263,-76.996073,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-courtofappealsforthedccircuit,38.892014,-77.016048,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/floridathirddistrictcourtofappeal-a0c5d,25.750688,-80.383925,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/foreignintelligencesurveillancecourtofre-e3acb,38.892014,-77.016048,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-grandrondecourtofappeals,45.073255,-123.611938,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-littletraversebaybandsofodawaindianstrib,45.439998,-84.915459,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-superiorcourtofpennsylvaniaphiladelphia,39.94752,-75.15004,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/abbevillecountymagistratecourt-18a64,34.166752,-82.410805,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-abernathymunicipalcourt,33.830847,-101.843118,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/ackermanmunicipalcourt-811b8,33.310448,-89.172219,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-aikencountymagistratecourtwarrenville,33.524922,-81.848329,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-alabamataxtribunal,32.364745,-86.167442,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-aldersonmunicipalcourt,37.727641,-80.641833,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-alienterroristremovalcourtwashington,38.892014,-77.016048,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/anthonymunicipalcourt-2e263,37.151483,-98.031532,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-barboursvillemunicipalcourt,38.407538,-82.29519,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/batesvillemunicipalcourt-fb685,34.317572,-89.951768,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/baystlouismunicipalcourt-3d3b0,30.316856,-89.346257,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-bellemunicipalcourt,38.230401,-81.535793,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-benwoodmunicipalcourt,40.019192,-80.733845,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/beulahmunicipalcourt-fb217,47.264044,-101.777864,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-beviloaksmunicipalcourt,30.146078,-94.269236,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-biglakemunicipalcourt,31.191609,-101.460747,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-blandingjusticecourt,37.627721,-109.486874,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/brookhavenmunicipalcourt-89d3b,31.576082,-90.441691,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-bullardmunicipalcourt,32.139128,-95.321627,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/carlsbadmunicipalcourt-67fa4,32.420142,-104.230207,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/carringtonmunicipalcourt-f2a6b,47.45062,-99.126372,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-cayugaheightspolicecourt,42.469756,-76.479768,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-chapmanvillemunicipalcourt,37.976506,-82.024893,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/charlestownmunicipalcourt-6d525,39.289025,-77.859816,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/chesterfieldcountygeneraldistrictcourt-7cfaa,37.387074,-77.515483,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/chesterfieldcountymagistratecourt-a7cff,34.736087,-80.088389,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-circuitcourtofkanecountystcharles,41.903072,-88.358077,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-ciscomunicipalcourt,32.390435,-98.980921,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-civilcourtofthecityofnewyork,40.716184,-74.001449,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/comomunicipalcourt-efca5,34.510191,-89.940581,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-connecticutsuperiorcourtjudicialdistrict-725e58,41.388062,-72.159998,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-cornersvillemunicipalcourt,35.361223,-86.840053,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-countycourtinandforsarasotacountyvenice,27.049669,-82.400444,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-courtonthejudiciaryoklahomacity,35.49092,-97.502155,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-cowpensmunicipalcourt,35.018508,-81.803073,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/darlingtoncountymagistratecourt-3eaea,34.298736,-79.925069,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-dousmanmunicipalcourt,43.108036,-88.490567,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/drewmunicipalcourt-93b31,33.810135,-90.529095,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/durantmunicipalcourt-2775e,33.07566,-89.856235,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/eastliverpoolmunicipalcourt-b5059,40.620429,-80.580394,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/eastprovidencemunicipalcourt-aa8a8,41.819626,-71.375011,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/eldoradomunicipalcourt-d8e25,37.817848,-96.848301,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/fairfieldcountymunicipalcourt-e9140,39.713716,-82.602924,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-falfurriasmunicipalcourt,27.224929,-98.143223,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-farwellmunicipalcourt,34.388652,-103.032643,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/floramunicipalcourt-2ef19,32.542104,-90.310448,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-florencecountymagistratecourtjohnsonvill,33.817422,-79.449996,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/frederickcountygeneraldistrictcourt-e0a17,39.183439,-78.162768,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-fritchmunicipalcourt,35.639182,-101.60432,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-genoacitymunicipalcourt,42.498187,-88.331395,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-genolajusticecourt,39.975557,-111.791008,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/georgetowncountymagistratecourt-f7460,33.372948,-79.285463,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-georgetowncountymagistratecourtandrews,33.452697,-79.560462,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-georgiataxcourtatlanta,33.761911,-84.387476,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-georgiataxtribunal,33.76001,-84.387648,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-gormanmunicipalcourt,32.213672,-98.670433,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-grapelandmunicipalcourt,31.490446,-95.480333,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/greybullmunicipalcourt-04067,44.488587,-108.053998,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-grovetonmunicipalcourt,31.057909,-95.135241,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/hamptoncountymagistratecourt-5819d,32.862139,-81.089214,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-hartfordjointmunicipalcourt,43.319375,-88.378948,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/haysvillemunicipalcourt-8b7c3,37.564404,-97.353774,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-helperjusticecourt,39.686159,-110.854547,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-henriettamunicipalcourt,33.816602,-98.196255,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-herkimerjusticecourt,43.025057,-74.987684,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-hildalejusticecourt,37.005472,-112.966362,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/hoisingtonmunicipalcourt-6cb2c,38.513727,-98.777267,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/hollandalemunicipalcourt-14570,33.16768,-90.853601,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-hollyhillmunicipalcourt,33.323994,-80.415154,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-holmenareamunicipalcourt,43.883407,-91.231681,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/holtonmunicipalcourt-d07cd,39.463879,-95.734644,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-hughesspringsmunicipalcourt,32.99813,-94.625962,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/hugotonmunicipalcourt-04aa7,37.176738,-101.348187,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/huronmunicipalcourt-b29a1,41.392468,-82.556762,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-hyrumjusticecourt,41.634141,-111.856883,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-illinoisindependenttaxtribunal,41.88453,-87.632512,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/indianolamunicipalcourt-9a718,33.453094,-90.650893,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/iolamunicipalcourt-f64ea,37.923131,-95.404474,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/jaspercountyprobatecourt-c5262,32.484977,-80.986238,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/jenningscitycourt-c0cbf,30.220318,-92.656933,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-josephinemunicipalcourt,33.066092,-96.31139,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justicecourtofthetownoftarrytown,41.076087,-73.863162,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justicecourtofvillageofpoundridge,41.201444,-73.572359,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justicecourtofvillageofredhook,41.994048,-73.876623,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtarnaudville,30.485528,-91.943066,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtbastrop,32.768602,-91.973449,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtbatchelor,30.872192,-91.691437,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtboyce,31.327423,-92.658094,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtcampti,31.915154,-93.032919,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtchalmette,29.934617,-89.950301,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtdesallemands,29.802924,-90.422653,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtdodson,32.070913,-92.758142,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtdryprong,31.441947,-92.48613,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtdubach,32.727336,-92.637244,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtferriday,31.627595,-91.562059,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtflorien,31.420648,-93.300144,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtgoldonna,32.072683,-92.827661,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtgonzales,30.252237,-90.943909,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtgrambling,32.537476,-92.698709,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtgrandisle,29.232406,-90.003387,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtgreenwellsprings,30.5207,-90.993018,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtgrossetete,30.357475,-91.374941,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourthaynesville,32.967496,-93.135058,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourthessmer,31.05328,-92.121335,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourthineston,31.145834,-92.845734,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtida,32.975147,-93.912012,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtiota,30.34876,-92.493782,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtiowa,30.238644,-93.00953,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtjarreau,30.617445,-91.427123,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtjena,31.690194,-92.150896,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtkenner,30.01042,-90.231273,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtkinder,30.483231,-92.838266,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtlaplace,30.084634,-90.477206,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtlacombe,30.320389,-89.917736,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtlakearthur,30.081084,-92.678334,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtlakeprovidence,32.821041,-91.196431,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtloranger,30.665874,-90.435128,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtmooringsport,32.696978,-93.915872,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtmoreauville,31.098238,-91.844253,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtmorganza,30.716146,-91.554915,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtolla,31.784307,-92.025843,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtpierrepart,29.971936,-91.198456,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtplaucheville,30.981117,-91.946538,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtponchatoula,30.469873,-90.337633,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtportallen,30.51237,-91.296177,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtportbarre,30.559816,-91.959064,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtprairieville,30.302346,-90.973704,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtrobeline,31.737193,-93.381091,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtsicilyisland,31.84423,-91.679138,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtsimmesport,30.927566,-91.808986,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtsimsboro,32.50314,-92.772681,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtstbernard,29.871309,-89.878904,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtstfrancisville,30.774886,-91.385721,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtstgabriel,30.292119,-91.114755,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtstjames,30.058841,-90.866014,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtviolet,29.921115,-89.905415,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-justiceofthepeacecourtwelsh,30.239451,-92.812456,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-juvenilecourtbatonrouge,30.524401,-91.161195,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-kenovamunicipalcourt,38.398965,-82.579494,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-kerensmunicipalcourt,32.130312,-96.227504,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/kershawcountymagistratecourt-88ce1,34.246783,-80.607192,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/ketteringmunicipalcourt-1767b,39.713824,-84.144183,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-kielmunicipalcourt,43.913234,-88.037747,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-kinderhookjusticecourt,42.415607,-73.676762,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-lavillamunicipalcourt,26.296092,-97.928834,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/lexingtoncountymagistratecourt-a6301,33.981391,-81.236378,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/lickingcountymunicipalcourt-dc16e,40.057368,-82.4041,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/lorainmunicipalcourt-25431,41.468169,-82.178962,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/lordsburgmunicipalcourt-e2c78,32.34935,-108.70881,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/lovellmunicipalcourt-08f95,44.836118,-108.385705,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mabscottmunicipalcourt,37.770971,-81.208376,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/madisoncountyjuvenilecourt-027d3,35.615789,-88.810924,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/manhattanmunicipalcourt-26996,39.176289,-96.565353,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-manningtonmunicipalcourt,39.530725,-80.341561,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/maplewoodmunicipalcourt-ae714,38.61294,-90.325982,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-masterinequitycharleston,32.77638,-79.932391,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtboyce,31.388715,-92.674976,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtbroussard,30.147617,-91.961969,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtcampti,31.889706,-93.11451,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtcankton,30.344879,-92.109512,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtcentral,30.553414,-91.039104,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtchauncey,39.397135,-82.12796,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtchurchpoint,30.406368,-92.217644,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtdequincy,30.451575,-93.434001,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtdixieinn,32.593697,-93.334758,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtdryprong,31.576662,-92.528673,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtfrenchsettlement,30.299317,-90.798245,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtgenevaonthelake,41.859181,-80.949792,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtgibsland,32.544988,-93.053078,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourthaynesville,32.960743,-93.141696,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourthessmer,31.05328,-92.121335,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourthigginsport,38.788898,-83.968614,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtida,33.004063,-93.894126,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtiowa,30.238529,-93.013722,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtkinder,30.486286,-92.850223,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtlakeprovidence,32.803232,-91.170514,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtloreauville,30.056325,-91.738131,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtlucky,32.264204,-93.010076,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtmansura,31.061688,-92.050436,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtmcnary,30.989744,-92.579229,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtminster,40.393036,-84.383107,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtmooringsport,32.692243,-93.959939,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtmorganza,30.737017,-91.593484,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtnewllano,31.116111,-93.273922,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtolla,31.90257,-92.24081,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtorwell,41.535038,-80.874316,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtpeebles,38.950371,-83.408719,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtperrysville,40.657913,-82.310146,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtportbarre,30.557391,-91.956395,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtportvincent,30.334009,-90.834862,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtpowhatanpoint,39.862012,-80.803369,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtprovencal,31.650875,-93.203211,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtreeves,30.519498,-93.047708,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtrobeline,31.692475,-93.304389,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtsarepta,32.894556,-93.449972,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtscott,30.241488,-92.098894,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtseaman,38.940589,-83.571421,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtsimmesport,30.985886,-91.809653,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtsimsboro,32.535532,-92.788773,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtspearsville,32.936922,-92.603938,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtstgabriel,30.295576,-91.121059,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourttremontcity,40.011668,-83.835185,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtturkeycreek,30.875059,-92.411339,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtwaynesfield,40.602488,-83.975314,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtwoodworth,31.147466,-92.498782,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mayorscourtzwolle,31.630779,-93.643162,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/mayvillemunicipalcourt-b52c3,47.501164,-97.326335,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/meadvillemunicipalcourt-cf064,31.472503,-90.891872,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/merriammunicipalcourt-577e9,39.016221,-94.689655,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-mishicotmunicipalcourt,44.148916,-87.567647,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/moundbayoumunicipalcourt-7d446,33.878478,-90.730159,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/moundsvillemunicipalcourt-0aa3c,39.919451,-80.744033,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/mountjulietmunicipalcourt-15948,36.221639,-86.512525,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-muenstermunicipalcourt,33.651541,-97.376278,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordcache,34.628623,-98.627918,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordforttowson,34.01886,-95.266848,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordgeary,35.630625,-98.317322,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordhulbert,35.932838,-95.143617,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordhydro,35.548501,-98.576963,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordspringer,34.314297,-97.139076,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordtushka,34.319492,-96.167517,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtnotofrecordwatts,36.106636,-94.575124,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtalba,32.793595,-95.634589,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtarp,32.225352,-95.059276,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtaustin,30.202025,-97.710211,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtbaggs,41.037013,-107.657557,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtboyd,33.076435,-97.562371,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtbremond,31.164848,-96.674025,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtbucklin,37.550466,-99.634936,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtburden,37.315024,-96.753467,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtcedarvale,37.105639,-96.499083,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtclaflin,38.52342,-98.533776,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtcowley,44.883245,-108.46941,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtholyrood,38.586934,-98.411331,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtkanopolis,38.710425,-98.157807,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtkiowa,37.017034,-98.486331,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtlecompton,39.045618,-95.39451,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtlondon,39.887085,-83.451278,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtoregon,41.652425,-83.420897,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtpawneerock,38.264901,-98.983281,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtseverance,40.521769,-104.8612,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtspearville,37.848992,-99.755812,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtudall,37.387271,-97.117184,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipalcourtweir,37.308242,-94.771569,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionairportdrive,37.176984,-94.310881,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionarbyrd,36.050883,-90.237866,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionbunceton,38.977536,-92.744318,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisioncameron,39.740346,-94.237285,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionchilhowee,38.765188,-93.741478,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionclarkton,36.450989,-89.967357,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionelsberry,39.166138,-90.781974,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionfisk,36.756269,-90.392901,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisiongoldencity,37.393962,-94.091539,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisiongower,39.61314,-94.600577,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionhawkpoint,38.971129,-90.963014,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionhighlandville,36.932824,-93.282337,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionhornersville,36.042936,-90.112031,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionlakeannette,38.650916,-94.512867,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionmarionville,37.102712,-93.818324,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionnorborne,39.302564,-93.67653,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionoldmonroe,38.971129,-90.963014,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionseligman,36.512804,-93.935885,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionsullivan,38.208244,-91.160046,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionurich,38.458552,-94.001104,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionviburnum,37.716762,-91.135807,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-municipaldivisionwardsville,38.575155,-92.169737,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/natchezmunicipalcourt-7c094,31.558389,-91.372504,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/navasotamunicipalcourt-e421a,30.387234,-96.088264,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/neodeshamunicipalcourt-9975e,37.432295,-95.683726,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/newhampshirecircuitcourt10thcircuitsalem-87e67,42.781961,-71.20979,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/newhampshirecircuitcourt2ndcircuitlebano-3f088,43.674584,-72.261061,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/newhampshirecircuitcourt6thcircuitfrankl-b9276,43.444006,-71.646526,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/newhampshirecircuitcourt7thcircuitroches-c2160,43.30448,-70.977462,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/newhampshirecircuitcourt9thcircuitmilfor-910a2,42.839646,-71.703894,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/newportprobatecourt-ee0a2,41.491879,-71.311542,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/nilesmunicipalcourt-dd94f,41.179041,-80.765074,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/nitromunicipalcourt-2bea8,38.396388,-81.831717,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-nutterfortmunicipalcourt,39.258898,-80.323089,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-orangeburgcountymagistratecourthollyhill,33.323994,-80.415154,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-orangetownjusticecourt,41.045995,-73.955227,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/osawatomiemunicipalcourt-a86d0,38.499185,-94.936871,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-padencitymunicipalcourt,39.604571,-80.935016,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-paducahmunicipalcourt,34.013964,-100.303141,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/parkrivermunicipalcourt-98dfb,48.39378,-97.742879,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-pennsboromunicipalcourt,39.285258,-80.967832,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-philippimunicipalcourt,39.152593,-80.040071,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/pleasantgrovejusticecourt-ab9d9,40.362309,-111.738911,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-pleasantvalleyjusticecourt,41.743566,-73.827993,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/portsmouthmunicipalcourt-0a31f,38.731471,-82.998528,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/probatecourtoflimestonecounty-bc56a,34.803184,-86.968869,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/richtonmunicipalcourt-3cb7d,31.348901,-88.936854,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/rugbymunicipalcourt-4bcf8,48.360805,-99.995382,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sabethamunicipalcourt-0fb89,39.903302,-95.800176,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/salamancacitycourt-9aa90,42.156798,-78.707484,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/saratogamunicipalcourt-06e0c,41.453937,-106.807906,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/shannonmunicipalcourt-594d3,34.117278,-88.713066,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-shinermunicipalcourt,29.430874,-97.172955,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-shinnstonmunicipalcourt,39.396247,-80.301052,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/silverthornemunicipalcourt-cfd2c,39.637111,-106.073261,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/southcarolinaadministrativelawcourt-80c97,33.998572,-81.032181,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-springgreenmunicipalcourt,43.177811,-90.066318,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/stalbansmunicipalcourt-ab463,38.388484,-81.829918,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-starcitymunicipalcourt,39.657339,-79.98683,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-3267d6,44.878912,-97.73335,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-157d90,41.548614,-98.530753,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-6448d9,43.827793,-115.833044,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-19391b,41.718969,-86.904266,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-2aa656,41.718969,-86.904266,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-8be812,41.800798,-92.070138,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-476f32,35.323012,-83.807033,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritorialgeneraljurisdictiontr-281b9b,39.388687,-81.204677,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-562a13,33.830847,-101.843118,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b5a990,33.812138,-102.164481,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-76012f,34.521674,-82.496779,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-8e935f,31.525555,-97.149318,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-69680e,30.149931,-94.268752,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-4770d2,37.632159,-109.480432,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-5600de,34.215907,-80.97381,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-918722,29.762989,-98.709219,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-68a5dc,29.762989,-98.709219,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e8a65d,33.470968,-95.213613,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-443e77,33.559929,-97.846646,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9c5459,33.664175,-97.719618,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-fcb7e1,32.302237,-95.61513,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-19cb90,41.964315,-71.643294,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-1d5086,41.966218,-71.677281,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-fa5028,33.066155,-96.228294,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-a74401,29.846942,-98.174982,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-5fa11c,29.846942,-98.174982,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-efab1b,34.716317,-82.788124,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-06f68e,34.713582,-82.789303,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-207322,34.736087,-80.088389,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ede9a5,32.390435,-98.980921,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f8ab67,30.591631,-95.128877,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-5cdb72,30.591631,-95.128877,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-fcc3ad,30.746693,-95.217241,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ee0e9b,46.661525,-118.860564,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9382fe,35.018535,-81.803058,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f9e70f,42.952346,-87.849991,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-211400,41.929571,-71.401528,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-3d7162,41.929571,-71.401528,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b249cf,30.33315,-95.350798,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-74d8ef,43.250489,-89.502646,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-cfe8ad,33.324777,-81.14028,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ed2a9e,43.108036,-88.490567,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9c7bad,31.742091,-98.946452,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-61777f,41.819626,-71.375011,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d42ee9,29.25875,-98.327124,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-775858,35.26898,-86.12697,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-8a3d29,42.7799,-89.29927,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-a55f6e,40.761586,-79.540259,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c9d03b,31.30187,-105.841972,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-27317d,41.019394,-75.897519,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-8ddd08,33.140223,-96.808914,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-43a1b9,33.14784,-96.831811,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-41f11a,35.639182,-101.60432,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-5ca601,29.040456,-96.513681,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-bb637f,29.040456,-96.513681,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-18cc2f,42.498187,-88.331395,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f5a552,39.975557,-111.791008,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b682f4,44.488587,-108.053998,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d81ed8,40.951011,-75.964422,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f740d1,40.579531,-75.390632,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ef5ca5,39.686159,-110.854547,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-736336,41.216459,-80.503495,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b417ce,37.005472,-112.966362,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-111e75,33.323994,-80.415154,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d6e7ab,33.323994,-80.415154,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-1baf9c,43.883407,-91.231681,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-dd2a0e-2,44.341246,-88.632726,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9ba91f,29.879957,-95.446153,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d28e64,29.765218,-95.371396,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-480502,33.506021,-96.613107,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-eb1329,31.846217,-96.794924,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-8dc4c3,31.326448,-94.791316,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-408353,32.99813,-94.625962,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-74cbb5,32.99813,-94.625962,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-17bb87,41.634141,-111.856883,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9f4cb9,29.182717,-94.973332,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-bf46ab,40.335192,-79.97298,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-80781c,31.361318,-96.145698,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-fb0cf0,40.413646,-76.479271,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-289aef,33.066092,-96.31139,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-903091,30.489381,-99.76786,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-01bb7d,30.489381,-99.76786,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-3770ab,33.088406,-97.303072,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b285ea,41.653803,-78.810843,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d78196,28.885042,-97.90278,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-046d1d,31.077522,-98.002764,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-476d67,38.398965,-82.579494,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-943fe4,32.130312,-96.227504,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-2d2de3,43.521885,-88.22728,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-60f8b4,43.913234,-88.037747,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e5d9b2,40.455775,-75.820207,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-51ffd0,29.309723,-98.814154,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c16ae8,40.15776,-74.914228,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-04bf17,39.946759,-75.281214,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-045d9a,40.388486,-75.992745,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d3c8cd,34.792658,-82.690021,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9ca29c,34.792658,-82.690021,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-8b0ee5,40.244028,-79.239243,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-29e411,39.820305,-75.429992,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-185f0a,40.17434,-76.308773,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-4f39db,39.530725,-80.341561,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d6ac49,36.342225,-88.851489,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-410a88,40.792038,-77.044573,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-cd78a1,40.918086,-77.046644,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-7c9869,44.148916,-87.567647,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-692daa,41.274032,-76.924791,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-4cbc51,40.182513,-77.211909,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-3eeecc,36.221639,-86.512525,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-990209,41.185977,-75.261965,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-db3a21,41.134507,-75.903915,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-a7877d,33.651541,-97.376278,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-76a8cf,33.485387,-79.095159,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-552514,40.338998,-76.398887,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-3a291b,41.199149,-76.001229,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e9596e,40.406013,-78.853494,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ea9799,33.442185,-94.126487,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-1de86a,30.387234,-96.088264,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-7c2a3d,40.73306,-80.3102,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f5573f,41.173643,-71.561843,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c7fc5b,41.050956,-80.356735,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b925c2,38.396388,-81.831717,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-3e8900,42.933608,-88.403692,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-7e83cd,40.664315,-78.708908,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-9ae65b,33.05528,-96.621835,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-0eb011,34.528046,-82.659698,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ea086e,44.342851,-89.860159,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-a46878,27.359636,-98.124859,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d40ce9,27.359636,-98.124859,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-76211a,29.560742,-104.375744,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-29a87c,29.560643,-104.373465,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-61b61d,33.661626,-95.460411,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-b3d1f7,41.327549,-77.750241,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f35c9d,28.884791,-97.713126,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f50a66,29.390266,-95.092189,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f5b344,29.368231,-95.076041,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-61e90a,43.38411,-87.931684,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-6d73cb,40.190608,-79.586189,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-4e2416,40.788882,-76.555714,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-bb2625,35.215436,-100.2494,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-43076a,35.215434,-100.249472,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-11d4be,40.494225,-79.930015,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f2f0c2,29.430874,-97.172955,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-487e96,29.430874,-97.172955,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-dae707,39.396247,-80.301052,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-dcad1c,40.311361,-75.321287,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-371a1d,30.233031,-95.159824,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-007843,30.233031,-95.159824,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-5bdefa,39.855536,-76.81867,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-323def,39.747892,-76.591061,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-a90e77,33.456182,-102.490554,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c775ac,35.599405,-84.464297,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-7e58c0,31.906129,-94.398551,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c27c04,33.522245,-96.484092,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-3bbf6c,41.144145,-111.923078,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-a34435,31.959796,-106.615578,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e3f737,33.426663,-94.106051,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-40352e,30.057855,-95.924854,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-129472,40.841798,-111.911294,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-4ea72f,30.083706,-93.761351,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-1aa30e,43.560821,-90.881336,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-430c4f,34.660749,-83.080204,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-8b387a,34.66565,-83.097754,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-ac8ea8,36.561301,-86.24762,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e357de,36.468326,-86.653067,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-53561f,36.10516,-83.288287,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-bebac2,37.79316,-80.301555,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e51aa2,34.618659,-82.478126,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-0b61cf,44.110168,-88.712568,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-6a4861,29.817035,-94.384184,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-6a197b,29.817035,-94.384184,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-fc6e2b,40.874257,-111.901952,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-7094dd,28.237659,-97.315235,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-f91ac8,31.78779,-96.461024,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-7a5781,28.981143,-97.502435,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-1e31f6,35.055075,-81.992787,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-statutoryprobatecourtfortworth,32.757178,-97.332995,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/steubenvillemunicipalcourt-f1fc4,40.358747,-80.614163,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-superiorcourtofcaliforniaauburnroseville,38.807872,-121.304714,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-timpsonmunicipalcourt,31.906129,-94.398551,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-tombeanmunicipalcourt,33.522245,-96.484092,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/tooelecountyjusticecourt-b3f66,40.529163,-112.295698,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/tuliamunicipalcourt-cd35f,34.535949,-101.764846,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/tunicamunicipalcourt-40065,34.688452,-90.382411,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/tutwilermunicipalcourt-81ba4,34.015915,-90.432376,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesbankruptcycourtfortheeastern-8a8011,44.512959,-88.013448,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesbankruptcycourtforthenorther-aea991,40.797019,-81.379152,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesbankruptcycourtforthewestern-7a90da,44.732804,-85.617517,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthedistricto-3c2a6b,41.175187,-73.192329,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthedistricto-8dc04b,41.761609,-72.674573,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthedistricto-044bc0,33.559026,-81.722196,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthedistricto-950026,34.502303,-82.648228,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthedistricto-617006,43.477523,-110.759657,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthemiddledis-31d6a4,35.614771,-87.035506,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthenorthernd-94ab91,37.332035,-121.887427,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthenorthernd-69b0ba,29.650992,-82.321732,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthenorthernd-b9bab7,42.930112,-76.5696,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthenorthernd-b610ca,43.971806,-75.911299,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthesouthernd-554b92,31.327945,-89.291774,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthewesterndi-a90fe4,36.233239,-93.106064,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthewesterndi-920266,36.995132,-86.442948,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthewesterndi-740f0e,30.381134,-103.6704,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtforthewesterndi-5f0d1a,36.866477,-82.775628,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtlexington,38.047405,-84.495465,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtlouisville,38.246386,-85.761784,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-unitedstatesdistrictcourtlouisvillebowli,36.995132,-86.442948,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/utahcountyjusticecourt-b4cda,40.231655,-111.65861,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/valleycentermunicipalcourt-dd124,37.831539,-97.372088,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-valleystreamjusticecourt,40.661651,-73.699411,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/wahpetonmunicipalcourt-88b4b,46.265969,-96.605619,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/wakevillagemunicipalcourt-4ec92,33.426663,-94.106051,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/walnutgrovemunicipalcourt-efbae,32.593548,-89.45932,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-wappingerjusticecourt,41.585744,-73.918479,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/washingtoncityjusticecourt-4efb9,37.131808,-113.508261,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-watercourtglenwoodsprings,39.546782,-107.326421,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/wavelandmunicipalcourt-1cded,30.297251,-89.376332,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/wheelingmunicipalcourt-a7083,40.064907,-80.720864,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/williamstownmunicipalcourt-95fe6,39.400558,-81.448466,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-winneconnemunicipalcourt,44.110168,-88.712568,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/woodscrossjusticecourt-f96d6,40.874257,-111.901952,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-woodsboromunicipalcourt,28.237659,-97.315235,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/woodsonterracemunicipalcourt-6ea38,38.728062,-90.357972,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-yorktownmunicipalcourt,28.981074,-97.502867,"the address published for this court, geocoded",US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c93c36,33.830847,-101.843118,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c8c73b,34.736087,-80.088389,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-1676f1,34.736087,-80.088389,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-c835ca,32.390435,-98.980921,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-dc9cb1,40.951011,-75.964422,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-60aa5d,31.846217,-96.794924,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-54e460,31.361318,-96.145698,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-d8f6d1,30.489381,-99.76786,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-843912,31.077522,-98.002764,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-569592,30.387234,-96.088264,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-6114e1,31.906129,-94.398551,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-271f14,28.237659,-97.315235,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-e72967,31.78779,-96.461024,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
+court/us/sweep-stateandterritoriallimitedjurisdictiontr-89f0a8,28.981143,-97.502435,the courthouse where the town's other courts of this name sit,US Census Bureau geocoder (public domain)
